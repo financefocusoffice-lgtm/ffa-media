@@ -443,31 +443,45 @@ def reel(scenes, out_path):
     global SCALE
     SCALE = 1.14
     W, H = 1080, 1920; st = Stage(W, H); objs = [Scene(s, W, H, i, len(scenes)) for i, s in enumerate(scenes, 1)]
-    n = int(SEC * FPS); total = n * len(objs) / FPS; trn = int(TR * FPS)
-    cuts = [i * SEC for i in range(1, len(objs))]
+    durs = [float(s.get("dur", SEC)) for s in scenes]
+    ns = [int(d * FPS) for d in durs]; trn = int(TR * FPS)
+    st0 = [sum(durs[:i]) for i in range(len(durs))]; total = sum(ns) / FPS
+    cuts = st0[1:]
     hits, ticks = [], []
     for i, o in enumerate(objs):
-        hits += [i * SEC + it[3] for it in o.items if it[4] in ("pop", "flip", "shake")]
-        if o.spec.get("type") == "stat": ticks.append((i * SEC + .3, i * SEC + 1.5))
+        hits += [st0[i] + it[3] for it in o.items if it[4] in ("pop", "flip", "shake")]
+        if o.spec.get("type") == "stat": ticks.append((st0[i] + .3, st0[i] + 1.5))
+    hook_hits = [it[3] for it in objs[0].items if it[4] == "pop"]
+    hits.append(0.02)
     wav = out_path[:-4] + ".wav"; audio(wav, total, cuts, hits, ticks)
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                           "-i", wav, "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
                           "-shortest", "-movflags", "+faststart", out_path], stdin=subprocess.PIPE)
     kinds = ["iris", "whip", "zoom"]; prev_last = None
+    done = 0; NT = sum(ns)
     for si, o in enumerate(objs):
+        n = ns[si]
         for k in range(n):
-            gt = (si * n + k) / FPS; t = k / FPS
+            gt = (done + k) / FPS; t = k / FPS
             frame = o.render(t, st.bg(gt))
-            # gentle camera push-in
-            z = 1 + 0.03 * (k / n)
+            # punchy camera: fast push-in on the hook, gentle elsewhere
+            z = (1.12 - 0.12 * eo(t / 0.6)) if si == 0 else 1 + 0.03 * (k / n)
             if z > 1.001:
                 fr = frame.resize((int(W * z), int(H * z)), Image.BILINEAR)
                 frame = fr.crop(((fr.width - W) // 2, (fr.height - H) // 2, (fr.width - W) // 2 + W, (fr.height - H) // 2 + H))
-            st.chrome(frame, si + 1, len(objs), prog=(si * n + k) / (n * len(objs)))
+            if si == 0:  # impact shake on each hook word + opening flash
+                sh = sum(max(0, 1 - abs(t - (h + 0.05)) / 0.12) for h in hook_hits)
+                if sh > 0:
+                    dx = int(math.sin(t * 90) * 16 * sh); dy = int(math.cos(t * 70) * 12 * sh)
+                    fr2 = Image.new("RGBA", (W, H), NAVY1 + (255,)); fr2.alpha_composite(frame, (dx, dy)); frame = fr2
+                if t < 0.18:
+                    frame = Image.blend(frame, Image.new("RGBA", (W, H), (255, 255, 255, 255)), 1 - t / 0.18)
+            st.chrome(frame, si + 1, len(objs), prog=(done + k) / NT)
             if si > 0 and k < trn:
                 frame = transition(prev_last, frame, k / trn, kinds[(si - 1) % 3], W, H)
             if k == n - 1: prev_last = frame
             p.stdin.write(frame.tobytes())
+        done += n
     p.stdin.close(); p.wait(); os.remove(wav)
     SCALE = 1.0
     return total
