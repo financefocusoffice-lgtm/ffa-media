@@ -368,7 +368,7 @@ def carousel(scenes, out_prefix):
     return pages
 
 
-def audio(path, total, cuts, hits, ticks):
+def audio(path, total, cuts, hits, ticks, vo=None):
     sr = 44100; n = int(total * sr); t = np.arange(n) / sr; o = np.zeros(n); rng = np.random.default_rng(7)
     bpm = 112; b = 60 / bpm; bar = 4 * b
     chords = [[220, 261.6, 329.6], [174.6, 220, 261.6], [261.6, 329.6, 392], [196, 246.9, 293.7]]
@@ -418,6 +418,17 @@ def audio(path, total, cuts, hits, ticks):
             x += 0.06
     f = int(.6 * sr); o[:f] *= np.linspace(0, 1, f); o[-f:] *= np.linspace(1, 0, f)
     o = np.tanh(o * 1.4); o = o / (np.abs(o).max() + 1e-9) * .9
+    if vo:  # mix voice-over: list of (start_sec, float array @ sr); duck music under speech
+        v = np.zeros(n); duck = np.ones(n)
+        for st, arr in vo:
+            a = int(st * sr); e = min(n, a + len(arr))
+            if a < n:
+                v[a:e] += arr[:e - a]
+                duck[max(0, a - int(.15 * sr)):min(n, e + int(.25 * sr))] = 0.28
+        duck = np.convolve(duck, np.ones(int(.12 * sr)) / int(.12 * sr), "same")
+        v = v / (np.abs(v).max() + 1e-9) * .95
+        o = o * duck * .8 + v
+        o = o / (np.abs(o).max() + 1e-9) * .95
     with wave.open(path, "w") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((o * 32767).astype(np.int16).tobytes())
 
@@ -439,7 +450,7 @@ def transition(a, b, q, kind, W, H):
     return out
 
 
-def reel(scenes, out_path):
+def reel(scenes, out_path, vo=None):
     global SCALE
     SCALE = 1.14
     W, H = 1080, 1920; st = Stage(W, H); objs = [Scene(s, W, H, i, len(scenes)) for i, s in enumerate(scenes, 1)]
@@ -453,7 +464,7 @@ def reel(scenes, out_path):
         if o.spec.get("type") == "stat": ticks.append((st0[i] + .3, st0[i] + 1.5))
     hook_hits = [it[3] for it in objs[0].items if it[4] == "pop"]
     hits.append(0.02)
-    wav = out_path[:-4] + ".wav"; audio(wav, total, cuts, hits, ticks)
+    wav = out_path[:-4] + ".wav"; audio(wav, total, cuts, hits, ticks, [(st0[i] + 0.35, a) for i, a in vo] if vo else None)
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                           "-i", wav, "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
                           "-shortest", "-movflags", "+faststart", out_path], stdin=subprocess.PIPE)
