@@ -8,7 +8,9 @@ Outputs in OUTDIR:
   <name>.mp4                     9:16 reel (Instagram Reel, YouTube Short, LinkedIn video) with music, SFX,
                                  kinetic type, count-ups, icons, transitions (~4.6 s per scene)
 Scene types (see motion.py docstring): hook, date, stat, list, steps, myth, warn, cta.
-Voice-over (British male, automatic): give every scene a "vo" line (spoken text, 1-2 short sentences,
+Voice: top-level "voice": {"provider": "sarvam", "lang": "en-IN" | "te-IN", "speaker": "shubh"} uses Sarvam
+(via the repo's GitHub Actions workflow, needs a clone with push access); omit it for the local British voice.
+Voice-over (automatic): give every scene a "vo" line (spoken text, 1-2 short sentences,
 natural and conversational; abbreviations in capitals like GST, GSTR, TDS, never spaced letters).
 Scene durations stretch to fit the voice. Optional "dur" (seconds) sets a minimum per scene.
 Rules: start with a "hook" scene, end with a "cta" scene. Keep text short: titles <= 8 words,
@@ -29,10 +31,17 @@ if not spec.get("no_video"):
     vo = None
     if any(s.get("vo") for s in sc):
         import voice
+        v = spec.get("voice", {})
+        lines = [s.get("vo", "") for s in sc]
+        if v.get("provider") == "sarvam":
+            repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+            arrs = voice.sarvam_batch(lines, name, repo, lang=v.get("lang", "en-IN"), speaker=v.get("speaker", "shubh"), pace=v.get("pace", 1.05))
+        else:
+            arrs = [voice.say(l) if l.strip() else None for l in lines]
         vo = []
-        for i, s in enumerate(sc):
-            if s.get("vo"):
-                a = voice.say(s["vo"]); vo.append((i, a))
-                s["dur"] = max(float(s.get("dur", 3.6)), round(len(a) / 44100 + 0.9, 2))
+        for i, a in enumerate(arrs):
+            if a is not None:
+                vo.append((i, a))
+                sc[i]["dur"] = max(float(sc[i].get("dur", 3.6)), round(len(a) / 44100 + 0.9, 2))
     print("video seconds:", motion.reel(sc, f"{out}/{name}.mp4", vo=vo))
 print("done")
