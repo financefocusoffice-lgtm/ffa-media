@@ -427,7 +427,7 @@ def r_ring(sc, i, n, t, code):
     hs = eob(cl((t - .3) / .7))
     place(cv, sprite(sc.get('hero', {'kind': 'hourglass'})), C[0], C[1] + math.sin(t * 1.8) * 6, .56 * hs, math.sin(t * 1.2) * 4 + (1 - hs) * 30)
     labels = sc.get('labels', [])[:4]
-    angs = {1: [270], 2: [200, 340], 3: [215, 325, 90], 4: [215, 325, 35, 145]}[max(1, len(labels))]
+    angs = {1: [270], 2: [200, 340], 3: [210, 330, 90], 4: [215, 325, 35, 145]}[max(1, len(labels))]
     for j, lab in enumerate(labels):
         top, bot = lab[0], lab[1]; hot = len(lab) > 2 and lab[2]
         ti = t - (1.25 + .42 * j); a = cl(ti / .45)
@@ -438,14 +438,14 @@ def r_ring(sc, i, n, t, code):
             pu = (t * 1.2) % 1; q = Z(14) + Z(40) * pu
             d.ellipse([px - q, py - q, px + q, py + q], outline=lerpc(th['acc'], th['paper'], pu), width=3)
         d.ellipse([px - pr * ps, py - pr * ps, px + pr * ps, py + pr * ps], fill=col)
-        rr = Z(lerp(400, 450, eoc(a))); lx, ly = C[0] + rr * dx, C[1] + rr * dy
-        line(cv, th, [(top, 'bold', 38, 'acc' if hot else 'ink')], ly - Z(40), ti, 0, dur=.4, cx=lx, maxw=300)
-        line(cv, th, [(bot, 'anton', 96 if hot else 84, col)], ly + Z(58), ti, .08, dur=.4, cx=lx, maxw=300)
+        rr = Z(lerp(390, 430, eoc(a))); lx, ly = C[0] + rr * dx, C[1] + rr * dy; lx = cl(lx, 200, M.W - 200)
+        line(cv, th, [(top, 'bold', 38, 'acc' if hot else 'ink')], ly - Z(40), ti, 0, dur=.4, cx=lx, maxw=280)
+        line(cv, th, [(bot, 'anton', 96 if hot else 84, col)], ly + Z(58), ti, .08, dur=.4, cx=lx, maxw=280)
     if sc.get('small'): line(cv, th, [(sc['small'], 'light', 66, 'ink')], Y(400), t, .1)
     if sc.get('big'): line(cv, th, [(sc['big'], 'anton', fit(sc['big'], 'anton', 290), 'ink', {'key': 1})], Y(690), t, .35)
     if sc.get('line'):
         it = styled(sc['line'], 60); it = [(a, b, c, 'grey' if b == 'ital' else e) for a, b, c, e in it]
-        line(cv, th, it, Y(1790), t, 3.0)
+        line(cv, th, it, Y(1860 if len(labels) == 3 else 1790), t, 3.0)
     return cv, 'light'
 
 def r_warn(sc, i, n, t, code):
