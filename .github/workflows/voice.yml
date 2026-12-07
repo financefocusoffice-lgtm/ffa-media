@@ -1,0 +1,22 @@
+name: voice
+on:
+  push:
+    paths: ["voice-jobs/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: voice
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate voice with Sarvam
+        env:
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+        run: python3 tools/sarvam_job.py
+      - name: Commit audio
+        run: |
+          git config user.name "FFA Bot"; git config user.email "financefocus.office@gmail.com"
+          git add voice-out
+          git diff --cached --quiet || (git commit -m "voice audio" && git pull --rebase && git push)
