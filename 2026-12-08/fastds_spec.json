@@ -1,0 +1,69 @@
+{
+ "name": "fastds",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "RSUs taxed in Form 16...",
+    "but missing from your ITR?"
+   ],
+   "highlight": "missing",
+   "sub": "Foreign assets, 31 Dec deadline",
+   "vo": "Your US shares were taxed in Form 16... but are they in your ITR?"
+  },
+  {
+   "type": "myth",
+   "kicker": "Myth vs Fact",
+   "myth": "TDS was cut, so I'm fully covered",
+   "fact": "Foreign shares and accounts must also go in Schedule FA",
+   "vo": "TDS alone isn't enough. Foreign shares and accounts must go in Schedule FA."
+  },
+  {
+   "type": "stat",
+   "kicker": "The risk",
+   "value": 10,
+   "prefix": "₹",
+   "text": "lakh penalty possible for not reporting",
+   "vo": "Skip it, and the penalty can be ten lakh rupees."
+  },
+  {
+   "type": "list",
+   "kicker": "FAST-DS 2026",
+   "title": "A one-time clean-up window",
+   "items": [
+    "Taxed but unreported: ₹1 lakh fee",
+    "Undisclosed: 30% tax + equal amount",
+    "Immunity under Black Money Act"
+   ],
+   "vo": "FAST-DS is a one-time fix. Already taxed? Just a one lakh fee."
+  },
+  {
+   "type": "steps",
+   "kicker": "Do this now",
+   "title": "Simple steps",
+   "items": [
+    "List all foreign shares, accounts",
+    "Check Schedule FA in past ITRs",
+    "Value as on 31 March 2026",
+    "File Form 1 online"
+   ],
+   "vo": "List your foreign holdings, check old returns, and file Form 1."
+  },
+  {
+   "type": "date",
+   "kicker": "Last date",
+   "day": "31",
+   "month": "DEC",
+   "year": "2026",
+   "text": "One Form 1 only. No extension yet.",
+   "vo": "Last date is thirty-first December. One shot only."
+  },
+  {
+   "type": "cta",
+   "title": "Have RSUs or US stocks?",
+   "phone": "72070 75832",
+   "sub": "WhatsApp CA Venkateswarlu N",
+   "vo": "Got RSUs or US stocks? WhatsApp us today."
+  }
+ ]
+}
