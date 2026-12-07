@@ -18,5 +18,5 @@ jobs:
       - name: Commit audio
         run: |
           git config user.name "FFA Bot"; git config user.email "financefocus.office@gmail.com"
-          git add voice-out
+          git add voice-out voice-usage.json
           git diff --cached --quiet || (git commit -m "voice audio" && git pull --rebase && git push)

@@ -1,7 +1,7 @@
 """FFA minimal editorial style (approved 7 Dec 2026). Silent reel + carousel + PDF from one JSON spec.
 
 Usage: python3 tools/minimal.py spec.json OUTDIR
-Outputs: <name>.mp4 (1080x1920, silent audio track), <name>_1..N.jpg (1080x1350), <name>.pdf, <name>_cover.jpg
+Outputs: <name>.mp4 (1080x1920, voice + music + SFX), <name>_1..N.jpg (1080x1350), <name>.pdf, <name>_cover.jpg
 
 Look: beige paper + window shadows, faint grid, barcode, one hero object per scene with soft shadow,
 small light line -> HUGE Anton keyword (grey->black pop) -> italic serif + bold accent line, words reveal one by one,
@@ -21,6 +21,13 @@ spec = {"name": "advtax", "code": "AT-1512", "scenes": [
    "hero": {"kind": "coins_fall"}},
   {"type": "cta", "small": "Not sure how much?", "big": "WE'LL", "big2": "CALCULATE", "hero": {"kind": "calculator", "screen": "75%"}}]}
 
+Voice-over (Sarvam Bulbul v3, speaker shubh, Indian English) + music + SFX are automatic when scenes have "vo":
+  give each scene one short spoken line (8-20 words, conversational; abbreviations in capitals: GST, TDS, ITR).
+  TOTAL vo text must stay under 600 characters (credit budget: free Sarvam credits must last the month;
+  the GitHub job refuses >700 chars per reel or >24,000 chars per month, logged in voice-usage.json).
+  The voice job name is the spec "name", so use a NEW unique name per day (e.g. "fastds1208"); a name already in
+  voice-usage.json is never re-billed. Never re-render with changed vo just to tweak visuals: reuse the same name and lines.
+  If Sarvam fails, the reel still renders with music + SFX (mention it in the summary).
 Scene types: title, ring (2-4 labels: [top, bottom, hot?]), warn (dark, red), cta (always last; name + WhatsApp added).
 Line styles: ital (serif italic), acc (bold accent colour), bold, light, grey.
 Hero kinds: calendar{month,day,sub}, coin, coins, coins_fall, hourglass, calculator{screen},
@@ -510,17 +517,65 @@ def trans(k, A, B, p):
     fr.paste(B.crop((xb, 0, W, H)), (xb, 0)); ImageDraw.Draw(fr).rectangle([xb - 14, 0, xb, H], fill=ACC)
     return fr
 
-def reel(spec, out):
+def sfx_track(total, cuts, pops, vo):
+    """Soft music bed + whoosh on each transition + pop on each keyword + voice-over with ducking. 44.1k mono float."""
+    sr = 44100; n = int(total * sr); t = np.arange(n) / sr; o = np.zeros(n); g = np.random.default_rng(3)
+    bpm = 96; b = 60 / bpm; bar = 4 * b
+    chords = [[220, 277.2, 329.6], [185, 233.1, 277.2], [246.9, 311.1, 370], [207.7, 261.6, 311.1]]
+    for i in range(int(total / bar) + 1):  # warm pad + soft pluck
+        s0 = int(i * bar * sr); s1 = min(n, int((i + 1) * bar * sr))
+        if s0 >= n: break
+        tt = t[s0:s1] - i * bar; ch = chords[i % 4]; env = np.minimum(1, tt / .4)
+        o[s0:s1] += .10 * env * sum(np.sin(2 * np.pi * f * tt) + .4 * np.sin(2 * np.pi * f * 1.004 * tt) for f in ch) / 4
+        for k in range(8):
+            ps = s0 + int(k * b / 2 * sr); pe = min(n, ps + int(.35 * sr))
+            if ps < n:
+                pt = t[ps:pe] - t[ps]; o[ps:pe] += .05 * np.sin(2 * np.pi * ch[k % 3] * 2 * pt) * np.exp(-pt * 9)
+    k = 0
+    while k * b < total:  # soft kick on 1 and 3, shaker
+        ks = int(k * b * sr); ke = min(n, ks + int(.25 * sr)); kt = t[ks:ke] - t[ks]
+        if k % 2 == 0: o[ks:ke] += .28 * np.sin(2 * np.pi * np.cumsum(110 * np.exp(-kt * 22) + 45) / sr) * np.exp(-kt * 12)
+        hs = int((k + .5) * b * sr); he = min(n, hs + int(.05 * sr))
+        if hs < n:
+            z = g.standard_normal(he - hs); z -= np.convolve(z, np.ones(6) / 6, 'same'); o[hs:he] += .035 * z * np.exp(-(t[hs:he] - t[hs]) * 70)
+        k += 1
+    for c in cuts:  # whoosh (filtered noise swell) centred on the transition
+        a, e = int((c - .35) * sr), int((c + .25) * sr); a = max(0, a); e = min(n, e)
+        if e <= a: continue
+        z = g.standard_normal(e - a); z = np.convolve(z, np.ones(14) / 14, 'same')
+        x = np.linspace(0, 1, e - a); o[a:e] += .9 * z * np.sin(np.pi * x) ** 2
+    for p in pops:  # keyword pop: quick pitch-drop blip + click
+        a = int(p * sr); e = min(n, a + int(.18 * sr))
+        if a >= n: continue
+        pt = t[a:e] - t[a]; o[a:e] += .32 * np.sin(2 * np.pi * (900 * np.exp(-pt * 30) + 180) * pt) * np.exp(-pt * 22)
+    f = int(.5 * sr); o[:f] *= np.linspace(0, 1, f); o[-f:] *= np.linspace(1, 0, f)
+    o = np.tanh(o * 1.2); o = o / (np.abs(o).max() + 1e-9) * .8
+    if vo:
+        v = np.zeros(n); duck = np.ones(n)
+        for st, arr in vo:
+            a = int(st * sr); e = min(n, a + len(arr))
+            if a < n:
+                v[a:e] += arr[:e - a]; duck[max(0, a - int(.12 * sr)):min(n, e + int(.2 * sr))] = .30
+        duck = np.convolve(duck, np.ones(int(.1 * sr)) / int(.1 * sr), 'same')
+        v = v / (np.abs(v).max() + 1e-9) * .95
+        o = o * duck * .75 + v
+    return o / (np.abs(o).max() + 1e-9) * .95
+
+def reel(spec, out, vo=None):
+    """vo: list per scene of float arrays @44.1k (or None). Scenes stretch to fit their line."""
+    import wave
     setmode(1920); sc = spec['scenes']
     durs = [float(s.get('dur', DEF[s.get('type', 'title')])) for s in sc]
+    if vo:
+        for i, a in enumerate(vo):
+            if a is not None: durs[i] = max(durs[i], round(len(a) / 44100 + .75, 2)); sc[i]['dur'] = durs[i]
     starts, acc = [], 0
     for dd in durs: starts.append(acc); acc += dd - OV
     total = acc + OV; n = int(total * FPS)
     grain = [rng.normal(0, 5, (1920, 1080, 1)).astype(np.float32) for _ in range(4)]
+    tmpv = out[:-4] + '_v.mp4'; wav = out[:-4] + '.wav'
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920', '-r', str(FPS), '-i', '-',
-                           '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest',
-                           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '27', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '64k',
-                           '-movflags', '+faststart', out], stdin=subprocess.PIPE)
+                           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '27', '-pix_fmt', 'yuv420p', tmpv], stdin=subprocess.PIPE)
     for fi in range(n):
         T = fi / FPS; i = max(k for k in range(len(sc)) if starts[k] <= T)
         img = scene_img(spec, i, T - starts[i])
@@ -531,6 +586,17 @@ def reel(spec, out):
         ImageDraw.Draw(fr).rectangle([0, 1912, int(1080 * T / total), 1920], fill=ACC)
         ff.stdin.write(fr.tobytes())
     ff.stdin.close(); ff.wait()
+    cuts = [st + OV / 2 for st in starts[1:]]
+    pops = [st + (.75 if s.get('type') == 'ring' else .8) for st, s in zip(starts, sc)]
+    for st, s in zip(starts, sc):
+        if s.get('type') == 'ring': pops += [st + 1.25 + .42 * j for j in range(len(s.get('labels', [])))]
+    vos = [(starts[i] + .3, a) for i, a in enumerate(vo or []) if a is not None]
+    o = sfx_track(total, cuts, pops, vos)
+    with wave.open(wav, 'w') as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(44100); w.writeframes((o * 32767).astype(np.int16).tobytes())
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', tmpv, '-i', wav, '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-ac', '2',
+                    '-shortest', '-movflags', '+faststart', out], check=True)
+    os.remove(tmpv); os.remove(wav)
     return round(total, 1)
 
 def stills(spec, h):
@@ -546,5 +612,15 @@ if __name__ == '__main__':
     for i, p in enumerate(pages, 1): p.save(f'{od}/{nm}_{i}.jpg', quality=92)
     pages[0].save(f'{od}/{nm}.pdf', save_all=True, append_images=pages[1:], resolution=150)
     pages[0].save(f'{od}/{nm}_cover.jpg', quality=90)
-    if not spec.get('no_video'): print('video seconds:', reel(spec, f'{od}/{nm}.mp4'))
+    if not spec.get('no_video'):
+        vo = None; lines = [x.get('vo', '') for x in spec['scenes']]
+        if any(l.strip() for l in lines):
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import voice
+            v = spec.get('voice', {'provider': 'sarvam'}); repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+            if sum(len(l.strip()) for l in lines) > 650: sys.exit('voice text too long: keep all vo lines under 650 characters in total')
+            try:
+                vo = voice.sarvam_batch(lines, nm, repo, lang=v.get('lang', 'en-IN'), speaker=v.get('speaker', 'shubh'), pace=v.get('pace', 1.1))
+            except Exception as e:
+                print('SARVAM FAILED, rendering with music + SFX only:', e); vo = None
+        print('video seconds:', reel(spec, f'{od}/{nm}.mp4', vo))
     print('done')
