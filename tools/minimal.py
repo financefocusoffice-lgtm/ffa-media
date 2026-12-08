@@ -1,7 +1,7 @@
 """FFA minimal editorial style (approved 7 Dec 2026). Silent reel + carousel + PDF from one JSON spec.
 
 Usage: python3 tools/minimal.py spec.json OUTDIR
-Outputs: <name>.mp4 (1080x1920, voice + music + SFX), <name>_1..N.jpg (1080x1350), <name>.pdf, <name>_cover.jpg
+Outputs: <name>.mp4 (1080x1920, voice + music + SFX; opens on the finished cover frame), <name>_reelcover.jpg, <name>_1..N.jpg (1080x1350), <name>.pdf, <name>_cover.jpg
 
 Look: beige paper + window shadows, faint grid, barcode, one hero object per scene with soft shadow,
 small light line -> HUGE Anton keyword (grey->black pop) -> italic serif + bold accent line, words reveal one by one,
@@ -576,6 +576,11 @@ def reel(spec, out, vo=None):
     tmpv = out[:-4] + '_v.mp4'; wav = out[:-4] + '.wav'
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920', '-r', str(FPS), '-i', '-',
                            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '27', '-pix_fmt', 'yuv420p', tmpv], stdin=subprocess.PIPE)
+    cover = scene_img(spec, 0, max(durs[0], 3.6) - .05, push=False)
+    cover.save(out[:-4] + '_reelcover.jpg', quality=92)
+    HOLD = 4  # first frames = finished first slide, so every platform's default thumbnail matches the carousel cover
+    for _ in range(HOLD):
+        ff.stdin.write(cover.tobytes())
     for fi in range(n):
         T = fi / FPS; i = max(k for k in range(len(sc)) if starts[k] <= T)
         img = scene_img(spec, i, T - starts[i])
@@ -586,6 +591,9 @@ def reel(spec, out, vo=None):
         ImageDraw.Draw(fr).rectangle([0, 1912, int(1080 * T / total), 1920], fill=ACC)
         ff.stdin.write(fr.tobytes())
     ff.stdin.close(); ff.wait()
+    # shift audio by the cover hold
+    starts = [st + HOLD / FPS for st in starts]; total += HOLD / FPS
+    spec['thumbnail_offset_ms'] = int((starts[0] + durs[0] - .5) * 1000)
     cuts = [st + OV / 2 for st in starts[1:]]
     pops = [st + (.75 if s.get('type') == 'ring' else .8) for st, s in zip(starts, sc)]
     for st, s in zip(starts, sc):
@@ -623,4 +631,5 @@ if __name__ == '__main__':
             except Exception as e:
                 print('SARVAM FAILED, rendering with music + SFX only:', e); vo = None
         print('video seconds:', reel(spec, f'{od}/{nm}.mp4', vo))
+        print('THUMBNAIL: Instagram reel metadata thumbnailOffset =', spec['thumbnail_offset_ms'], 'ms (end of scene 1 = same as carousel cover)')
     print('done')
