@@ -1,0 +1,23 @@
+{"name": "gstdec1209",
+ "voice": {"provider": "sarvam", "lang": "en-IN", "speaker": "shubh", "pace": 1.1},
+ "scenes": [
+  {"type": "title", "small": "GST filers, first up", "big": "11 DEC",
+   "line": [["GSTR-1", "ital"], ["for November", "acc"]],
+   "hero": {"kind": "calendar", "month": "DECEMBER", "day": "11", "sub": "FRIDAY · 2026"},
+   "vo": "GST filers, your November GSTR-1 is due this Friday, December eleventh."},
+  {"type": "title", "small": "Then GSTR-3B by", "big": "20 DEC",
+   "line": [["falls on a", "ital"], ["Sunday", "acc"]],
+   "hero": {"kind": "document", "title": "GSTR-3B", "lines": ["Outward supplies", "ITC claimed", "Tax paid"], "stamp": "NOV"},
+   "foot": "File by Friday the 18th",
+   "vo": "GSTR-3B is due December twentieth, a Sunday, so file by Friday and skip the portal rush."},
+  {"type": "ring", "small": "December GST calendar", "big": "4 DATES", "hero": {"kind": "hourglass"},
+   "labels": [["11 DEC", "GSTR-1", 1], ["20 DEC", "GSTR-3B"], ["25 DEC", "PMT-06"], ["31 DEC", "GSTR-9"]],
+   "line": [["mark your", "ital"], ["calendar", "acc"]],
+   "vo": "Quarterly filers pay PMT-06 by the twenty fifth. And GSTR-9 closes December thirty first."},
+  {"type": "warn", "small": "Miss a date?", "big": "₹50", "line": [["a day", "ital"]],
+   "foot": "late fee + 18% interest", "hero": {"kind": "coins_fall"},
+   "vo": "Miss it, and it's fifty rupees a day late fee, plus eighteen percent interest on late tax."},
+  {"type": "cta", "small": "Returns piling up?", "big": "WE'LL", "big2": "FILE IT",
+   "hero": {"kind": "calculator", "screen": "GST"},
+   "vo": "Send your sales and purchase data on WhatsApp, and we'll file it on time."}
+ ]}
