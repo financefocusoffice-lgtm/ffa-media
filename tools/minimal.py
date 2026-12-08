@@ -373,7 +373,7 @@ def curve(d, th, pts, prog):
 def base(theme, idx, n, t, code):
     th = THEMES[theme]; cv = BG(theme)[0].copy(); d = ImageDraw.Draw(cv)
     curve(d, th, CURVES[(idx - 1) % 5], eio(t / 1.4))
-    barcode(d, th, 70, int(Y(70)), f'#FFA-{code}-0{idx}')
+    # barcode removed on user request (8 Dec 2026)
     spaced(d, (M.W - 70, Y(84)), 'FINANCE FOCUS ADVISORY', font('semi', Z(22)), th['grey'], 4, right=True)
     d.text((M.W - 70, Y(84) + Z(34)), f'0{idx}/0{n}', font=font('med', Z(22)), fill=th['grey'], anchor='ra')
     return cv, th, d
