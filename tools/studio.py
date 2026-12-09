@@ -19,7 +19,7 @@ STYLES (pick a different one every day; never repeat any of the last 3 days):
 Scene types (mix them; 3-8 scenes; last is always cta):
   title{small,big,line,hero,note,foot}  ring{small,big,labels[[top,bottom,hot]],line,hero}  warn{small,big,line,foot,hero}
   cta{small,big,big2,hero}  split{myth,fact}  list{small,big,items[3-5]}  counter{small,prefix,value,suffix,line,foot}
-  timeline{small,big,events[[date,label,hot]]}  chat{small,messages[["them"|"me",text]]}  stamp{small,big,stamp,line,hero}
+  timeline{small,big,events[[date,label,hot]]}  chat{small,messages[["them"|"me",text]],big(optional punch line under the chat)}  stamp{small,big,stamp,line,hero}
   type{lines[[text,"small"|"big"|"acc"|"ital"]]}  compare{small,big,a[label,value,display],b[label,value,display]}
 NEW DRAWINGS: any hero can be {"kind":"svg","svg":"<svg viewBox='0 0 600 600' ...>...</svg>"} - draw a fresh, topic-specific
   flat illustration every day (shop, invoice, scooter, laptop, piggy bank, family, building...). Use simple shapes, gradients,
@@ -554,8 +554,11 @@ def r_timeline(cv, d, P, style, sc, t):
         line(cv, P, [(e[1], s['small'], 44, 'grey')], y + Z(56), ti, .1, 'fade', 'l', x + Z(60), dur=.35, maxw=700)
 
 def r_chat(cv, d, P, style, sc, t):
-    if sc.get('small'): line(cv, P, [(sc['small'], ST[style]['small'], 56, 'grey')], Y(330), t, .1, 'fade')
+    if sc.get('small'): line(cv, P, [(sc['small'], ST[style]['small'], 64 if sc.get('big') else 56, 'ink' if sc.get('big') else 'grey')], Y(330), t, .1, 'fade')
     msgs = sc.get('messages', [])[:5]; y = Y(520)
+    if sc.get('big'):  # punch headline under the conversation (chat as a readable cover)
+        s_ = ST[style]; bg_ = sc['big']; bf = s_['big'] if not ('₹' in bg_ and s_['big'] == 'archivo') else 'black'
+        line(cv, P, [(bg_, bf, fit(bg_, bf, 220, 940), 'acc', {'key': 1})], Y(1500), t, .5 + .9 * len(msgs), s_['key'])
     dark = sum(P['bg']) < 300
     for j, (who, tx) in enumerate(msgs):
         ti = t - (.5 + .9 * j); a = cl(ti / .3)
@@ -617,7 +620,7 @@ def r_compare(cv, d, P, style, sc, t):
         col = P['grey'] if j == 0 else P['acc']
         d.rounded_rectangle([x, base - h, x + w, base], int(Z(20)), fill=col)
         line(cv, P, [(lab, s['strong'], 48, 'ink')], base + Z(70), t, .8 + .5 * j, 'fade', 'c', x + w / 2, maxw=360)
-        if p > .3: line(cv, P, [(disp or str(val), s['big'], 80, 'acc' if j else 'ink')], base - h - Z(30), t, 1.2 + .5 * j, 'fade', 'c', x + w / 2, maxw=360)
+        if p > .3: line(cv, P, [(disp or str(val), s['big'] if not ('₹' in (disp or '') and s['big'] == 'archivo') else 'black', 80, 'acc' if j else 'ink')], base - h - Z(30), t, 1.2 + .5 * j, 'fade', 'c', x + w / 2, maxw=360)
 
 DEF2 = dict(K.DEF, split=4.2, list=4.6, counter=3.8, timeline=4.6, chat=4.8, stamp=3.8, type=3.6, compare=4.2)
 def durs_of(spec): return [float(s.get('dur', DEF2[s.get('type', 'title')])) for s in spec['scenes']]
