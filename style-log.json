@@ -83,5 +83,34 @@
    "coins_fall",
    "calculator"
   ]
+ },
+ "2026-12-10": {
+  "style": "blue",
+  "topic": "revised ITR fee from 1 Jan",
+  "name": "revise1210",
+  "scenes": [
+   "chat",
+   "stamp",
+   "compare",
+   "timeline",
+   "list",
+   "cta"
+  ],
+  "heroes": [
+   "none",
+   "svg:itr-form-with-pen-correction",
+   "none",
+   "none",
+   "none",
+   "svg:laptop-checked-return-chat-bubble"
+  ],
+  "fingerprints": [
+   "chat|blue|none|4 msgs + punch headline|client asks about ITR mistake, Revise ITR",
+   "stamp|blue|svg:itr-form-with-pen-correction|NO FEE stamp|revise before 31 Dec",
+   "compare|blue|none|two bars|revision fee 1000 vs 5000 by income",
+   "timeline|blue|none|4 events vertical|revision window 31 Dec to 31 Mar then ITR-U",
+   "list|blue|none|4 checkboxes|AIS, interest, deductions, refund bank",
+   "cta|blue|svg:laptop-checked-return-chat-bubble|Fix it this week|laptop review"
+  ]
  }
 }

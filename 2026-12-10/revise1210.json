@@ -1,0 +1,123 @@
+{
+ "name": "revise1210",
+ "style": "blue",
+ "seed": 1210,
+ "voice": {
+  "provider": "sarvam",
+  "lang": "en-IN",
+  "speaker": "shubh",
+  "pace": 1.1
+ },
+ "scenes": [
+  {
+   "type": "chat",
+   "small": "Found a mistake in ITR?",
+   "messages": [
+    [
+     "them",
+     "Sir, my ITR has a mistake"
+    ],
+    [
+     "me",
+     "Revise it before 31 Dec"
+    ],
+    [
+     "them",
+     "And if I miss that?"
+    ],
+    [
+     "me",
+     "Fee up to ₹5,000 from 1 Jan"
+    ]
+   ],
+   "vo": "Filed your ITR and just spotted a mistake? Don't panic, you can still revise it.",
+   "big": "Revise ITR"
+  },
+  {
+   "type": "stamp",
+   "small": "Revise before",
+   "big": "31 Dec",
+   "stamp": "NO FEE",
+   "line": [
+    [
+     "Revised return, ",
+     "bold"
+    ],
+    [
+     "AY 2026-27",
+     "acc"
+    ]
+   ],
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'>\n<defs><linearGradient id='pg' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffffff'/><stop offset='1' stop-color='#dfe6fb'/></linearGradient>\n<linearGradient id='pn' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#4060e8'/><stop offset='1' stop-color='#14206a'/></linearGradient></defs>\n<rect x='150' y='70' width='300' height='400' rx='22' fill='#b9c6f2' transform='rotate(-6 300 270)'/>\n<rect x='140' y='60' width='300' height='410' rx='22' fill='url(#pg)' stroke='#14206a' stroke-width='6'/>\n<rect x='175' y='100' width='150' height='22' rx='11' fill='#4060e8'/>\n<rect x='175' y='160' width='230' height='14' rx='7' fill='#9fb0e8'/>\n<rect x='175' y='200' width='200' height='14' rx='7' fill='#9fb0e8'/>\n<rect x='175' y='240' width='230' height='14' rx='7' fill='#9fb0e8'/>\n<rect x='175' y='290' width='120' height='40' rx='8' fill='none' stroke='#14206a' stroke-width='5'/>\n<line x1='182' y1='322' x2='290' y2='296' stroke='#e04848' stroke-width='8' stroke-linecap='round'/>\n<rect x='310' y='290' width='95' height='40' rx='8' fill='#dfe6fb' stroke='#4060e8' stroke-width='5'/>\n<rect x='175' y='370' width='230' height='14' rx='7' fill='#9fb0e8'/>\n<rect x='175' y='410' width='150' height='14' rx='7' fill='#9fb0e8'/>\n<g transform='rotate(38 420 380)'><rect x='400' y='250' width='42' height='230' rx='12' fill='url(#pn)'/>\n<polygon points='400,480 442,480 421,530' fill='#f3d27a'/><polygon points='413,510 429,510 421,530' fill='#14206a'/>\n<rect x='400' y='280' width='42' height='18' fill='#c9d4f7'/></g>\n</svg>"
+   },
+   "vo": "Revise before December thirty first and there is no fee at all."
+  },
+  {
+   "type": "compare",
+   "small": "Revision fee from 1 Jan",
+   "big": "Up to ₹5K",
+   "a": [
+    "Income up to ₹5L",
+    1000,
+    "₹1,000"
+   ],
+   "b": [
+    "Above ₹5L",
+    5000,
+    "₹5,000"
+   ],
+   "vo": "From January first, a fee kicks in. One thousand or five thousand rupees, based on income."
+  },
+  {
+   "type": "timeline",
+   "small": "Your revision window",
+   "big": "AY 2026-27",
+   "events": [
+    [
+     "31 Dec 2026",
+     "Revise with no fee",
+     true
+    ],
+    [
+     "1 Jan 2027",
+     "Fee starts"
+    ],
+    [
+     "31 Mar 2027",
+     "Last date to revise",
+     true
+    ],
+    [
+     "After that",
+     "Only ITR-U, extra tax"
+    ]
+   ],
+   "vo": "Revision stays open till March thirty first. After that, only ITR U with extra tax."
+  },
+  {
+   "type": "list",
+   "small": "Check these first",
+   "big": "4 checks",
+   "items": [
+    "AIS vs your ITR",
+    "Savings and FD interest",
+    "Deductions you claimed",
+    "Refund bank account"
+   ],
+   "vo": "Check AIS, interest income, deductions and your refund bank account."
+  },
+  {
+   "type": "cta",
+   "small": "Spotted a mismatch?",
+   "big": "Fix it",
+   "big2": "this week",
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'>\n<defs><linearGradient id='sc' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2a44c8'/><stop offset='1' stop-color='#14206a'/></linearGradient>\n<linearGradient id='bs' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d6def8'/><stop offset='1' stop-color='#9fb0e8'/></linearGradient></defs>\n<rect x='110' y='120' width='380' height='250' rx='18' fill='#14206a'/>\n<rect x='128' y='138' width='344' height='214' rx='8' fill='url(#sc)'/>\n<rect x='160' y='165' width='150' height='160' rx='10' fill='#ffffff'/>\n<rect x='178' y='188' width='90' height='12' rx='6' fill='#4060e8'/>\n<rect x='178' y='218' width='112' height='9' rx='4' fill='#c9d4f7'/>\n<rect x='178' y='240' width='100' height='9' rx='4' fill='#c9d4f7'/>\n<rect x='178' y='262' width='112' height='9' rx='4' fill='#c9d4f7'/>\n<rect x='178' y='284' width='70' height='9' rx='4' fill='#c9d4f7'/>\n<circle cx='385' cy='245' r='58' fill='#ffffff'/>\n<polyline points='355,247 378,270 418,224' fill='none' stroke='#4060e8' stroke-width='16' stroke-linecap='round' stroke-linejoin='round'/>\n<path d='M70 380 L530 380 L560 420 Q562 432 548 432 L52 432 Q38 432 40 420 Z' fill='url(#bs)'/>\n<rect x='255' y='386' width='90' height='12' rx='6' fill='#8a9bdc'/>\n<g transform='translate(470 150)'><path d='M0 0 h70 q14 0 14 14 v40 q0 14 -14 14 h-40 l-22 18 v-18 h-8 q-14 0 -14 -14 v-40 q0 -14 14 -14z' fill='#ffffff' stroke='#4060e8' stroke-width='5'/>\n<circle cx='18' cy='34' r='6' fill='#4060e8'/><circle cx='38' cy='34' r='6' fill='#4060e8'/><circle cx='58' cy='34' r='6' fill='#4060e8'/></g>\n</svg>"
+   },
+   "vo": "Message us on WhatsApp and we'll review your return this week."
+  }
+ ]
+}
