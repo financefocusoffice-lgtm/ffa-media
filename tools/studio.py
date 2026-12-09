@@ -16,6 +16,14 @@ STYLES (pick a different one every day; never repeat any of the last 3 days):
   spot   - halftone grey paper alternating with a dark field, white spotlight circle and light beam, lowercase bold type (ref: brain / eye reel)
   orbit  - soft light grey, bold grey headline, lime orbit ring and dots around the object, white badge nodes (ref: business-empire reel)
 "seed" changes layouts (text left/right/centre/bottom, object position) and entrances; use the date (MMDD).
+Scene types (mix them; 3-8 scenes; last is always cta):
+  title{small,big,line,hero,note,foot}  ring{small,big,labels[[top,bottom,hot]],line,hero}  warn{small,big,line,foot,hero}
+  cta{small,big,big2,hero}  split{myth,fact}  list{small,big,items[3-5]}  counter{small,prefix,value,suffix,line,foot}
+  timeline{small,big,events[[date,label,hot]]}  chat{small,messages[["them"|"me",text]]}  stamp{small,big,stamp,line,hero}
+  type{lines[[text,"small"|"big"|"acc"|"ital"]]}  compare{small,big,a[label,value,display],b[label,value,display]}
+NEW DRAWINGS: any hero can be {"kind":"svg","svg":"<svg viewBox='0 0 600 600' ...>...</svg>"} - draw a fresh, topic-specific
+  flat illustration every day (shop, invoice, scooter, laptop, piggy bank, family, building...). Use simple shapes, gradients,
+  2-4 colours that suit the style; no logos, no real people, no brand marks, no text other than short labels.
 Hero kinds: calendar{month,day,sub}, coin, coins, coins_fall, hourglass, calculator{screen}, document{title,lines,stamp},
             padlock, house, notes, chart{bars:[..]}, magnifier, none.
 Voice/credit rules are the same as minimal.py (total vo < 500 chars/day, new unique name per day, same name when re-rendering).
@@ -172,11 +180,23 @@ def tint(im, how, acc):
         top = base.copy(); top.putalpha(a); res.alpha_composite(top); return res
     out = out.convert('RGBA'); out.putalpha(a); return out
 
+def svg_sprite(svg, w=600):
+    try: import cairosvg
+    except ImportError:
+        subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', '--break-system-packages', 'cairosvg'], check=False); import cairosvg
+    import io
+    png = cairosvg.svg2png(bytestring=svg.encode(), output_width=w * 2)
+    im = Image.open(io.BytesIO(png)).convert('RGBA'); bb = im.getbbox()
+    if bb: im = im.crop(bb)
+    sc = min(w / im.width, 640 / im.height); im = im.resize((max(1, int(im.width * sc)), max(1, int(im.height * sc))), Image.LANCZOS)
+    return K.shadowed(im)
+
 def sprite(hero, style):
     key = (json.dumps(hero, sort_keys=True), style)
     if key not in _sp:
         kd = hero.get('kind', 'coin')
-        if kd == 'chart': im = chart(hero.get('bars'))
+        if kd == 'svg': im = svg_sprite(hero['svg'], int(hero.get('w', 600)))
+        elif kd == 'chart': im = chart(hero.get('bars'))
         elif kd == 'magnifier': im = magnifier()
         elif kd in ('coins', 'coins_fall', 'coin'): im = K.coin()
         else: im = K.sprite(hero)
@@ -205,7 +225,7 @@ def note_sprite():
 _gm = {}
 def line(cv, P, items, base, t, t0, keyfx='pop', align='c', ax=None, stagger=.10, dur=.38, maxw=950):
     ax = (M.W / 2 if align == 'c' else 80 if align == 'l' else M.W - 80) if ax is None else ax
-    items = [(it[0], it[1], Z(it[2]), it[3], (it[4] if len(it) > 4 else {})) for it in items]
+    items = [(it[0], ('black' if ('₹' in it[0] and it[1] == 'archivo') else it[1]), Z(it[2]), it[3], (it[4] if len(it) > 4 else {})) for it in items]
     ws = [font(fk, sz).getlength(tx) for tx, fk, sz, ck, o in items]
     gaps = [0] + [it[2] * .28 for it in items[1:]]
     tot = sum(ws) + sum(gaps)
@@ -362,7 +382,7 @@ def chrome(d, P, i, n):
 def render(spec, i, t):
     style, sc, mode, P, lay, ent = ctx(spec, i); n = len(spec['scenes']); typ = sc.get('type', 'title')
     img, win = bg(style, mode); cv = img.copy(); d = ImageDraw.Draw(cv, 'RGBA')
-    hd = sc.get('hero', {'kind': {'warn': 'coins_fall', 'cta': 'calculator', 'ring': 'hourglass'}.get(typ, 'coin')})
+    hd = sc.get('hero', {'kind': {'warn': 'coins_fall', 'cta': 'calculator', 'ring': 'hourglass', 'stamp': 'document', 'title': 'coin'}.get(typ, 'none')})
     kd = hd.get('kind', 'coin'); spr = sprite(hd, style) if kd != 'none' else None
     L = LAY['cmid' if typ == 'warn' else ('ctop' if typ in ('ring', 'cta') else lay)]
     if typ == 'title':
@@ -378,6 +398,14 @@ def render(spec, i, t):
                 for j, s_ in enumerate(sc['note'][:3]):
                     line(cv, P, [(s_, 'reg', 25, 'grey')], Y(1750) + j * Z(36), t, 1.8 + j * .05, 'fade', 'l' if L['al'] != 'r' else 'r', dur=.5)
         if sc.get('foot'): line(cv, P, [(sc['foot'], 'med', 36, 'grey')], Y(1820 if L['al'] in ('l', 'r') and L['ys'][0] > 1000 else 1730), t, 2.0, 'fade', 'c', dur=.5)
+    elif typ in ('split', 'list', 'counter', 'timeline', 'chat', 'type', 'compare'):
+        if style == 'spot' and mode == 'D': decor_pre(cv, d, style, mode, P, t, i, L, 540, Y(1250)) if typ == 'counter' else None
+        elif style == 'blue' and mode == 'L' and typ in ('type', 'counter'): decor_pre(cv, d, style, mode, P, t, i, L, 540, Y(1250))
+        elif style == 'neon': decor_pre(cv, d, style, mode, P, t, i, L, 540, Y(1250))
+        {'split': r_split, 'list': r_list, 'counter': r_counter, 'timeline': r_timeline, 'chat': r_chat, 'type': r_type, 'compare': r_compare}[typ](cv, d, P, style, sc, t)
+        if style == 'neon' and typ == 'counter': burst(cv, t, 1.9, M.W / 2, Y(1000), 10, 5)
+    elif typ == 'stamp':
+        r_stamp(cv, d, P, style, sc, t, spr)
     elif typ == 'ring':
         C = (540, Y(1240)); R = Z(300)
         decor_pre(cv, d, style, mode, P, t, i, L, C[0], C[1])
@@ -447,7 +475,152 @@ def render(spec, i, t):
     if win is not None: arr = arr * win
     return Image.fromarray(arr.clip(0, 255).astype(np.uint8))
 
-def durs_of(spec): return [float(s.get('dur', K.DEF[s.get('type', 'title')])) for s in spec['scenes']]
+
+# ---------------- extra expression scenes ----------------
+def inr(n):
+    s_ = str(int(n));
+    if len(s_) <= 3: return s_
+    head, tail = s_[:-3], s_[-3:]; parts = []
+    while len(head) > 2: parts.insert(0, head[-2:]); head = head[:-2]
+    if head: parts.insert(0, head)
+    return ','.join(parts + [tail])
+
+def hdr2(cv, P, style, sc, t, y1=360, y2=600):
+    s = ST[style]; sm = sc.get('small', ''); bg_ = sc.get('big', '')
+    if style == 'spot': sm, bg_ = sm.lower(), bg_.lower()
+    if style == 'red': sm, bg_ = sm.upper(), bg_.upper()
+    if sm: line(cv, P, [(sm, s['small'], 64, 'ink')], Y(y1), t, .1, s['key'])
+    if bg_:
+        bf = s['big'] if not ('₹' in bg_ and s['big'] == 'archivo') else 'black'
+        line(cv, P, [(bg_, bf, fit(bg_, bf, 230 if M.H == 1920 else 200, 940), 'acc' if style == 'neon' else 'ink', {'key': 1})], Y(y2), t, .3, s['key'])
+
+def r_split(cv, d, P, style, sc, t):
+    """myth vs fact"""
+    s = ST[style]; W = M.W; mid = Y(980)
+    a = eoc((t - .1) / .5)
+    d.rectangle([0, mid, W, M.H], fill=lerpc(P['bg'], P['ink'], .08 * a))
+    line(cv, P, [('MYTH', s['strong'] if style != 'red' else 'anton', 60, 'grey')], Y(330), t, .1, 'fade')
+    line(cv, P, [(sc.get('myth', ''), s['ital'], 78, 'ink')], Y(560), t, .3, 'fade', maxw=940)
+    p = eio((t - 1.1) / .5)
+    if p > 0:
+        w2 = font(s['ital'], Z(78)).getlength(sc.get('myth', '')); w2 = min(w2, 940)
+        x0 = W / 2 - w2 / 2; d.line([(x0, Y(535)), (x0 + w2 * p, Y(535))], fill=ST[style]['D']['acc'] if style != 'neon' else (255, 70, 70), width=int(Z(10)))
+    line(cv, P, [('FACT', s['strong'] if style != 'red' else 'anton', 60, 'acc')], Y(1150), t, 1.5, 'fade')
+    ft = sc.get('fact', ''); words = ft.split(); half = (len(words) + 1) // 2
+    l1, l2 = ' '.join(words[:half]), ' '.join(words[half:])
+    line(cv, P, [(l1, s['big'], fit(l1, s['big'], 130, 940), 'ink', {'key': 1})], Y(1380), t, 1.8, s['key'], maxw=940)
+    if l2: line(cv, P, [(l2, s['big'], fit(l2, s['big'], 130, 940), 'acc')], Y(1560), t, 2.1, s['key'], maxw=940)
+
+def r_list(cv, d, P, style, sc, t):
+    hdr2(cv, P, style, sc, t)
+    items = sc.get('items', [])[:5]; s = ST[style]; y0 = 820; step = 190 if len(items) <= 4 else 160
+    for j, it in enumerate(items):
+        ti = t - (.9 + .45 * j); a = cl(ti / .35)
+        if a <= 0: continue
+        y = Y(y0 + j * step); x = 130; b = Z(70)
+        d.rounded_rectangle([x, y - b / 2, x + b, y + b / 2], int(Z(16)), outline=P['ink'], width=4)
+        c = eoc((ti - .2) / .3)
+        if c > 0:
+            d.line([(x + b * .2, y), (x + b * .42, y + b * .22 * c)], fill=P['acc'], width=int(Z(10)))
+            if c > .5: d.line([(x + b * .42, y + b * .22), (x + b * .42 + b * .45 * (c - .5) * 2, y + b * .22 - b * .5 * (c - .5) * 2)], fill=P['acc'], width=int(Z(10)))
+        line(cv, P, [(it, s['strong'] if style != 'spot' else 'popM', 58, 'ink')], y + Z(20), ti, 0, 'fade', 'l', x + b + Z(36), dur=.35, maxw=800)
+
+def r_counter(cv, d, P, style, sc, t):
+    s = ST[style]
+    if sc.get('small'): line(cv, P, [(sc['small'], s['small'], 70, 'ink')], Y(640), t, .1, s['key'])
+    v = float(sc.get('value', 100)); p = eoc((t - .4) / 1.6); cur = v * p
+    txt = sc.get('prefix', '') + (inr(cur) if v >= 1000 else (f'{cur:.0f}' if v >= 10 else f'{cur:.1f}')) + sc.get('suffix', '')
+    full = sc.get('prefix', '') + (inr(v) if v >= 1000 else f'{v:g}') + sc.get('suffix', '')
+    bf = s['big'] if not (('₹' in full) and s['big'] == 'archivo') else 'black'
+    sz = fit(full, bf, 330, 960)
+    line(cv, P, [(txt, bf, sz, 'acc')], Y(1000), t, .35, 'fade', dur=.2)
+    if p > .98 and s['key'] == 'glow': pass
+    if sc.get('line'): line(cv, P, styled(style, sc['line'], 84), Y(1150), t, 1.9, s['key'])
+    if sc.get('foot'): line(cv, P, [(sc['foot'], 'med', 40, 'grey')], Y(1260), t, 2.2, 'fade', dur=.5)
+    r = Z(380) * eoc((t - .2) / 1.); 
+    if r > 2: d.arc([M.W / 2 - r, Y(920) - r, M.W / 2 + r, Y(920) + r], -90, -90 + 360 * p, fill=lerpc(P['bg'], P['acc'], .5), width=int(Z(8)))
+
+def r_timeline(cv, d, P, style, sc, t):
+    hdr2(cv, P, style, sc, t)
+    ev = sc.get('events', [])[:5]; s = ST[style]; x = 220; y0, y1 = 820, 1760
+    p = eio((t - .7) / 1.4); d.line([(x, Y(y0)), (x, Y(lerp(y0, y1, p)))], fill=P['ink'], width=4)
+    step = (y1 - y0) / max(1, len(ev) - 1) if len(ev) > 1 else 0
+    for j, e in enumerate(ev):
+        ti = t - (.9 + .4 * j); a = cl(ti / .35)
+        if a <= 0: continue
+        y = Y(y0 + j * step); hot = len(e) > 2 and e[2]; r = Z(18 if hot else 12) * eob(a)
+        d.ellipse([x - r, y - r, x + r, y + r], fill=P['acc'] if hot else P['ink'])
+        line(cv, P, [(e[0], s['big'], 76, 'acc' if hot else 'ink')], y - Z(4), ti, 0, 'fade', 'l', x + Z(60), dur=.35, maxw=700)
+        line(cv, P, [(e[1], s['small'], 44, 'grey')], y + Z(56), ti, .1, 'fade', 'l', x + Z(60), dur=.35, maxw=700)
+
+def r_chat(cv, d, P, style, sc, t):
+    if sc.get('small'): line(cv, P, [(sc['small'], ST[style]['small'], 56, 'grey')], Y(330), t, .1, 'fade')
+    msgs = sc.get('messages', [])[:5]; y = Y(520)
+    dark = sum(P['bg']) < 300
+    for j, (who, tx) in enumerate(msgs):
+        ti = t - (.5 + .9 * j); a = cl(ti / .3)
+        if a <= 0: break
+        me = who == 'me'; f = font('med', Z(50)); words = tx.split(); lines_ = []; cur = ''
+        for w_ in words:
+            if f.getlength(cur + ' ' + w_) > Z(700): lines_.append(cur); cur = w_
+            else: cur = (cur + ' ' + w_).strip()
+        lines_.append(cur); lh = Z(64); bh = len(lines_) * lh + Z(40); bw = max(f.getlength(l_) for l_ in lines_) + Z(56)
+        typing = ti < .35 and not me
+        if typing: bw, bh = Z(150), Z(80)
+        x0 = M.W - 70 - bw if me else 70; yy = y + (1 - eoc(a)) * 40
+        fill = (P['acc'] if me else ((50, 54, 62) if dark else (255, 255, 255)))
+        d.rounded_rectangle([x0 + 6, yy + 8, x0 + bw + 6, yy + bh + 8], int(Z(30)), fill=(0, 0, 0, 40))
+        d.rounded_rectangle([x0, yy, x0 + bw, yy + bh], int(Z(30)), fill=fill)
+        lum = .3 * fill[0] + .59 * fill[1] + .11 * fill[2]; tc = (20, 22, 26) if lum > 150 else (250, 250, 250)
+        if typing:
+            for k2 in range(3):
+                ph = (ti * 6 + k2) % 3; r2 = Z(9) + (Z(4) if ph < 1 else 0)
+                d.ellipse([x0 + Z(40) + k2 * Z(35) - r2, yy + bh / 2 - r2, x0 + Z(40) + k2 * Z(35) + r2, yy + bh / 2 + r2], fill=(150, 150, 150))
+        else:
+            for k2, l_ in enumerate(lines_): d.text((x0 + Z(28), yy + Z(20) + k2 * lh), l_, font=f, fill=tc)
+        y += bh + Z(40)
+
+def r_stamp(cv, d, P, style, sc, t, spr):
+    hdr2(cv, P, style, sc, t, 360, 560)
+    if spr is not None: K.place(cv, spr, M.W / 2, Y(1180) + math.sin(t * 1.5) * 5, .95)
+    a = cl((t - 1.0) / .35)
+    if a > 0:
+        word = sc.get('stamp', 'PENALTY'); s_ = lerp(3., 1., eoc(a)); col = (200, 40, 40) if sum(P['bg']) > 400 else (255, 255, 255)
+        f = font('anton', Z(150)); w = f.getlength(word) + Z(80); h = Z(210)
+        st = Image.new('RGBA', (int(w + 40), int(h + 40)), (0, 0, 0, 0)); sd = ImageDraw.Draw(st)
+        sd.rounded_rectangle([20, 20, w + 20, h + 20], int(Z(24)), outline=col + (230,), width=int(Z(14)))
+        sd.text(((w + 40) / 2, (h + 40) / 2), word, font=f, fill=col + (230,), anchor='mm')
+        st = st.rotate(-12, Image.BICUBIC, expand=True); st = st.resize((int(st.width * s_), int(st.height * s_)), Image.BILINEAR)
+        sh = (1 - a) * 0 + (14 * max(0, 1 - (t - 1.35) / .3) if t > 1.35 else 0)
+        alpha = st.split()[3].point(lambda v, a=a: int(v * min(1, a * 2)))
+        cv.paste(st.convert('RGB'), (int(M.W / 2 - st.width / 2 + math.sin(t * 80) * sh), int(Y(1220) - st.height / 2)), alpha)
+    if sc.get('line'): line(cv, P, styled(style, sc['line'], 70), Y(1760), t, 1.6, ST[style]['key'])
+
+def r_type(cv, d, P, style, sc, t):
+    """full-screen kinetic typography: lines appear one by one, sizes alternate"""
+    s = ST[style]; rows = sc.get('lines', [])[:6]; y = 520 if len(rows) > 4 else 640
+    for j, row in enumerate(rows):
+        txt, kind = (row if isinstance(row, list) else [row, 'big' if j % 2 else 'small'])
+        fk, sz, ck = {'big': (s['big'], 200, 'ink'), 'acc': (s['big'], 200, 'acc'), 'small': (s['small'], 70, 'ink'), 'ital': (s['ital'], 96, 'grey')}.get(kind, (s['small'], 70, 'ink'))
+        if style == 'red': txt = txt.upper()
+        if style == 'spot': txt = txt.lower()
+        sz = fit(txt, fk, sz, 960); y += sz * .95 if kind in ('big', 'acc') else sz * 1.3
+        line(cv, P, [(txt, fk, sz, ck, {'key': kind in ('big', 'acc')})], Y(y), t, .15 + .45 * j, s['key'], maxw=960)
+        y += 30
+
+def r_compare(cv, d, P, style, sc, t):
+    hdr2(cv, P, style, sc, t)
+    s = ST[style]; A = sc.get('a', ['Before', 40, '']); B = sc.get('b', ['After', 100, ''])
+    mx = max(float(A[1]), float(B[1])) or 1; base = Y(1700); H2 = Y(1700) - Y(900)
+    for j, (lab, val, disp) in enumerate([A, B]):
+        p = eoc((t - .8 - .5 * j) / .9); h = H2 * float(val) / mx * p; x = 230 + j * 380; w = 240
+        col = P['grey'] if j == 0 else P['acc']
+        d.rounded_rectangle([x, base - h, x + w, base], int(Z(20)), fill=col)
+        line(cv, P, [(lab, s['strong'], 48, 'ink')], base + Z(70), t, .8 + .5 * j, 'fade', 'c', x + w / 2, maxw=360)
+        if p > .3: line(cv, P, [(disp or str(val), s['big'], 80, 'acc' if j else 'ink')], base - h - Z(30), t, 1.2 + .5 * j, 'fade', 'c', x + w / 2, maxw=360)
+
+DEF2 = dict(K.DEF, split=4.2, list=4.6, counter=3.8, timeline=4.6, chat=4.8, stamp=3.8, type=3.6, compare=4.2)
+def durs_of(spec): return [float(s.get('dur', DEF2[s.get('type', 'title')])) for s in spec['scenes']]
 
 def scene_img(spec, i, t, push=True):
     img = render(spec, i, t)

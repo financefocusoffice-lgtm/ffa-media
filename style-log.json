@@ -1,1 +1,87 @@
-{"2026-12-05":"old","2026-12-06":"old","2026-12-07":"old","2026-12-08":"paper","2026-12-09":"paper"}
+{
+ "2026-12-05": {
+  "style": "old",
+  "scenes": [
+   "title",
+   "title",
+   "ring",
+   "warn",
+   "cta"
+  ],
+  "heroes": [
+   "calendar",
+   "document",
+   "hourglass",
+   "coins_fall",
+   "calculator"
+  ]
+ },
+ "2026-12-06": {
+  "style": "old",
+  "scenes": [
+   "title",
+   "title",
+   "ring",
+   "warn",
+   "cta"
+  ],
+  "heroes": [
+   "calendar",
+   "document",
+   "hourglass",
+   "coins_fall",
+   "calculator"
+  ]
+ },
+ "2026-12-07": {
+  "style": "old",
+  "scenes": [
+   "title",
+   "title",
+   "ring",
+   "warn",
+   "cta"
+  ],
+  "heroes": [
+   "calendar",
+   "document",
+   "hourglass",
+   "coins_fall",
+   "calculator"
+  ]
+ },
+ "2026-12-08": {
+  "style": "paper",
+  "scenes": [
+   "title",
+   "title",
+   "ring",
+   "warn",
+   "cta"
+  ],
+  "heroes": [
+   "calendar",
+   "document",
+   "hourglass",
+   "coins_fall",
+   "calculator"
+  ]
+ },
+ "2026-12-09": {
+  "style": "paper",
+  "scenes": [
+   "title",
+   "title",
+   "ring",
+   "warn",
+   "cta"
+  ],
+  "heroes": [
+   "calendar",
+   "document",
+   "hourglass",
+   "coins_fall",
+   "calculator"
+  ]
+ }
+}
