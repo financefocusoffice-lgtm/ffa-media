@@ -112,5 +112,30 @@
    "list|blue|none|4 checkboxes|AIS, interest, deductions, refund bank",
    "cta|blue|svg:laptop-checked-return-chat-bubble|Fix it this week|laptop review"
   ]
+ },
+ "2026-12-11": {
+  "style": "orbit",
+  "topic": "31 Dec five deadlines roundup (promotional)",
+  "scenes": [
+   "title",
+   "list",
+   "counter",
+   "split",
+   "cta"
+  ],
+  "heroes": [
+   "svg:wall-calendar-31-with-five-sticky-tabs",
+   "none",
+   "none",
+   "none",
+   "svg:filing-tray-ticked-documents"
+  ],
+  "fingerprints": [
+   "title|orbit|svg:wall-calendar-31-with-five-sticky-tabs|centre headline under hero|one date five deadlines",
+   "list|orbit|none|5 checkboxes|five filings due 31 Dec",
+   "counter|orbit|none|count-up ring|20 days left till 31 Dec",
+   "split|orbit|none|myth strike / fact|extension will come vs none announced",
+   "cta|orbit|svg:filing-tray-ticked-documents|We'll close it|send what's pending"
+  ]
  }
 }
