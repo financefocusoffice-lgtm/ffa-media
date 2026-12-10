@@ -1,0 +1,147 @@
+{
+ "source": "https://financefocusadvisory.netlify.app/ (59 services, 9 areas + other requirements)",
+ "areas": {
+  "Business Setup & Registration": [
+   "Private Limited Company Registration",
+   "LLP Registration",
+   "Partnership Firm Setup",
+   "Proprietorship Setup",
+   "Certificate of Incorporation (COI)",
+   "MOA & AOA",
+   "PAN & TAN",
+   "DIN",
+   "Digital Signature Certificate (DSC)",
+   "Trade License",
+   "Shop & Establishment (Labour) License",
+   "MSME / Udyam Registration"
+  ],
+  "Accounting & Finance": [
+   "Accounting & Bookkeeping",
+   "Bank Reconciliation",
+   "Receivables & Payables",
+   "Financial Statements",
+   "MIS / Management Reporting"
+  ],
+  "Taxation & TDS": [
+   "Income Tax / ITR Filing",
+   "Tax Planning & Advisory",
+   "TDS Calculation & Returns",
+   "TDS Certificates",
+   "Tax Compliance"
+  ],
+  "GST Registration & Compliance": [
+   "GST Registration",
+   "GST Return Filing",
+   "GST Reconciliation",
+   "GST Compliance"
+  ],
+  "Payroll & Employee Compliance": [
+   "Payroll Processing",
+   "Salary & Payslip Management",
+   "PF & ESI Compliance",
+   "Professional Tax",
+   "Employee TDS",
+   "Labour Law Compliance"
+  ],
+  "ROC / MCA Compliance": [
+   "ROC / MCA Annual Filings",
+   "Company / LLP Compliance",
+   "Director Compliance",
+   "Event-Based Filings",
+   "Company / LLP Changes",
+   "Statutory Registers & Records",
+   "Regulatory Guidance",
+   "Ongoing Compliance Assistance"
+  ],
+  "Audit & Certifications": [
+   "Statutory Audit",
+   "Tax Audit",
+   "Turnover Certificates",
+   "Financial Certifications",
+   "UDIN-related Certifications",
+   "Financial Statements & Reports"
+  ],
+  "Financial Reporting & Advisory": [
+   "Financial Projections",
+   "Project Reports",
+   "CMA / Financial Reports",
+   "Cash Flow Analysis",
+   "Budgeting & Forecasting",
+   "Profitability & Working Capital Analysis",
+   "Business & Financial Advisory"
+  ],
+  "Notices & Representation": [
+   "Income Tax Notices",
+   "GST Notices",
+   "TDS Notices",
+   "Assessment-related Matters",
+   "Replies & Documentation",
+   "Representation, wherever applicable"
+  ]
+ },
+ "audiences": [
+  "Startups",
+  "Proprietorships",
+  "Partnerships",
+  "LLPs",
+  "Private Limited Companies",
+  "Growing Businesses",
+  "Manufacturers",
+  "Traders",
+  "Tech Companies",
+  "Corporates",
+  "Professionals",
+  "Movie Industry",
+  "Retailers",
+  "E-commerce",
+  "Real Estate & Construction",
+  "Healthcare",
+  "Education",
+  "Hospitality",
+  "Exporters & Importers",
+  "Logistics & Transport",
+  "Agriculture & Allied",
+  "Trusts & NGOs",
+  "Freelancers",
+  "Service Providers",
+  "Consultants",
+  "Salaried employees"
+ ],
+ "coverage": {
+  "2026-12-05": {
+   "area": "GST Registration & Compliance",
+   "service": "GST Return Filing",
+   "angle": "deadline"
+  },
+  "2026-12-06": {
+   "area": "ROC / MCA Compliance",
+   "service": "ROC / MCA Annual Filings",
+   "angle": "deadline"
+  },
+  "2026-12-07": {
+   "area": "GST Registration & Compliance",
+   "service": "GST Compliance",
+   "angle": "deadline"
+  },
+  "2026-12-08": {
+   "area": "Taxation & TDS",
+   "service": "Tax Compliance",
+   "angle": "deadline"
+  },
+  "2026-12-09": {
+   "area": "GST Registration & Compliance",
+   "service": "GST Return Filing",
+   "angle": "deadline"
+  },
+  "2026-12-10": {
+   "area": "Taxation & TDS",
+   "service": "Income Tax / ITR Filing",
+   "angle": "deadline"
+  },
+  "2026-12-11": {
+   "area": "Taxation & TDS",
+   "service": "Income Tax / ITR Filing",
+   "angle": "deadline"
+  }
+ }
+}
