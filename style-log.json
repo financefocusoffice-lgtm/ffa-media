@@ -114,28 +114,32 @@
   ]
  },
  "2026-12-11": {
-  "style": "orbit",
-  "topic": "31 Dec five deadlines roundup (promotional)",
+  "style": "spot",
+  "topic": "Income-tax Act 2025 new section numbers (replaced 31 Dec roundup)",
+  "name": "itact1211",
   "scenes": [
-   "title",
-   "list",
-   "counter",
+   "type",
+   "map",
    "split",
+   "counter",
+   "stamp",
    "cta"
   ],
   "heroes": [
-   "svg:wall-calendar-31-with-five-sticky-tabs",
    "none",
    "none",
    "none",
-   "svg:filing-tray-ticked-documents"
+   "none",
+   "svg:fd-passbook-and-form121-sheet",
+   "svg:income-tax-act-2025-book-on-stand"
   ],
   "fingerprints": [
-   "title|orbit|svg:wall-calendar-31-with-five-sticky-tabs|centre headline under hero|one date five deadlines",
-   "list|orbit|none|5 checkboxes|five filings due 31 Dec",
-   "counter|orbit|none|count-up ring|20 days left till 31 Dec",
-   "split|orbit|none|myth strike / fact|extension will come vs none announced",
-   "cta|orbit|svg:filing-tray-ticked-documents|We'll close it|send what's pending"
+   "type|spot|none|3 lines light/big/italic on halftone|sections renumbered",
+   "map|spot|none|5 rows old struck -> new|80C 80D 87A 115BAC 139 to new numbers",
+   "split|spot|none|myth strike / fact|deductions gone vs new number",
+   "counter|spot|none|count-up to Sec 393 on dark|all TDS in one section",
+   "stamp|spot|svg:fd-passbook-and-form121-sheet|FORM 121 stamp|15G+15H merged",
+   "cta|spot|svg:income-tax-act-2025-book-on-stand|spotlight disc|save this list"
   ]
  }
 }
