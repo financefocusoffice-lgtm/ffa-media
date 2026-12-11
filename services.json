@@ -143,6 +143,12 @@
    "service": "Tax Planning & Advisory",
    "audience": "Salaried employees",
    "angle": "law change explainer: new Income-tax Act section numbers"
+  },
+  "2026-12-12": {
+   "area": "Financial Reporting & Advisory",
+   "service": "CMA / Financial Reports",
+   "audience": "Manufacturers",
+   "angle": "business growth: turnover method 20%/5% and what CMA data holds"
   }
  }
 }

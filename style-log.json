@@ -141,5 +141,31 @@
    "stamp|spot|svg:fd-passbook-and-form121-sheet|FORM 121 stamp|15G+15H merged",
    "cta|spot|svg:income-tax-act-2025-book-on-stand|spotlight disc|save this list"
   ]
+ },
+ "2026-12-12": {
+  "style": "orbit",
+  "topic": "CMA data for bank working capital loans (manufacturers)",
+  "name": "cma1212",
+  "scenes": [
+   "title",
+   "compare",
+   "list",
+   "warn",
+   "cta"
+  ],
+  "heroes": [
+   "svg:factory-with-cma-report-card",
+   "none",
+   "none",
+   "coins(builtin)",
+   "svg:bank-building-with-approved-file"
+  ],
+  "fingerprints": [
+   "title|orbit|svg:factory-with-cma-report-card|headline over factory + orbit ring|what banks read first",
+   "compare|orbit|none|two bars grey vs lime|margin 5L vs bank 20L on 1 crore turnover",
+   "list|orbit|none|5 checkboxes|CMA forms: limits, operating stmt, BS analysis, CA vs CL, fund flow",
+   "warn|orbit|coins|dark field RED FLAG lime|projected sales above GST returns",
+   "cta|orbit|svg:bank-building-with-approved-file|BUILD IT RIGHT|bank with ticked loan file"
+  ]
  }
 }
