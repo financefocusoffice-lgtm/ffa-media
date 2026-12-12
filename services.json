@@ -149,6 +149,12 @@
    "service": "CMA / Financial Reports",
    "audience": "Manufacturers",
    "angle": "business growth: turnover method 20%/5% and what CMA data holds"
+  },
+  "2026-12-13": {
+   "area": "Notices & Representation",
+   "service": "GST Notices",
+   "audience": "Traders",
+   "angle": "case-style story: ITC claimed beyond GSTR-2B triggers DRC-01C (Rule 88D), 7-day reply, GSTR-1 block"
   }
  }
 }

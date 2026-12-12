@@ -167,5 +167,32 @@
    "warn|orbit|coins|dark field RED FLAG lime|projected sales above GST returns",
    "cta|orbit|svg:bank-building-with-approved-file|BUILD IT RIGHT|bank with ticked loan file"
   ]
+ },
+ "2026-12-13": {
+  "style": "red",
+  "scenes": [
+   "title",
+   "chat",
+   "compare",
+   "counter",
+   "list",
+   "cta"
+  ],
+  "heroes": [
+   "svg:notice-envelope-on-shop-counter-awning",
+   "none",
+   "none",
+   "none",
+   "none",
+   "svg:laptop-with-red-shield-tick"
+  ],
+  "fingerprints": [
+   "title|red|svg:notice-envelope-on-shop-counter-awning|headline over shop counter with notice|trader GST notice DRC-01C",
+   "chat|red|none|4 msgs trader vs CA|supplier never filed GSTR-1",
+   "compare|red|none|two bars 2B vs 3B|ITC 90L shown vs 1.2Cr claimed",
+   "counter|red|none|count-up to 7 DAYS|Part B reply window, GSTR-1 block",
+   "list|red|none|4 checkboxes|monthly 2B match routine",
+   "cta|red|svg:laptop-with-red-shield-tick|DON'T IGNORE IT|reply to notice in time"
+  ]
  }
 }
