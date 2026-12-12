@@ -529,7 +529,7 @@ def r_counter(cv, d, P, style, sc, t):
     s = ST[style]
     if sc.get('small'): line(cv, P, [(sc['small'], s['small'], 70, 'ink')], Y(640), t, .1, s['key'])
     v = float(sc.get('value', 100)); p = eoc((t - .4) / 1.6); cur = v * p
-    txt = sc.get('prefix', '') + (inr(cur) if v >= 1000 else (f'{cur:.0f}' if v >= 10 else f'{cur:.1f}')) + sc.get('suffix', '')
+    txt = sc.get('prefix', '') + (inr(cur) if v >= 1000 else (f'{cur:.0f}' if (v >= 10 or float(v).is_integer()) else f'{cur:.1f}')) + sc.get('suffix', '')
     full = sc.get('prefix', '') + (inr(v) if v >= 1000 else f'{v:g}') + sc.get('suffix', '')
     bf = s['big'] if not (('₹' in full) and s['big'] == 'archivo') else 'black'
     sz = fit(full, bf, 330, 960)
