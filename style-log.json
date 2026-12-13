@@ -194,5 +194,29 @@
    "list|red|none|4 checkboxes|monthly 2B match routine",
    "cta|red|svg:laptop-with-red-shield-tick|DON'T IGNORE IT|reply to notice in time"
   ]
+ },
+ "2026-12-14": {
+  "style": "neon",
+  "scenes": [
+   "counter",
+   "stamp",
+   "map",
+   "warn",
+   "cta"
+  ],
+  "heroes": [
+   "svg:two-coin-stacks-grey-vs-neon-arrow",
+   "svg:payslip-with-highlighted-basic-row",
+   "none",
+   "svg:contract-with-1-calendar",
+   "svg:laptop-salary-pie-half-and-chai-cup"
+  ],
+  "fingerprints": [
+   "counter|neon|svg:two-coin-stacks-grey-vs-neon-arrow|no ring, drawing below number|+67% gratuity when basic is 30%",
+   "stamp|neon|svg:payslip-with-highlighted-basic-row|50% RULE stamp on payslip|wages at least half of pay",
+   "map|neon|none|3 rows labelled old struck -> new|gratuity base 18K to 30K, per year and 5 years",
+   "warn|neon|svg:contract-with-1-calendar|dark red field 1 YEAR|fixed-term gratuity after 1 year not 5",
+   "cta|neon|svg:laptop-salary-pie-half-and-chai-cup|CHECK THE MIX|review salary structure"
+  ]
  }
 }

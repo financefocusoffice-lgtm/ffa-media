@@ -18,7 +18,7 @@ STYLES (pick a different one every day; never repeat any of the last 3 days):
 "seed" changes layouts (text left/right/centre/bottom, object position) and entrances; use the date (MMDD).
 Scene types (mix them; 3-8 scenes; last is always cta):
   title{small,big,line,hero,note,foot}  ring{small,big,labels[[top,bottom,hot]],line,hero}  warn{small,big,line,foot,hero}
-  cta{small,big,big2,hero}  split{myth,fact}  list{small,big,items[3-5]}  counter{small,prefix,value,suffix,line,foot}
+  cta{small,big,big2,hero}  split{myth,fact}  list{small,big,items[3-5]}  counter{small,prefix,value,suffix,line,foot,hero(optional drawing below),ring(false hides the arc)}
   timeline{small,big,events[[date,label,hot]]}  chat{small,messages[["them"|"me",text]],big(optional punch line under the chat)}  stamp{small,big,stamp,line,hero}
   map{small,big,heads[old,new],rows[[old,new]x2-6]}  type{lines[[text,"small"|"big"|"acc"|"ital"]]}  compare{small,big,a[label,value,display],b[label,value,display]}
 NEW DRAWINGS: any hero can be {"kind":"svg","svg":"<svg viewBox='0 0 600 600' ...>...</svg>"} - draw a fresh, topic-specific
@@ -404,6 +404,8 @@ def render(spec, i, t):
         elif style == 'neon': decor_pre(cv, d, style, mode, P, t, i, L, 540, Y(1250))
         {'split': r_split, 'list': r_list, 'counter': r_counter, 'timeline': r_timeline, 'chat': r_chat, 'type': r_type, 'compare': r_compare, 'map': r_map}[typ](cv, d, P, style, sc, t)
         if style == 'neon' and typ == 'counter': burst(cv, t, 1.9, M.W / 2, Y(1000), 10, 5)
+        if typ == 'counter' and spr is not None:  # optional drawing under the number (added 13 Dec 2026)
+            K.place(cv, spr, M.W / 2, Y(1560) + math.sin(t * 1.6) * 6, .78 * eob(cl((t - 1.2) / .6)))
     elif typ == 'stamp':
         r_stamp(cv, d, P, style, sc, t, spr)
     elif typ == 'ring':
@@ -537,8 +539,8 @@ def r_counter(cv, d, P, style, sc, t):
     if p > .98 and s['key'] == 'glow': pass
     if sc.get('line'): line(cv, P, styled(style, sc['line'], 84), Y(1150), t, 1.9, s['key'])
     if sc.get('foot'): line(cv, P, [(sc['foot'], 'med', 40, 'grey')], Y(1260), t, 2.2, 'fade', dur=.5)
-    r = Z(380) * eoc((t - .2) / 1.); 
-    if r > 2: d.arc([M.W / 2 - r, Y(920) - r, M.W / 2 + r, Y(920) + r], -90, -90 + 360 * p, fill=lerpc(P['bg'], P['acc'], .5), width=int(Z(8)))
+    r = Z(380) * eoc((t - .2) / 1.)
+    if r > 2 and sc.get('ring', True): d.arc([M.W / 2 - r, Y(920) - r, M.W / 2 + r, Y(920) + r], -90, -90 + 360 * p, fill=lerpc(P['bg'], P['acc'], .5), width=int(Z(8)))
 
 def r_timeline(cv, d, P, style, sc, t):
     hdr2(cv, P, style, sc, t)

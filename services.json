@@ -155,6 +155,12 @@
    "service": "GST Notices",
    "audience": "Traders",
    "angle": "case-style story: ITC claimed beyond GSTR-2B triggers DRC-01C (Rule 88D), 7-day reply, GSTR-1 block"
+  },
+  "2026-12-14": {
+   "area": "Payroll & Employee Compliance",
+   "service": "Salary & Payslip Management",
+   "audience": "Startups",
+   "angle": "what changed + numbers: labour codes 50% wage rule raises gratuity base (60K pay, 18K basic: 10,385 to 17,308 a year), fixed-term gratuity after 1 year"
   }
  }
 }
