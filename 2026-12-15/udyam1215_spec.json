@@ -23,7 +23,7 @@
   {"type": "list",
    "small": "What Udyam gives you",
    "big": "SHIELD",
-   "items": ["Paid within 45 days", "Interest at 3x bank rate", "Online MSME Samadhaan complaint", "Buyer's tax deduction waits", "Priority sector bank loans"],
+   "items": ["Paid within 45 days", "Interest at 3x bank rate", "MSME Samadhaan complaints", "Buyer's tax deduction waits", "Priority sector bank loans"],
    "vo": "Pay late, and the buyer owes interest at three times the bank rate and loses the tax deduction."},
   {"type": "cta",
    "small": "Not on Udyam yet?",

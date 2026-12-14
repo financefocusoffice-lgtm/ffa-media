@@ -161,6 +161,12 @@
    "service": "Salary & Payslip Management",
    "audience": "Startups",
    "angle": "what changed + numbers: labour codes 50% wage rule raises gratuity base (60K pay, 18K basic: 10,385 to 17,308 a year), fixed-term gratuity after 1 year"
+  },
+  "2026-12-15": {
+   "area": "Business Setup & Registration",
+   "service": "MSME / Udyam Registration",
+   "audience": "Service Providers",
+   "angle": "myth vs fact: Udyam is not only for factories; free Aadhaar+PAN registration; MSMED s.15 45-day payment, s.16 3x bank rate interest, buyer deduction under s.37(2)(g) IT Act 2025 (old 43B(h)); micro limits 2.5 Cr/10 Cr"
   }
  }
 }

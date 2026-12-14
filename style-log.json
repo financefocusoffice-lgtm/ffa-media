@@ -218,5 +218,29 @@
    "warn|neon|svg:contract-with-1-calendar|dark red field 1 YEAR|fixed-term gratuity after 1 year not 5",
    "cta|neon|svg:laptop-salary-pie-half-and-chai-cup|CHECK THE MIX|review salary structure"
   ]
+ },
+ "2026-12-15": {
+  "style": "paper",
+  "scenes": [
+   "split",
+   "title",
+   "timeline",
+   "list",
+   "cta"
+  ],
+  "heroes": [
+   "none",
+   "svg:consultant-desk-laptop-and-udyam-certificate-with-seal",
+   "none",
+   "none",
+   "svg:invoice-with-green-tick-and-45-day-stopwatch"
+  ],
+  "fingerprints": [
+   "split|paper|none|myth struck top / fact two-line bottom panel|Udyam only for factories vs consultants qualify",
+   "title|paper|svg:consultant-desk-laptop-and-udyam-certificate-with-seal|UDYAM headline over desk|free, online, no uploads, Aadhaar and PAN",
+   "timeline|paper|none|4 events vertical day 0/15/45/after|MSMED payment clock for micro and small suppliers",
+   "list|paper|none|5 checkboxes|Udyam shield: 45 days, 3x interest, Samadhaan, buyer deduction, PSL loans",
+   "cta|paper|svg:invoice-with-green-tick-and-45-day-stopwatch|PROTECT YOUR DUES|register on Udyam"
+  ]
  }
 }
