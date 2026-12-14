@@ -1,5 +1,5 @@
 {
- "source": "https://financefocusadvisory.netlify.app/ (59 services, 9 areas + other requirements)",
+ "source": "https://financefocusadvisory.netlify.app/ (59 services, 9 areas + other requirements) + approved service profile brochure profile/service-profile.pdf (16 pages, incl. 15 corporate finance services)",
  "areas": {
   "Business Setup & Registration": [
    "Private Limited Company Registration",
@@ -77,6 +77,23 @@
    "Assessment-related Matters",
    "Replies & Documentation",
    "Representation, wherever applicable"
+  ],
+  "Corporate Finance Services": [
+   "Financial Accounting & Reporting",
+   "Manufacturing Finance & Accounting",
+   "MIS, Budgeting & Financial Analysis",
+   "Working Capital, Receivables & Business Operations",
+   "Financial Systems, ERP & Accounting Software (Oracle ERP, Tally, QuickBooks, Zoho Books, Excel, HRMS)",
+   "Procure-to-Pay (P2P) Operations",
+   "Order-to-Pay (O2P) / Order & Revenue Operations",
+   "Treasury & Banking Operations",
+   "Insurance Operations",
+   "Stakeholder & Process Coordination",
+   "Direct Taxation & TDS (corporate)",
+   "GST & Indirect Taxation (corporate)",
+   "Statutory Audit & Regulatory Compliance support",
+   "Payroll & Employee Taxation",
+   "FEMA & Cross-Border Compliance (ECB, 15CA, STPI/SOFTEX, export)"
   ]
  },
  "audiences": [
