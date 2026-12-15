@@ -430,7 +430,7 @@ def render(spec, i, t):
                 d.text((px, py), str(j + 1), font=font('firaB', Z(40) * max(.1, ps)), fill=P['ink'] if style == 'orbit' else (255, 255, 255), anchor='mm')
             else:
                 pr = Z(13 if hot else 9) * ps; d.ellipse([px - pr, py - pr, px + pr, py + pr], fill=P['acc'] if hot else P['ink'])
-            rr = Z(lerp(400, 440, eoc(a)) + (30 if style in ('orbit', 'blue') else 0)); lx, ly = C[0] + rr * dx, C[1] + rr * dy; lx = cl(lx, 200, M.W - 200)
+            rr = Z(lerp(400, 440, eoc(a)) + (75 if style in ('orbit', 'blue') else 0)); lx, ly = C[0] + rr * dx, C[1] + rr * dy; lx = cl(lx, 200, M.W - 200)
             col = 'acc' if hot else 'ink'
             line(cv, P, [(top, ST[style]['strong'] if style != 'blue' else 'bold', 38, col)], ly - Z(40), ti, 0, ST[style]['key'], 'c', lx, dur=.4, maxw=280)
             line(cv, P, [(botm, ST[style]['big'], 84 if not hot else 96, col)], ly + Z(58), ti, .08, ST[style]['key'], 'c', lx, dur=.4, maxw=280)

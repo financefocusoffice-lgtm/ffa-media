@@ -1,0 +1,135 @@
+{
+ "name": "firm1216",
+ "style": "orbit",
+ "seed": 6216,
+ "no_video": true,
+ "scenes": [
+  {
+   "type": "title",
+   "small": "Still closing your books",
+   "big": "20TH?",
+   "line": [
+    [
+     "of the",
+     "ital"
+    ],
+    [
+     "next month",
+     "acc"
+    ]
+   ],
+   "foot": "Your extended finance department",
+   "hero": {
+    "kind": "svg",
+    "w": 560,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 520'><defs><linearGradient id='t' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#5a5d66'/><stop offset='1' stop-color='#3c3f46'/></linearGradient></defs><ellipse cx='340' cy='495' rx='300' ry='18' fill='#000' opacity='0.10'/><rect x='40' y='380' width='600' height='26' rx='10' fill='url(#t)'/><rect x='90' y='406' width='20' height='84' fill='#3c3f46'/><rect x='570' y='406' width='20' height='84' fill='#3c3f46'/><g><rect x='70' y='300' width='190' height='26' rx='4' fill='#c9cbd1'/><rect x='80' y='326' width='190' height='26' rx='4' fill='#dcdee3'/><rect x='66' y='352' width='200' height='28' rx='4' fill='#b4b7bf'/><rect x='76' y='272' width='180' height='28' rx='4' fill='#e7e8ec'/></g><g transform='translate(300 120)'><rect x='0' y='0' width='220' height='240' rx='16' fill='#ffffff' stroke='#4e5058' stroke-width='6'/><rect x='0' y='0' width='220' height='62' rx='16' fill='#8cd63c'/><rect x='0' y='40' width='220' height='22' fill='#8cd63c'/><circle cx='50' cy='-6' r='10' fill='#4e5058'/><circle cx='170' cy='-6' r='10' fill='#4e5058'/><text x='110' y='190' font-family='sans-serif' font-weight='bold' font-size='120' fill='#4e5058' text-anchor='middle'>20</text></g><g transform='translate(540 230)'><circle cx='0' cy='0' r='66' fill='#ffffff' stroke='#4e5058' stroke-width='8'/><path d='M0 0 L0 -44' stroke='#4e5058' stroke-width='9' stroke-linecap='round'/><path d='M0 0 L32 14' stroke='#8cd63c' stroke-width='8' stroke-linecap='round'/><circle r='8' fill='#4e5058'/></g></svg>"
+   }
+  },
+  {
+   "type": "list",
+   "small": "What late books cost you",
+   "big": "THE COST",
+   "items": [
+    "Decisions on old numbers",
+    "Cash surprises mid-month",
+    "Bank queries stall funding",
+    "Interest and late fees",
+    "Your evenings, every month"
+   ]
+  },
+  {
+   "type": "map",
+   "small": "What we take over",
+   "big": "HANDED OFF",
+   "heads": [
+    "Today",
+    "With us"
+   ],
+   "rows": [
+    [
+     "Late books",
+     "Fixed close day"
+    ],
+    [
+     "No MIS",
+     "Monthly MIS pack"
+    ],
+    [
+     "Payroll by hand",
+     "Payroll, PF, ESI"
+    ],
+    [
+     "Scattered due dates",
+     "Compliance calendar"
+    ],
+    [
+     "Year-end rush",
+     "Quarterly review"
+    ]
+   ]
+  },
+  {
+   "type": "timeline",
+   "small": "How engaging works",
+   "big": "3 STEPS",
+   "events": [
+    [
+     "Step 1",
+     "Share your requirement",
+     false
+    ],
+    [
+     "Step 2",
+     "Scope and timelines in writing",
+     false
+    ],
+    [
+     "Step 3",
+     "Work done, reviewed, delivered",
+     true
+    ],
+    [
+     "Then",
+     "Every month, on schedule",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "lines": [
+    [
+     "Choose how we work",
+     "small"
+    ],
+    [
+     "Retainer",
+     "big"
+    ],
+    [
+     "Outsourced finance",
+     "acc"
+    ],
+    [
+     "Project-based",
+     "big"
+    ],
+    [
+     "Part-time finance support",
+     "ital"
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "small": "Open for new corporate assignments",
+   "big": "WHATSAPP",
+   "big2": "FINANCE",
+   "hero": {
+    "kind": "svg",
+    "w": 560,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 480'><ellipse cx='350' cy='450' rx='320' ry='20' fill='#000' opacity='0.10'/><ellipse cx='350' cy='330' rx='290' ry='70' fill='#55585f'/><ellipse cx='350' cy='318' rx='290' ry='70' fill='#6c6f77'/><g fill='#4e5058'><rect x='60' y='270' width='60' height='90' rx='14'/><rect x='580' y='270' width='60' height='90' rx='14'/><rect x='200' y='206' width='70' height='60' rx='14'/><rect x='430' y='206' width='70' height='60' rx='14'/></g><rect x='220' y='30' width='260' height='170' rx='14' fill='#ffffff' stroke='#4e5058' stroke-width='7'/><rect x='342' y='200' width='16' height='60' fill='#4e5058'/><g><rect x='250' y='130' width='30' height='50' rx='4' fill='#c9cbd1'/><rect x='292' y='110' width='30' height='70' rx='4' fill='#c9cbd1'/><rect x='334' y='90' width='30' height='90' rx='4' fill='#c9cbd1'/><rect x='376' y='70' width='30' height='110' rx='4' fill='#8cd63c'/></g><circle cx='440' cy='80' r='22' fill='#8cd63c'/><path d='M430 80 l7 8 l14 -16' fill='none' stroke='#fff' stroke-width='6' stroke-linecap='round'/><rect x='250' y='300' width='80' height='40' rx='6' fill='#e7e8ec' transform='rotate(-6 290 320)'/><rect x='390' y='296' width='70' height='44' rx='6' fill='#ffffff' transform='rotate(8 425 318)'/></svg>"
+   }
+  }
+ ]
+}
