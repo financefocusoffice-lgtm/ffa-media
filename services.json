@@ -184,6 +184,16 @@
    "service": "MSME / Udyam Registration",
    "audience": "Service Providers",
    "angle": "myth vs fact: Udyam is not only for factories; free Aadhaar+PAN registration; MSMED s.15 45-day payment, s.16 3x bank rate interest, buyer deduction under s.37(2)(g) IT Act 2025 (old 43B(h)); micro limits 2.5 Cr/10 Cr"
+  },
+  "2026-12-16": {
+   "area": "Accounting & Finance",
+   "service": "Bank Reconciliation",
+   "audience": "E-commerce",
+   "angle": "number breakdown: marketplace payout reconciliation; GST TCS 0.5% (s.52, Notf 15/2024) + income tax TDS 0.1% (old 194-O, now s.393) = Rs 72,000/yr on Rs 10L/month sales; claim back; 3 monthly checks settlement vs books, GSTR-1 vs GSTR-8, 26AS vs TDS"
+  },
+  "2026-12-16-firm": {
+   "angle": "firm: outsourced accounting, monthly close and MIS / growing Private Limited companies (owner-run SMEs)",
+   "format": "carousel"
   }
  }
 }

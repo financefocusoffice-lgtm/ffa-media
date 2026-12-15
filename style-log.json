@@ -242,5 +242,56 @@
    "list|paper|none|5 checkboxes|Udyam shield: 45 days, 3x interest, Samadhaan, buyer deduction, PSL loans",
    "cta|paper|svg:invoice-with-green-tick-and-45-day-stopwatch|PROTECT YOUR DUES|register on Udyam"
   ]
+ },
+ "2026-12-16": {
+  "style": "blue",
+  "scenes": [
+   "counter",
+   "list",
+   "ring",
+   "warn",
+   "cta"
+  ],
+  "heroes": [
+   "svg:phone-payout-screen-with-parcel-boxes",
+   "none",
+   "svg:two-statements-overlapping-with-tick-badge",
+   "svg:two-tilted-sheets-with-alert-badge",
+   "svg:balance-scale-parcel-vs-coin-stack"
+  ],
+  "fingerprints": [
+   "counter|blue|svg:phone-payout-screen-with-parcel-boxes|no ring, drawing below number|Rs 72,000 a year held as TCS+TDS credits on 10L/month online sales",
+   "list|blue|none|4 checkboxes deduction: recovery|TCS accept on portal, TDS in ITR, GST on fees ITC, returns credit notes",
+   "ring|blue|svg:two-statements-overlapping-with-tick-badge|3 numbered nodes with labels|monthly checks settlement vs books, GSTR-1 vs GSTR-8, 26AS vs TDS",
+   "warn|blue|svg:two-tilted-sheets-with-alert-badge|dark blue field MISMATCH|GSTR-1 vs marketplace GSTR-8 gap turns into notice",
+   "cta|blue|svg:balance-scale-parcel-vs-coin-stack|RECONCILE MONTHLY|scale balancing parcel and coins"
+  ]
+ },
+ "2026-12-16-firm": {
+  "style": "orbit",
+  "scenes": [
+   "title",
+   "list",
+   "map",
+   "timeline",
+   "type",
+   "cta"
+  ],
+  "heroes": [
+   "svg:desk-with-unclosed-ledgers-calendar-20-and-clock",
+   "none",
+   "none",
+   "none",
+   "none",
+   "svg:boardroom-table-with-dashboard-screen"
+  ],
+  "fingerprints": [
+   "title|orbit|svg:desk-with-unclosed-ledgers-calendar-20-and-clock|headline 20TH? over desk + orbit ring|firm: books closed on 20th of next month",
+   "list|orbit|none|5 checkboxes|firm: cost of late books (decisions, cash, bank, fees, owner time)",
+   "map|orbit|none|5 rows today struck -> with us|firm: late books/no MIS/manual payroll/scattered dates/year-end rush to engagement deliverables",
+   "timeline|orbit|none|4 events vertical step 1-3 + then|firm: 3-step engagement process plus monthly schedule",
+   "type|orbit|none|5 lines small/big/acc/big/ital|firm: engagement models retainer, outsourced, project, part-time",
+   "cta|orbit|svg:boardroom-table-with-dashboard-screen|WHATSAPP FINANCE|open for new corporate assignments"
+  ]
  }
 }
