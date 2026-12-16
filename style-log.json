@@ -293,5 +293,27 @@
    "type|orbit|none|5 lines small/big/acc/big/ital|firm: engagement models retainer, outsourced, project, part-time",
    "cta|orbit|svg:boardroom-table-with-dashboard-screen|WHATSAPP FINANCE|open for new corporate assignments"
   ]
+ },
+ "2026-12-17": {
+  "style": "spot",
+  "scenes": [
+   "title",
+   "compare",
+   "list",
+   "stamp",
+   "cta"
+  ],
+  "heroes": [
+   "svg:retail-shop-front-awning-upi-qr-cash-drawer",
+   "svg:dark-cash-ledger-with-5pct-pie-badge",
+   "svg:phone-falling-cash-bars-with-notes-and-coins"
+  ],
+  "fingerprints": [
+   "title|spot|svg:retail-shop-front-awning-upi-qr-cash-drawer|lowercase question audit? over shop|Rs 3 crore shop, tax audit depends on cash",
+   "compare|spot|none|two bars tall grey vs short white on dark|Shop A 20% cash vs Shop B 3% cash same turnover",
+   "list|spot|none|4 checkboxes on halftone|s.63 rule: 1 crore, 10 crore if cash receipts and payments within 5%",
+   "stamp|spot|svg:dark-cash-ledger-with-5pct-pie-badge|10 CR stamp on dark ledger|UPI shop escapes audit, open cheques count as cash",
+   "cta|spot|svg:phone-falling-cash-bars-with-notes-and-coins|TRACK CASH SHARE|push collections to UPI, monitor monthly"
+  ]
  }
 }

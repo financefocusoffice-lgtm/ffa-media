@@ -194,6 +194,12 @@
   "2026-12-16-firm": {
    "angle": "firm: outsourced accounting, monthly close and MIS / growing Private Limited companies (owner-run SMEs)",
    "format": "carousel"
+  },
+  "2026-12-17": {
+   "area": "Audit & Certifications",
+   "service": "Tax Audit",
+   "audience": "Retailers",
+   "angle": "number comparison + question hook: two shops at Rs 3 crore; s.63 IT Act 2025 (old 44AB) audit above 1 crore, limit 10 crore if cash receipts and cash payments each within 5%; non-account-payee cheques count as cash; UPI/card keeps cash share low"
   }
  }
 }
