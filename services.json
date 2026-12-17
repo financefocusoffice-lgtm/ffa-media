@@ -200,6 +200,16 @@
    "service": "Tax Audit",
    "audience": "Retailers",
    "angle": "number comparison + question hook: two shops at Rs 3 crore; s.63 IT Act 2025 (old 44AB) audit above 1 crore, limit 10 crore if cash receipts and cash payments each within 5%; non-account-payee cheques count as cash; UPI/card keeps cash share low"
+  },
+  "2026-12-18": {
+   "area": "Corporate Finance Services",
+   "service": "Procure-to-Pay (P2P) Operations",
+   "audience": "Real Estate & Construction",
+   "angle": "practical how-to + mistake hook: 3-way match PO vs GRN vs invoice before paying material bills; GST ITC needs actual receipt (s.16(2)(b) CGST); pay supplier within 180 days or reverse ITC with interest, reclaim on payment (Rule 37)"
+  },
+  "2026-12-18-firm": {
+   "angle": "firm: extended finance department for IT/software export units (SOFTEX, export receipts, GST LUT, payroll, TDS, MIS) / IT export companies",
+   "format": "video (WhatsApp-chat enquiry)"
   }
  }
 }

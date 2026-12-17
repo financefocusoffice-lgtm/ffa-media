@@ -315,5 +315,45 @@
    "stamp|spot|svg:dark-cash-ledger-with-5pct-pie-badge|10 CR stamp on dark ledger|UPI shop escapes audit, open cheques count as cash",
    "cta|spot|svg:phone-falling-cash-bars-with-notes-and-coins|TRACK CASH SHARE|push collections to UPI, monitor monthly"
   ]
+ },
+ "2026-12-18": {
+  "style": "red",
+  "scenes": [
+   "warn",
+   "timeline",
+   "split",
+   "counter",
+   "cta"
+  ],
+  "heroes": [
+   "svg:construction-truck-with-cement-bags-and-query-invoice",
+   "svg:stacked-po-grn-invoice-papers-with-clip-and-red-tick"
+  ],
+  "fingerprints": [
+   "warn|red|svg:construction-truck-with-cement-bags-and-query-invoice|STOP headline over material truck|builders paying on invoice alone",
+   "timeline|red|none|4 events vertical 1.PO 2.GRN 3.Invoice Then|3-way match steps before material bill",
+   "split|red|none|myth struck top / fact panel bottom|invoice is not proof of receipt, ITC needs actual receipt",
+   "counter|red|none|no ring, count-up to 180 DAYS|pay supplier within 180 days or reverse ITC with interest",
+   "cta|red|svg:stacked-po-grn-invoice-papers-with-clip-and-red-tick|MATCH THEN PAY|three papers clipped with tick"
+  ]
+ },
+ "2026-12-18-firm": {
+  "style": "neon",
+  "scenes": [
+   "chat",
+   "list",
+   "ring",
+   "cta"
+  ],
+  "heroes": [
+   "svg:neon-globe-with-invoice-and-ticked-receipt-arrows",
+   "svg:neon-desk-dual-monitors-dashboard-ledger-calendar"
+  ],
+  "fingerprints": [
+   "chat|neon|none|3 msgs + FAMILIAR? punch|firm: IT export founder, books three months behind",
+   "list|neon|none|5 checkboxes TAKEN OVER|firm: books by set day, SOFTEX and receipts, GST LUT, payroll PF TDS, MIS",
+   "ring|neon|svg:neon-globe-with-invoice-and-ticked-receipt-arrows|3 labelled nodes need/writing/reviewed|firm: 3-step engagement",
+   "cta|neon|svg:neon-desk-dual-monitors-dashboard-ledger-calendar|WHATSAPP FINANCE|firm: open for new corporate assignments, finance desk"
+  ]
  }
 }
