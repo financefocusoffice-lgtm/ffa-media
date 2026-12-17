@@ -24,10 +24,6 @@
     [
      "me",
      "SOFTEX, LUT, payroll, TDS all on you?"
-    ],
-    [
-     "them",
-     "Yes. I'd rather focus on clients"
     ]
    ],
    "big": "FAMILIAR?",
@@ -39,7 +35,7 @@
    "big": "TAKEN OVER",
    "items": [
     "Books closed by set day",
-    "SOFTEX and receipts tracked",
+    "SOFTEX and receipts",
     "GST LUT and refunds",
     "Payroll, PF and TDS",
     "Monthly MIS for founders"

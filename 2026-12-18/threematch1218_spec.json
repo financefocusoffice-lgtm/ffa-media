@@ -82,7 +82,8 @@
     ]
    ],
    "foot": "With interest; reclaim once you pay",
-   "vo": "Then pay within one hundred eighty days of the invoice, or reverse the GST credit with interest."
+   "vo": "Then pay within one hundred eighty days of the invoice, or reverse the GST credit with interest.",
+   "ring": false
   },
   {
    "type": "cta",
