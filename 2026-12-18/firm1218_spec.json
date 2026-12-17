@@ -1,0 +1,90 @@
+{
+ "name": "firm1218",
+ "style": "neon",
+ "seed": 6218,
+ "voice": {
+  "provider": "sarvam",
+  "lang": "en-IN",
+  "speaker": "shubh",
+  "pace": 1.1
+ },
+ "scenes": [
+  {
+   "type": "chat",
+   "small": "IT export founder writes",
+   "messages": [
+    [
+     "them",
+     "We bill overseas clients every month"
+    ],
+    [
+     "them",
+     "But our books are three months behind"
+    ],
+    [
+     "me",
+     "SOFTEX, LUT, payroll, TDS all on you?"
+    ],
+    [
+     "them",
+     "Yes. I'd rather focus on clients"
+    ]
+   ],
+   "big": "FAMILIAR?",
+   "vo": "Billing overseas clients every month, but books three months behind? Sound familiar?"
+  },
+  {
+   "type": "list",
+   "small": "What we take over",
+   "big": "TAKEN OVER",
+   "items": [
+    "Books closed by set day",
+    "SOFTEX and receipts tracked",
+    "GST LUT and refunds",
+    "Payroll, PF and TDS",
+    "Monthly MIS for founders"
+   ],
+   "vo": "We run your books, SOFTEX and export receipts, GST LUT, payroll, TDS and a monthly MIS."
+  },
+  {
+   "type": "ring",
+   "small": "How engaging works",
+   "big": "3 STEPS",
+   "labels": [
+    [
+     "share your",
+     "NEED",
+     false
+    ],
+    [
+     "scope in",
+     "WRITING",
+     false
+    ],
+    [
+     "delivered and",
+     "REVIEWED",
+     true
+    ]
+   ],
+   "hero": {
+    "kind": "svg",
+    "w": 460,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 560'><defs><radialGradient id='gl' cx='0.4' cy='0.35' r='0.7'><stop offset='0' stop-color='#1f3b2a'/><stop offset='1' stop-color='#0a120d'/></radialGradient></defs><circle cx='300' cy='270' r='190' fill='url(#gl)' stroke='#39ff88' stroke-width='6'/><g fill='none' stroke='#39ff88' stroke-width='3' opacity='0.6'><ellipse cx='300' cy='270' rx='80' ry='190'/><ellipse cx='300' cy='270' rx='150' ry='190'/><line x1='110' y1='270' x2='490' y2='270'/><path d='M130 180 Q300 210 470 180'/><path d='M130 360 Q300 330 470 360'/></g><g stroke='#39ff88' stroke-width='8' fill='none' stroke-linecap='round'><path d='M60 120 Q150 40 250 90'/><path d='M545 420 Q460 510 350 470'/></g><path d='M250 90 l-30 -10 l10 30 z' fill='#39ff88'/><path d='M350 470 l30 12 l-10 -30 z' fill='#39ff88'/><rect x='20' y='140' width='120' height='150' rx='10' fill='#f4f4f4' stroke='#39ff88' stroke-width='5'/><g stroke='#9aa' stroke-width='7'><line x1='40' y1='180' x2='120' y2='180'/><line x1='40' y1='210' x2='120' y2='210'/><line x1='40' y1='240' x2='95' y2='240'/></g><rect x='460' y='280' width='120' height='150' rx='10' fill='#f4f4f4' stroke='#39ff88' stroke-width='5'/><circle cx='520' cy='340' r='30' fill='#39ff88'/><path d='M505 340 l11 12 l20 -24' stroke='#0a120d' stroke-width='7' fill='none'/><g stroke='#9aa' stroke-width='7'><line x1='480' y1='395' x2='560' y2='395'/></g></svg>"
+   },
+   "vo": "Share your requirement, we confirm scope in writing, then deliver and review."
+  },
+  {
+   "type": "cta",
+   "small": "Open for new corporate assignments",
+   "big": "WHATSAPP",
+   "big2": "FINANCE",
+   "hero": {
+    "kind": "svg",
+    "w": 540,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 560'><ellipse cx='320' cy='530' rx='290' ry='16' fill='#39ff88' opacity='0.12'/><rect x='60' y='380' width='520' height='26' rx='6' fill='#2b2f2d' stroke='#39ff88' stroke-width='4'/><g stroke='#39ff88' stroke-width='6'><line x1='110' y1='406' x2='110' y2='520'/><line x1='530' y1='406' x2='530' y2='520'/></g><g stroke='#39ff88' stroke-width='5'><rect x='90' y='130' width='220' height='150' rx='10' fill='#0d1611'/><rect x='330' y='130' width='220' height='150' rx='10' fill='#0d1611'/></g><g fill='#39ff88'><rect x='120' y='220' width='26' height='40'/><rect x='160' y='195' width='26' height='65'/><rect x='200' y='170' width='26' height='90'/><rect x='240' y='150' width='26' height='110' opacity='0.6'/></g><g stroke='#e8e8e8' stroke-width='7'><line x1='355' y1='165' x2='525' y2='165'/><line x1='355' y1='195' x2='525' y2='195'/><line x1='355' y1='225' x2='480' y2='225'/><line x1='355' y1='255' x2='505' y2='255'/></g><g fill='#2b2f2d' stroke='#39ff88' stroke-width='4'><rect x='185' y='280' width='30' height='60'/><rect x='425' y='280' width='30' height='60'/><rect x='150' y='340' width='100' height='16' rx='4'/><rect x='390' y='340' width='100' height='16' rx='4'/></g><rect x='255' y='345' width='130' height='30' rx='6' fill='#e8e8e8'/><g transform='translate(520 40)'><rect x='0' y='0' width='90' height='90' rx='10' fill='#f4f4f4' stroke='#39ff88' stroke-width='4'/><rect x='0' y='0' width='90' height='24' rx='8' fill='#39ff88'/><g fill='#0d1611'><circle cx='25' cy='48' r='6'/><circle cx='45' cy='48' r='6'/><circle cx='65' cy='48' r='6'/><circle cx='25' cy='70' r='6'/></g><path d='M38 64 l8 9 l16 -18' stroke='#d62828' stroke-width='6' fill='none'/></g><circle cx='560' cy='350' r='24' fill='#e8e8e8' stroke='#39ff88' stroke-width='4'/><path d='M584 344 q18 6 0 16' stroke='#39ff88' stroke-width='5' fill='none'/></svg>"
+   },
+   "vo": "Open for new corporate assignments. WhatsApp FINANCE for a fifteen minute call."
+  }
+ ]
+}
