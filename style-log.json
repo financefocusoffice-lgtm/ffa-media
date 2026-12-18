@@ -355,5 +355,32 @@
    "ring|neon|svg:neon-globe-with-invoice-and-ticked-receipt-arrows|3 labelled nodes need/writing/reviewed|firm: 3-step engagement",
    "cta|neon|svg:neon-desk-dual-monitors-dashboard-ledger-calendar|WHATSAPP FINANCE|firm: open for new corporate assignments, finance desk"
   ]
+ },
+ "2026-12-19": {
+  "style": "paper",
+  "scenes": [
+   "type",
+   "map",
+   "stamp",
+   "warn",
+   "list",
+   "cta"
+  ],
+  "heroes": [
+   "none",
+   "none",
+   "svg:navy-din-card-with-tie-and-3-ticked-calendar",
+   "svg:phone-with-envelope-and-house-in-update-arrows",
+   "none",
+   "svg:director-nameplate-on-desk-with-on-toggle-clock-pen"
+  ],
+  "fingerprints": [
+   "type|paper|none|4 lines small/big/big/acc|directors KYC every year? not anymore",
+   "map|paper|none|3 rows before struck -> now|DIR-3 KYC yearly to once in 3 years, 30 Sep to 30 June, e-form to Web only",
+   "stamp|paper|svg:navy-din-card-with-tie-and-3-ticked-calendar|JUNE 2028 stamp over card and calendar|next director KYC due by 30 June 2028",
+   "warn|paper|svg:phone-with-envelope-and-house-in-update-arrows|dark field red 30 DAYS|update mobile, email, address within 30 days",
+   "list|paper|none|5 checkboxes self-check|director KYC self-check: mobile, email, address, DIN active, 2028 date",
+   "cta|paper|svg:director-nameplate-on-desk-with-on-toggle-clock-pen|KEEP DIN ACTIVE|keep every director compliant"
+  ]
  }
 }
