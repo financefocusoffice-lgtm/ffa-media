@@ -586,7 +586,7 @@ def r_chat(cv, d, P, style, sc, t):
         y += bh + Z(40)
 
 def r_stamp(cv, d, P, style, sc, t, spr):
-    hdr2(cv, P, style, sc, t, 360, 560)
+    hdr2(cv, P, style, sc, t, 340, 600)
     if spr is not None: K.place(cv, spr, M.W / 2, Y(1180) + math.sin(t * 1.5) * 5, .95)
     a = cl((t - 1.0) / .35)
     if a > 0:
