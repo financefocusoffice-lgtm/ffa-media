@@ -382,5 +382,29 @@
    "list|paper|none|5 checkboxes self-check|director KYC self-check: mobile, email, address, DIN active, 2028 date",
    "cta|paper|svg:director-nameplate-on-desk-with-on-toggle-clock-pen|KEEP DIN ACTIVE|keep every director compliant"
   ]
+ },
+ "2026-12-20": {
+  "style": "orbit",
+  "scenes": [
+   "chat",
+   "counter",
+   "timeline",
+   "list",
+   "cta"
+  ],
+  "heroes": [
+   "none",
+   "svg:laptop-headphones-paper-plane-invoices",
+   "none",
+   "none",
+   "svg:lut-sheet-calendar-tab-lime-shield-tick"
+  ],
+  "fingerprints": [
+   "chat|orbit|none|2 them + 1 me msgs + NO GST? punch|freelancer paid in dollars thinks no GST",
+   "counter|orbit|svg:laptop-headphones-paper-plane-invoices|no ring, Rs 20 LAKH with drawing below|GST threshold includes export income",
+   "timeline|orbit|none|4 events vertical April/Invoice/Payment/Returns|LUT route for exporting services",
+   "list|orbit|none|4 checkboxes|export of services conditions",
+   "cta|orbit|svg:lut-sheet-calendar-tab-lime-shield-tick|LUT FIRST THEN BILL|LUT sheet with shield and calendar"
+  ]
  }
 }

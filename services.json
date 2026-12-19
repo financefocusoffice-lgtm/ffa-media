@@ -216,6 +216,12 @@
    "service": "Director Compliance",
    "audience": "Private Limited Companies",
    "angle": "what changed: DIR-3 KYC once in 3 financial years from 31 Mar 2026 (G.S.R. 943(E), Rule 12A substituted), due by 30 June, next for compliant directors 30 June 2028; DIR-3 KYC Web only; mobile/email/address change within 30 days with fee; DIN deactivation if missed"
+  },
+  "2026-12-20": {
+   "area": "GST Registration & Compliance",
+   "service": "GST Registration",
+   "audience": "Freelancers",
+   "angle": "practical how-to + story/chat hook: freelancers paid in dollars; Rs 20 lakh services threshold (Telangana/AP) includes export turnover (s.2(6) CGST); LUT in RFD-11 each FY to export without IGST (s.16 IGST); export of services conditions s.2(6) IGST: recipient outside India, place of supply outside India, convertible foreign exchange, not distinct establishment"
   }
  }
 }
