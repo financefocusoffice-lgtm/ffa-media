@@ -222,6 +222,16 @@
    "service": "GST Registration",
    "audience": "Freelancers",
    "angle": "practical how-to + story/chat hook: freelancers paid in dollars; Rs 20 lakh services threshold (Telangana/AP) includes export turnover (s.2(6) CGST); LUT in RFD-11 each FY to export without IGST (s.16 IGST); export of services conditions s.2(6) IGST: recipient outside India, place of supply outside India, convertible foreign exchange, not distinct establishment"
+  },
+  "2026-12-21": {
+   "area": "Taxation & TDS",
+   "service": "TDS Calculation & Returns",
+   "audience": "Salaried employees",
+   "angle": "what changed + number hook: TDS on rent by individuals/HUF (s.393(1) Table 2(i), old 194-IB) 2% above Rs 50,000/month, deducted once in last month of tax year/tenancy (Rs 60K rent: Rs 14,400 from March rent); no TAN; Form 141 (replaces 26QC) within 30 days of month end; Form 132 (old 16C) to landlord; no PAN 20% capped at last month's rent"
+  },
+  "2026-12-21-firm": {
+   "angle": "firm: monday-services / all businesses by lifecycle stage (set up, run, forecast, scale, protected)",
+   "format": "monday services carousel (IG) + service profile PDF document (LinkedIn)"
   }
  }
 }

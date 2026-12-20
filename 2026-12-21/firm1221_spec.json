@@ -1,0 +1,146 @@
+{
+ "name": "firm1221",
+ "style": "spot",
+ "seed": 6221,
+ "no_video": true,
+ "scenes": [
+  {
+   "type": "title",
+   "small": "Your extended finance department",
+   "big": "ONE DESK",
+   "line": [
+    [
+     "from setup",
+     "ital"
+    ],
+    [
+     "to scale",
+     "acc"
+    ]
+   ],
+   "foot": "Finance, compliance and advisory support",
+   "hero": {
+    "kind": "svg",
+    "w": 660,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 460'><defs><linearGradient id='g' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#4a4a4a'/><stop offset='1' stop-color='#222222'/></linearGradient></defs><ellipse cx='340' cy='445' rx='320' ry='12' fill='#000' opacity='0.15'/>\n<rect x='20' y='380' width='150' height='60' fill='#9a9a9a'/><rect x='180' y='320' width='150' height='120' fill='#808080'/><rect x='340' y='260' width='150' height='180' fill='#666666'/><rect x='500' y='200' width='160' height='240' fill='#4c4c4c'/>\n<g transform='translate(55 310)'><rect width='80' height='70' fill='#ffffff'/><path d='M-8 4 h96 l-10 -26 h-76 z' fill='#2a2a2a'/><rect x='28' y='34' width='24' height='36' fill='#bdbdbd'/></g>\n<g transform='translate(205 205)'><rect width='100' height='115' fill='#f0f0f0'/><g fill='#3a3a3a'><rect x='14' y='16' width='24' height='20'/><rect x='62' y='16' width='24' height='20'/><rect x='14' y='50' width='24' height='20'/><rect x='62' y='50' width='24' height='20'/></g><rect x='38' y='82' width='24' height='33' fill='#9a9a9a'/></g>\n<g transform='translate(360 90)'><rect width='110' height='170' fill='url(#g)'/><g fill='#dcdcdc'><rect x='14' y='16' width='22' height='18'/><rect x='44' y='16' width='22' height='18'/><rect x='74' y='16' width='22' height='18'/><rect x='14' y='46' width='22' height='18'/><rect x='44' y='46' width='22' height='18'/><rect x='74' y='46' width='22' height='18'/><rect x='14' y='76' width='22' height='18'/><rect x='44' y='76' width='22' height='18'/><rect x='74' y='76' width='22' height='18'/><rect x='14' y='106' width='22' height='18'/><rect x='74' y='106' width='22' height='18'/></g><rect x='44' y='106' width='22' height='18' fill='#ffffff'/></g>\n<g transform='translate(525 0)'><rect width='110' height='200' fill='#f6f6f6'/><rect x='45' y='-30' width='20' height='30' fill='#f6f6f6'/><g fill='#2a2a2a'><rect x='12' y='16' width='86' height='12'/><rect x='12' y='40' width='86' height='12'/><rect x='12' y='64' width='86' height='12'/><rect x='12' y='88' width='86' height='12'/><rect x='12' y='112' width='86' height='12'/><rect x='12' y='136' width='86' height='12'/></g><rect x='40' y='162' width='30' height='38' fill='#7a7a7a'/></g>\n<path d='M60 290 C200 200 380 60 600 -10' fill='none' stroke='#ffffff' stroke-width='5' stroke-dasharray='6 14' stroke-linecap='round'/></svg>"
+   }
+  },
+  {
+   "type": "list",
+   "small": "Stage 1: starting up",
+   "big": "SET UP",
+   "items": [
+    "Company, LLP or firm",
+    "PAN, TAN, DSC, DIN",
+    "GST and Udyam",
+    "Shop and trade licences"
+   ]
+  },
+  {
+   "type": "ring",
+   "small": "Stage 2: running monthly",
+   "big": "RUN",
+   "labels": [
+    [
+     "GST, TDS",
+     "Tax",
+     true
+    ],
+    [
+     "books, banks",
+     "Books",
+     false
+    ],
+    [
+     "ROC, MCA",
+     "Filings",
+     false
+    ],
+    [
+     "PF, ESI, PT",
+     "Payroll",
+     false
+    ]
+   ],
+   "line": [
+    [
+     "closed by",
+     "ital"
+    ],
+    [
+     "a set day",
+     "acc"
+    ]
+   ],
+   "hero": {
+    "kind": "svg",
+    "w": 360,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'><g transform='translate(200 200)'><g fill='#e8e8e8'><rect x='-22' y='-150' width='44' height='50' rx='8'/><rect x='-22' y='100' width='44' height='50' rx='8'/><rect x='-150' y='-22' width='50' height='44' rx='8'/><rect x='100' y='-22' width='50' height='44' rx='8'/><rect x='-22' y='-150' width='44' height='50' rx='8' transform='rotate(45)'/><rect x='-22' y='100' width='44' height='50' rx='8' transform='rotate(45)'/><rect x='-150' y='-22' width='50' height='44' rx='8' transform='rotate(45)'/><rect x='100' y='-22' width='50' height='44' rx='8' transform='rotate(45)'/></g><circle r='115' fill='#e8e8e8'/><circle r='82' fill='#2b2b2b'/><rect x='-46' y='-56' width='92' height='112' rx='8' fill='#ffffff'/><g fill='#9a9a9a'><rect x='-32' y='-38' width='64' height='9' rx='4'/><rect x='-32' y='-18' width='50' height='9' rx='4'/><rect x='-32' y='2' width='64' height='9' rx='4'/></g><path d='M-20 30 l12 12 l26 -26' fill='none' stroke='#2b2b2b' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/></g></svg>"
+   }
+  },
+  {
+   "type": "type",
+   "lines": [
+    [
+     "Stage 3: growing",
+     "small"
+    ],
+    [
+     "forecast",
+     "big"
+    ],
+    [
+     "budgets and bank projections",
+     "acc"
+    ],
+    [
+     "cash flow, working capital",
+     "ital"
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "small": "Stage 4: scaling up",
+   "big": "SCALE",
+   "items": [
+    "P2P and O2P cycles",
+    "Treasury and banking",
+    "ERP: Tally, Zoho, Oracle",
+    "FEMA, SOFTEX, 15CA"
+   ]
+  },
+  {
+   "type": "stamp",
+   "small": "Stage 5: staying protected",
+   "big": "COVERED",
+   "stamp": "IN WRITING",
+   "line": [
+    [
+     "notices, audit support",
+     "ital"
+    ],
+    [
+     "representation",
+     "acc"
+    ]
+   ],
+   "hero": {
+    "kind": "svg",
+    "w": 560,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 560 440'><ellipse cx='280' cy='425' rx='230' ry='12' fill='#000' opacity='0.18'/><path d='M70 150 h150 l30 30 h240 v230 h-420 z' fill='#5e5e5e'/><rect x='110' y='110' width='300' height='240' rx='6' fill='#f2f2f2' transform='rotate(-4 260 230)'/><g fill='#b0b0b0' transform='rotate(-4 260 230)'><rect x='140' y='145' width='150' height='12' rx='6'/><rect x='140' y='175' width='220' height='10' rx='5'/><rect x='140' y='200' width='190' height='10' rx='5'/><rect x='140' y='225' width='220' height='10' rx='5'/></g><path d='M60 210 h440 v200 h-440 z' fill='#8a8a8a'/><path d='M60 210 h440 l-20 200 h-400 z' fill='#777777'/>\n<g transform='translate(400 230)'><path d='M0 -110 L90 -76 V0 C90 62 48 100 0 120 C-48 100 -90 62 -90 0 V-76 Z' fill='#ffffff' stroke='#1e1e1e' stroke-width='10'/><path d='M-36 2 l26 26 l50 -54' fill='none' stroke='#1e1e1e' stroke-width='16' stroke-linecap='round' stroke-linejoin='round'/></g></svg>"
+   }
+  },
+  {
+   "type": "cta",
+   "small": "Open for new corporate assignments",
+   "big": "WHATSAPP",
+   "big2": "72070 75832",
+   "hero": {
+    "kind": "svg",
+    "w": 560,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 460'><ellipse cx='300' cy='445' rx='260' ry='12' fill='#000' opacity='0.15'/><rect x='150' y='40' width='230' height='400' fill='#3a3a3a'/><rect x='165' y='55' width='200' height='385' fill='#fafafa'/><path d='M165 55 L285 85 V440 L165 440 Z' fill='#6a6a6a'/><circle cx='268' cy='270' r='9' fill='#e0e0e0'/><path d='M365 440 L520 440' stroke='#9a9a9a' stroke-width='6'/><path d='M200 440 L420 360 L540 360' fill='none' stroke='#cfcfcf' stroke-width='3' opacity='0.6'/>\n<g transform='translate(400 300)'><rect x='0' y='30' width='150' height='110' rx='12' fill='#2a2a2a'/><path d='M50 30 v-18 a10 10 0 0 1 10 -10 h30 a10 10 0 0 1 10 10 v18' fill='none' stroke='#2a2a2a' stroke-width='10'/><rect x='0' y='70' width='150' height='8' fill='#555555'/><rect x='64' y='64' width='22' height='20' rx='4' fill='#d8d8d8'/></g>\n<g transform='translate(40 330) rotate(-6)'><rect width='120' height='100' rx='6' fill='#bdbdbd'/><rect x='10' y='-12' width='120' height='100' rx='6' fill='#e6e6e6'/><rect x='20' y='-24' width='120' height='100' rx='6' fill='#ffffff' stroke='#7a7a7a' stroke-width='3'/><rect x='36' y='-6' width='70' height='9' rx='4' fill='#7a7a7a'/><rect x='36' y='14' width='90' height='7' rx='3' fill='#c4c4c4'/><rect x='36' y='30' width='80' height='7' rx='3' fill='#c4c4c4'/></g></svg>"
+   }
+  }
+ ]
+}

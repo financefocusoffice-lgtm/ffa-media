@@ -406,5 +406,57 @@
    "list|orbit|none|4 checkboxes|export of services conditions",
    "cta|orbit|svg:lut-sheet-calendar-tab-lime-shield-tick|LUT FIRST THEN BILL|LUT sheet with shield and calendar"
   ]
+ },
+ "2026-12-21": {
+  "style": "blue",
+  "scenes": [
+   "title",
+   "map",
+   "compare",
+   "stamp",
+   "warn",
+   "cta"
+  ],
+  "heroes": [
+   "svg:apartment-tower-with-rent-receipt-2pct-and-key",
+   "svg:laptop-with-form-sheet-clock-and-tick",
+   "svg:id-card-with-blank-photo-question-and-20pct-badge",
+   "svg:march-calendar-with-house"
+  ],
+  "fingerprints": [
+   "title|blue|svg:apartment-tower-with-rent-receipt-2pct-and-key|2% TDS headline over towers|rent above 50K, tenant deducts",
+   "map|blue|none|3 rows old struck -> now|194-IB to 393, 26QC to 141, 16C to 132",
+   "compare|blue|none|two bars grey vs blue|March rent 60K vs 45,600 paid after 14,400 TDS",
+   "stamp|blue|svg:laptop-with-form-sheet-clock-and-tick|NO TAN stamp on laptop|Form 141 within 30 days, Form 132 to landlord",
+   "warn|blue|svg:id-card-with-blank-photo-question-and-20pct-badge|dark blue field 20%|landlord without PAN, capped at one month rent",
+   "cta|blue|svg:march-calendar-with-house|PLAN MARCH RENT NOW|march calendar beside house"
+  ]
+ },
+ "2026-12-21-firm": {
+  "style": "spot",
+  "scenes": [
+   "title",
+   "list",
+   "ring",
+   "type",
+   "list",
+   "stamp",
+   "cta"
+  ],
+  "heroes": [
+   "svg:four-ascending-blocks-kiosk-office-block-tower",
+   "svg:gear-with-ticked-ledger",
+   "svg:open-folder-with-sheets-and-shield-tick",
+   "svg:open-office-door-briefcase-files"
+  ],
+  "fingerprints": [
+   "title|spot|svg:four-ascending-blocks-kiosk-office-block-tower|one desk headline over growth stairs|firm monday: extended finance dept from setup to scale",
+   "list|spot|none|4 checkboxes on dark|firm monday stage 1 set up: entity, PAN TAN DSC DIN, GST Udyam, licences",
+   "ring|spot|svg:gear-with-ticked-ledger|4 labelled nodes around spotlight disc|firm monday stage 2 run: tax, books, filings, payroll",
+   "type|spot|none|4 lines small/big/acc/ital on dark|firm monday stage 3 forecast: budgets, bank projections, cash flow",
+   "list|spot|none|4 checkboxes on halftone|firm monday stage 4 scale: P2P O2P, treasury, ERP, FEMA SOFTEX 15CA",
+   "stamp|spot|svg:open-folder-with-sheets-and-shield-tick|IN WRITING stamp on dark|firm monday stage 5 protected: notices, audit support, representation",
+   "cta|spot|svg:open-office-door-briefcase-files|WHATSAPP number headline|firm monday: open for new corporate assignments"
+  ]
  }
 }
