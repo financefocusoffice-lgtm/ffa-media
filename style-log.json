@@ -458,5 +458,32 @@
    "stamp|spot|svg:open-folder-with-sheets-and-shield-tick|IN WRITING stamp on dark|firm monday stage 5 protected: notices, audit support, representation",
    "cta|spot|svg:open-office-door-briefcase-files|WHATSAPP number headline|firm monday: open for new corporate assignments"
   ]
+ },
+ "2026-12-22": {
+  "style": "neon",
+  "scenes": [
+   "title",
+   "list",
+   "counter",
+   "compare",
+   "type",
+   "ring",
+   "cta"
+  ],
+  "heroes": [
+   "svg:clay-biryani-handi-with-steam-and-question-bill",
+   "svg:stacked-plates-with-green-cloche",
+   "svg:chef-hat-with-green-band-down-arrow",
+   "svg:kitchen-order-tickets-on-rail-with-calculator-67"
+  ],
+  "fingerprints": [
+   "title|neon|svg:clay-biryani-handi-with-steam-and-question-bill|drawing on top, PLATE NO.? below|restaurant profit starts at which plate",
+   "list|neon|none|4 checkboxes Rs 3 LAKH|restaurant fixed cost: rent, staff, power",
+   "counter|neon|svg:stacked-plates-with-green-cloche|no ring, count-up to 67 with drawing below|break-even plates a day",
+   "compare|neon|none|two bars grey vs neon HALF GONE|dine-in Rs 150 vs app Rs 76 left per plate",
+   "type|neon|none|4 lines small/acc/big/ital|132 plates a day if only app orders",
+   "ring|neon|svg:chef-hat-with-green-band-down-arrow|3 labelled nodes BELOW 67|price up, making cost down, rent down levers",
+   "cta|neon|svg:kitchen-order-tickets-on-rail-with-calculator-67|KNOW YOUR PLATE NO.|order tickets and calculator"
+  ]
  }
 }

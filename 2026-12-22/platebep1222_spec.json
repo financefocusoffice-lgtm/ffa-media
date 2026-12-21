@@ -1,0 +1,155 @@
+{
+ "name": "platebep1222",
+ "style": "neon",
+ "seed": 1222,
+ "voice": {
+  "provider": "sarvam",
+  "lang": "en-IN",
+  "speaker": "shubh",
+  "pace": 1.1
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "small": "Restaurant profit starts at",
+   "big": "PLATE NO.?",
+   "line": [
+    [
+     "not",
+     "ital"
+    ],
+    [
+     "plate 1",
+     "acc"
+    ]
+   ],
+   "hero": {
+    "kind": "svg",
+    "w": 620,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 620 560'><defs><linearGradient id='p' x1='0' x2='1'><stop offset='0' stop-color='#d98a4a'/><stop offset='.5' stop-color='#b5622b'/><stop offset='1' stop-color='#74391a'/></linearGradient><linearGradient id='r' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#fff3cf'/><stop offset='1' stop-color='#f2b84b'/></linearGradient></defs>\n<g fill='none' stroke='#46ff78' stroke-width='9' stroke-linecap='round' opacity='.85'><path d='M210 130 q-26 -30 0 -58 q24 -28 0 -58'/><path d='M300 116 q-26 -30 0 -54 q24 -26 0 -54'/><path d='M390 130 q-26 -30 0 -58 q24 -28 0 -58'/></g>\n<ellipse cx='300' cy='505' rx='285' ry='42' fill='#e9f2ec'/><ellipse cx='300' cy='497' rx='225' ry='28' fill='#b9cdc0'/>\n<path d='M110 220 q190 -130 380 0 z' fill='url(#r)'/>\n<g fill='#e4572e'><ellipse cx='220' cy='182' rx='30' ry='13' transform='rotate(-18 220 182)'/><ellipse cx='352' cy='176' rx='32' ry='13' transform='rotate(16 352 176)'/></g>\n<g fill='#2fae5b'><ellipse cx='286' cy='166' rx='16' ry='7'/><ellipse cx='410' cy='200' rx='15' ry='7'/><ellipse cx='172' cy='206' rx='14' ry='6'/></g>\n<g stroke='#fffdf2' stroke-width='6' stroke-linecap='round'><path d='M250 200 l22 -7M310 196 l20 8M200 200 l10 -14M376 206 l22 -4M282 208 l20 2'/></g>\n<path d='M96 220 h408 q26 70 -10 150 q-40 118 -194 118 q-154 0 -194 -118 q-36 -80 -10 -150z' fill='url(#p)'/>\n<rect x='78' y='206' width='444' height='38' rx='19' fill='#e6a065'/>\n<path d='M118 300 q182 44 364 0' stroke='#f3c08d' stroke-width='7' fill='none' stroke-dasharray='4 20' stroke-linecap='round'/>\n<g transform='translate(452 330) rotate(9)'><path d='M0 0 h140 v170 l-14 -12 -14 12 -14 -12 -14 12 -14 -12 -14 12 -14 -12 -14 12 -14 -12 -14 12z' fill='#f7fff9'/><rect x='20' y='22' width='100' height='12' rx='6' fill='#9db8a6'/><text x='70' y='122' font-family='Arial' font-weight='700' font-size='84' fill='#0d8f3c' text-anchor='middle'>?</text></g></svg>"
+   },
+   "vo": "Restaurant owner, do you know which plate makes you money?"
+  },
+  {
+   "type": "list",
+   "small": "Fixed cost every month",
+   "big": "Rs 3 LAKH",
+   "items": [
+    "Rent  Rs 1,00,000",
+    "Staff  Rs 1,50,000",
+    "Power, other  Rs 50,000",
+    "Due before plate 1"
+   ],
+   "vo": "Rent, staff and power cost three lakh a month, before the first plate."
+  },
+  {
+   "type": "counter",
+   "small": "Rs 150 left per plate",
+   "value": 67,
+   "line": [
+    [
+     "plates",
+     "ital"
+    ],
+    [
+     "a day",
+     "acc"
+    ]
+   ],
+   "foot": "Price Rs 250, making Rs 100",
+   "ring": false,
+   "hero": {
+    "kind": "svg",
+    "w": 600,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 620 430'><ellipse cx='304' cy='390' rx='220' ry='34' fill='#ffffff'/><ellipse cx='304' cy='384' rx='150' ry='18' fill='#a9c4b4'/><ellipse cx='316' cy='360' rx='220' ry='34' fill='#dfeee5'/><ellipse cx='316' cy='354' rx='150' ry='18' fill='#a9c4b4'/><ellipse cx='304' cy='330' rx='220' ry='34' fill='#ffffff'/><ellipse cx='304' cy='324' rx='150' ry='18' fill='#a9c4b4'/><ellipse cx='316' cy='300' rx='220' ry='34' fill='#dfeee5'/><ellipse cx='316' cy='294' rx='150' ry='18' fill='#a9c4b4'/><ellipse cx='304' cy='270' rx='220' ry='34' fill='#ffffff'/><ellipse cx='304' cy='264' rx='150' ry='18' fill='#a9c4b4'/><ellipse cx='316' cy='240' rx='220' ry='34' fill='#dfeee5'/><ellipse cx='316' cy='234' rx='150' ry='18' fill='#a9c4b4'/>\n<path d='M170 222 a140 140 0 0 1 280 0 z' fill='#46ff78'/><path d='M200 206 a110 110 0 0 1 70 -88' stroke='#d8ffe3' stroke-width='12' fill='none' stroke-linecap='round'/><rect x='150' y='214' width='320' height='20' rx='10' fill='#1fae50'/><circle cx='310' cy='70' r='17' fill='#46ff78'/></svg>"
+   },
+   "vo": "Each plate leaves one fifty. So you need sixty seven plates a day."
+  },
+  {
+   "type": "compare",
+   "small": "Same plate, Rs 250 price",
+   "big": "HALF GONE",
+   "a": [
+    "Dine-in",
+    150,
+    "Rs 150"
+   ],
+   "b": [
+    "App at 25%",
+    76,
+    "Rs 76"
+   ],
+   "vo": "Through an app, commission and GST cut that to seventy six."
+  },
+  {
+   "type": "type",
+   "lines": [
+    [
+     "Only app orders?",
+     "small"
+    ],
+    [
+     "132",
+     "acc"
+    ],
+    [
+     "PLATES",
+     "big"
+    ],
+    [
+     "a day to break even",
+     "ital"
+    ]
+   ],
+   "vo": "Selling only on apps? Now it is one hundred thirty two plates."
+  },
+  {
+   "type": "ring",
+   "small": "Three ways to go",
+   "big": "BELOW 67",
+   "labels": [
+    [
+     "Price +20",
+     "59",
+     true
+    ],
+    [
+     "Making -10",
+     "63"
+    ],
+    [
+     "Rent -30K",
+     "60"
+    ]
+   ],
+   "line": [
+    [
+     "plates",
+     "ital"
+    ],
+    [
+     "a day",
+     "acc"
+    ]
+   ],
+   "hero": {
+    "kind": "svg",
+    "w": 600,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 620 560'><path d='M150 330 q-110 -20 -100 -120 q14 -96 116 -86 q44 -104 144 -104 q100 0 144 104 q102 -10 116 86 q10 100 -100 120 v130 h-320z' fill='#f4fbf6'/><path d='M230 340 v-90M310 340 v-120M390 340 v-90' stroke='#b9cdc0' stroke-width='12' stroke-linecap='round'/><rect x='150' y='410' width='320' height='80' rx='12' fill='#46ff78'/><path d='M310 432 v34 M292 450 l18 18 18 -18' stroke='#0a3318' stroke-width='11' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+   },
+   "vo": "Raise the price by twenty, and sixty seven drops to fifty nine."
+  },
+  {
+   "type": "cta",
+   "small": "Before you change the menu",
+   "big": "KNOW YOUR",
+   "big2": "PLATE NO.",
+   "hero": {
+    "kind": "svg",
+    "w": 600,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 620 540'><g transform='translate(60 62) rotate(-3)'><path d='M0 0 h130 v210 l-13 -12 -13 12 -13 -12 -13 12 -13 -12 -13 12 -13 -12 -13 12 -13 -12 -13 12z' fill='#ffffff'/><rect x='18' y='34' width='94' height='12' rx='6' fill='#5b7566'/><rect x='18' y='66' width='70' height='10' rx='5' fill='#a9c4b4'/><rect x='18' y='92' width='84' height='10' rx='5' fill='#a9c4b4'/><rect x='18' y='118' width='58' height='10' rx='5' fill='#a9c4b4'/></g><g transform='translate(245 62) rotate(2)'><path d='M0 0 h130 v210 l-13 -12 -13 12 -13 -12 -13 12 -13 -12 -13 12 -13 -12 -13 12 -13 -12 -13 12z' fill='#e6fff0'/><rect x='18' y='34' width='94' height='12' rx='6' fill='#5b7566'/><rect x='18' y='66' width='70' height='10' rx='5' fill='#a9c4b4'/><rect x='18' y='92' width='84' height='10' rx='5' fill='#a9c4b4'/><rect x='18' y='118' width='58' height='10' rx='5' fill='#a9c4b4'/></g><g transform='translate(430 62) rotate(-2)'><path d='M0 0 h130 v210 l-13 -12 -13 12 -13 -12 -13 12 -13 -12 -13 12 -13 -12 -13 12 -13 -12 -13 12z' fill='#ffffff'/><rect x='18' y='34' width='94' height='12' rx='6' fill='#5b7566'/><rect x='18' y='66' width='70' height='10' rx='5' fill='#a9c4b4'/><rect x='18' y='92' width='84' height='10' rx='5' fill='#a9c4b4'/><rect x='18' y='118' width='58' height='10' rx='5' fill='#a9c4b4'/></g><rect x='20' y='36' width='580' height='38' rx='12' fill='#8fa79a'/><rect x='20' y='36' width='580' height='12' rx='6' fill='#c9dbd0'/><rect x='200' y='270' width='220' height='250' rx='22' fill='#24323a' stroke='#46ff78' stroke-width='6'/><rect x='222' y='292' width='176' height='66' rx='10' fill='#0b2a16'/><text x='386' y='345' font-family='Arial' font-weight='700' font-size='54' fill='#46ff78' text-anchor='end'>67</text><rect x='226' y='378' width='34' height='28' rx='7' fill='#d9e6de'/><rect x='272' y='378' width='34' height='28' rx='7' fill='#d9e6de'/><rect x='318' y='378' width='34' height='28' rx='7' fill='#d9e6de'/><rect x='364' y='378' width='34' height='28' rx='7' fill='#46ff78'/><rect x='226' y='418' width='34' height='28' rx='7' fill='#d9e6de'/><rect x='272' y='418' width='34' height='28' rx='7' fill='#d9e6de'/><rect x='318' y='418' width='34' height='28' rx='7' fill='#d9e6de'/><rect x='364' y='418' width='34' height='28' rx='7' fill='#46ff78'/><rect x='226' y='458' width='34' height='28' rx='7' fill='#d9e6de'/><rect x='272' y='458' width='34' height='28' rx='7' fill='#d9e6de'/><rect x='318' y='458' width='34' height='28' rx='7' fill='#d9e6de'/><rect x='364' y='458' width='34' height='28' rx='7' fill='#46ff78'/></svg>"
+   },
+   "vo": "Know your number. Message us and we'll work it out together."
+  }
+ ]
+}
