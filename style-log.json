@@ -485,5 +485,44 @@
    "ring|neon|svg:chef-hat-with-green-band-down-arrow|3 labelled nodes BELOW 67|price up, making cost down, rent down levers",
    "cta|neon|svg:kitchen-order-tickets-on-rail-with-calculator-67|KNOW YOUR PLATE NO.|order tickets and calculator"
   ]
+ },
+ "2026-12-23": {
+  "style": "red",
+  "scenes": [
+   "warn",
+   "chat",
+   "map",
+   "list",
+   "stamp",
+   "cta"
+  ],
+  "heroes": [
+   "svg:envelope-on-fishing-hook-with-alert-badge",
+   "none",
+   "none",
+   "none",
+   "svg:laptop-form-screen-with-round-tick-seal",
+   "svg:notice-sheet-with-dark-shield-tick"
+  ],
+  "fingerprints": [
+   "warn|red|svg:envelope-on-fishing-hook|punch|PAUSE check DIN first",
+   "chat|red|none|scam-tax-demand-messages|red flags punch under fake demand chat",
+   "map|red|none|fake-vs-genuine|4 rows OTP panic link DIN",
+   "list|red|none|4-checks|verify notice on portal no login",
+   "stamp|red|svg:laptop-form-tick-seal|ON TIME|reply via e-Proceedings",
+   "cta|red|svg:notice-sheet-shield-tick|big2|read it right reply right"
+  ]
+ },
+ "2026-12-23-firm": {
+  "style": "paper",
+  "scenes": [
+   "title"
+  ],
+  "heroes": [
+   "svg:factory-to-bank-via-chart-folder-dashed-path"
+  ],
+  "fingerprints": [
+   "title|paper|svg:factory-chart-folder-bank|ctop poster|BANK-READY every month not every March, manufacturers"
+  ]
  }
 }

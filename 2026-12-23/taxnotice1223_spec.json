@@ -68,11 +68,11 @@
     ],
     [
      "24-hour panic",
-     "Time stated in notice"
+     "Reply date given"
     ],
     [
      "Random link",
-     "Inside e-filing login"
+     "In e-filing login"
     ],
     [
      "No DIN",
@@ -98,7 +98,16 @@
    "small": "Notice is genuine?",
    "big": "REPLY",
    "stamp": "ON TIME",
-   "line": "Via e-Proceedings, with documents",
+   "line": [
+    [
+     "via",
+     "ital"
+    ],
+    [
+     "e-Proceedings",
+     "acc"
+    ]
+   ],
    "hero": {
     "kind": "svg",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 560'><rect x='90' y='60' width='420' height='290' rx='18' fill='#2a2a2a'/><rect x='112' y='82' width='376' height='246' rx='8' fill='#f4f2ee'/><rect x='140' y='108' width='150' height='18' rx='9' fill='#2a2a2a'/><rect x='140' y='144' width='300' height='12' rx='6' fill='#b9b5ae'/><rect x='140' y='170' width='260' height='12' rx='6' fill='#b9b5ae'/><rect x='140' y='196' width='280' height='12' rx='6' fill='#b9b5ae'/><rect x='140' y='250' width='120' height='44' rx='22' fill='#c8141e'/><path d='M40 350 h520 l-40 60 h-440 z' fill='#555'/><rect x='250' y='362' width='100' height='14' rx='7' fill='#888'/><g transform='rotate(-14 430 250)'><circle cx='430' cy='250' r='78' fill='none' stroke='#c8141e' stroke-width='10'/><circle cx='430' cy='250' r='62' fill='none' stroke='#c8141e' stroke-width='4'/><path d='M396 252 l24 24 l44 -50' fill='none' stroke='#c8141e' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/></g></svg>"

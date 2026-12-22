@@ -238,6 +238,16 @@
    "service": "Profitability & Working Capital Analysis",
    "audience": "Hospitality",
    "angle": "number comparison + question hook: restaurant break-even plates a day; Rs 3L fixed cost, Rs 250 plate, Rs 100 making = 67/day; app at assumed 25% commission + 18% GST (no ITC at 5% restaurant rate) leaves Rs 76 = 132/day; levers price +20 = 59, making -10 = 63, fixed -30K = 60"
+  },
+  "2026-12-23": {
+   "area": "Notices & Representation",
+   "service": "Income Tax Notices",
+   "audience": "Professionals",
+   "angle": "practical how-to + mistake hook: fake tax notice emails; every genuine ITD communication carries a DIN (CBDT Circular 4/2026 replaced 19/2019); verify free on e-filing portal 'Authenticate notice/order issued by ITD', no login, DIN or PAN+doc type+AY+date, OTP to any mobile; real notices never ask OTP/PIN; reply via e-Proceedings within stated time"
+  },
+  "2026-12-23-firm": {
+   "angle": "firm: bank-ready finance function (CMA data, projections, monthly stock/drawing-power statements, MIS, renewal pack) / MSME manufacturers",
+   "format": "single image"
   }
  }
 }
