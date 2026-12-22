@@ -1,0 +1,120 @@
+{
+ "name": "taxnotice1223",
+ "style": "red",
+ "seed": 1223,
+ "voice": {
+  "provider": "sarvam",
+  "lang": "en-IN",
+  "speaker": "shubh",
+  "pace": 1.1
+ },
+ "scenes": [
+  {
+   "type": "warn",
+   "small": "Tax notice email?",
+   "big": "PAUSE",
+   "line": [
+    [
+     "check the",
+     "ital"
+    ],
+    [
+     "DIN first",
+     "acc"
+    ]
+   ],
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><defs><linearGradient id='e' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffffff'/><stop offset='1' stop-color='#d9d6d0'/></linearGradient></defs><path d='M300 20 v150' stroke='#222' stroke-width='8'/><path d='M300 170 v60 a40 40 0 0 1 -80 0 v-14' fill='none' stroke='#222' stroke-width='14' stroke-linecap='round'/><path d='M212 222 l8 -26 l18 22 z' fill='#222'/><rect x='90' y='250' width='420' height='280' rx='22' fill='url(#e)' stroke='#222' stroke-width='10'/><path d='M100 262 L300 410 L500 262' fill='none' stroke='#222' stroke-width='10' stroke-linejoin='round'/><path d='M100 520 L250 375 M500 520 L350 375' stroke='#222' stroke-width='8'/><circle cx='470' cy='290' r='58' fill='#c8141e'/><rect x='462' y='252' width='16' height='48' rx='6' fill='#fff'/><circle cx='470' cy='318' r='9' fill='#fff'/></svg>"
+   },
+   "vo": "Got a tax notice by email? Do not click anything until you check one number."
+  },
+  {
+   "type": "chat",
+   "small": "A typical scam message",
+   "messages": [
+    [
+     "them",
+     "Income tax demand pending for AY 2025-26"
+    ],
+    [
+     "them",
+     "Pay within 24 hours to avoid penalty"
+    ],
+    [
+     "them",
+     "Click link and share OTP"
+    ],
+    [
+     "me",
+     "Let me verify the DIN first"
+    ]
+   ],
+   "big": "Red flags",
+   "vo": "Scam mails push panic. Pay in 24 hours, click this link, share your OTP."
+  },
+  {
+   "type": "map",
+   "small": "Spot the difference",
+   "big": "Fake vs Real",
+   "heads": [
+    "Fake",
+    "Genuine"
+   ],
+   "rows": [
+    [
+     "Asks OTP or PIN",
+     "Never asks OTP"
+    ],
+    [
+     "24-hour panic",
+     "Time stated in notice"
+    ],
+    [
+     "Random link",
+     "Inside e-filing login"
+    ],
+    [
+     "No DIN",
+     "Carries a DIN"
+    ]
+   ],
+   "vo": "A real notice never asks for OTP or PIN, and it carries a DIN."
+  },
+  {
+   "type": "list",
+   "small": "Verify in 2 minutes",
+   "big": "No login",
+   "items": [
+    "Open incometax.gov.in",
+    "Authenticate Notice option",
+    "Enter DIN or PAN",
+    "OTP on any mobile"
+   ],
+   "vo": "Verify free on the e-filing portal, no login needed, using the DIN or your PAN."
+  },
+  {
+   "type": "stamp",
+   "small": "Notice is genuine?",
+   "big": "REPLY",
+   "stamp": "ON TIME",
+   "line": "Via e-Proceedings, with documents",
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 560'><rect x='90' y='60' width='420' height='290' rx='18' fill='#2a2a2a'/><rect x='112' y='82' width='376' height='246' rx='8' fill='#f4f2ee'/><rect x='140' y='108' width='150' height='18' rx='9' fill='#2a2a2a'/><rect x='140' y='144' width='300' height='12' rx='6' fill='#b9b5ae'/><rect x='140' y='170' width='260' height='12' rx='6' fill='#b9b5ae'/><rect x='140' y='196' width='280' height='12' rx='6' fill='#b9b5ae'/><rect x='140' y='250' width='120' height='44' rx='22' fill='#c8141e'/><path d='M40 350 h520 l-40 60 h-440 z' fill='#555'/><rect x='250' y='362' width='100' height='14' rx='7' fill='#888'/><g transform='rotate(-14 430 250)'><circle cx='430' cy='250' r='78' fill='none' stroke='#c8141e' stroke-width='10'/><circle cx='430' cy='250' r='62' fill='none' stroke='#c8141e' stroke-width='4'/><path d='M396 252 l24 24 l44 -50' fill='none' stroke='#c8141e' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/></g></svg>"
+   },
+   "vo": "If it is genuine, reply on time through e-Proceedings, with proper documents."
+  },
+  {
+   "type": "cta",
+   "small": "Received a notice?",
+   "big": "Read it right",
+   "big2": "Reply right",
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><rect x='110' y='80' width='300' height='400' rx='20' fill='#fbfaf7' stroke='#222' stroke-width='10'/><rect x='150' y='130' width='140' height='20' rx='10' fill='#222'/><rect x='150' y='180' width='220' height='12' rx='6' fill='#aaa'/><rect x='150' y='210' width='200' height='12' rx='6' fill='#aaa'/><rect x='150' y='240' width='220' height='12' rx='6' fill='#aaa'/><rect x='150' y='400' width='110' height='34' rx='8' fill='#c8141e'/><path d='M400 250 l120 40 v90 c0 80 -60 130 -120 150 c-60 -20 -120 -70 -120 -150 v-90 z' fill='#2a2a2a'/><path d='M400 280 l92 30 v70 c0 60 -45 100 -92 116 z' fill='#555'/><path d='M352 380 l34 34 l64 -74' fill='none' stroke='#fff' stroke-width='18' stroke-linecap='round' stroke-linejoin='round'/></svg>"
+   },
+   "vo": "Got a notice? WhatsApp us, we will help you read it and reply."
+  }
+ ]
+}
