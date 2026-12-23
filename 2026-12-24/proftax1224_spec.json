@@ -1,0 +1,128 @@
+{
+ "name": "proftax1224",
+ "style": "orbit",
+ "seed": 1224,
+ "voice": {
+  "provider": "sarvam",
+  "lang": "en-IN",
+  "speaker": "shubh",
+  "pace": 1.1
+ },
+ "scenes": [
+  {
+   "type": "split",
+   "myth": "PT is my staff's problem",
+   "fact": "The employer deducts and pays",
+   "vo": "Think professional tax is your staff's problem? If you pay salaries, it's yours."
+  },
+  {
+   "type": "ring",
+   "small": "Monthly salary slabs",
+   "big": "TELANGANA",
+   "labels": [
+    [
+     "Up to 15K",
+     "Nil"
+    ],
+    [
+     "15K to 20K",
+     "Rs 150"
+    ],
+    [
+     "Above 20K",
+     "Rs 200",
+     true
+    ]
+   ],
+   "line": [
+    [
+     "per employee",
+     "ital"
+    ],
+    [
+     "a month",
+     "acc"
+    ]
+   ],
+   "hero": {
+    "kind": "svg",
+    "w": 560,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'>\n<defs><linearGradient id='g' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffffff'/><stop offset='1' stop-color='#e6e7ea'/></linearGradient></defs>\n<rect x='120' y='60' width='360' height='470' rx='26' fill='url(#g)' stroke='#8c8c92' stroke-width='6'/>\n<rect x='120' y='60' width='360' height='80' rx='26' fill='#5a5a60'/><rect x='120' y='110' width='360' height='30' fill='#5a5a60'/>\n<rect x='160' y='88' width='150' height='22' rx='11' fill='#d9dadd'/>\n<rect x='160' y='180' width='170' height='18' rx='9' fill='#b9babf'/><rect x='370' y='180' width='70' height='18' rx='9' fill='#b9babf'/>\n<rect x='160' y='230' width='140' height='18' rx='9' fill='#b9babf'/><rect x='370' y='230' width='70' height='18' rx='9' fill='#b9babf'/>\n<rect x='145' y='272' width='310' height='60' rx='14' fill='#8cd63c'/>\n<rect x='165' y='293' width='120' height='18' rx='9' fill='#2f3a22'/><rect x='365' y='293' width='70' height='18' rx='9' fill='#2f3a22'/>\n<rect x='160' y='360' width='160' height='18' rx='9' fill='#b9babf'/><rect x='370' y='360' width='70' height='18' rx='9' fill='#b9babf'/>\n<line x1='160' y1='415' x2='440' y2='415' stroke='#8c8c92' stroke-width='5' stroke-dasharray='14 10'/>\n<rect x='160' y='445' width='110' height='26' rx='13' fill='#5a5a60'/><rect x='340' y='445' width='100' height='26' rx='13' fill='#5a5a60'/>\n<circle cx='470' cy='500' r='70' fill='#5a5a60'/><circle cx='470' cy='500' r='52' fill='none' stroke='#8cd63c' stroke-width='8'/>\n<path d='M446 470 h50 M446 488 h50 M462 470 c34 0 34 36 0 36 h-14 l40 34' stroke='#ffffff' stroke-width='9' fill='none' stroke-linecap='round' stroke-linejoin='round'/>\n</svg>"
+   },
+   "vo": "Telangana slabs: nil up to fifteen thousand, one fifty up to twenty, two hundred above."
+  },
+  {
+   "type": "counter",
+   "small": "Shop with 5 staff",
+   "prefix": "Rs ",
+   "value": 900,
+   "suffix": "",
+   "line": [
+    [
+     "every",
+     "ital"
+    ],
+    [
+     "month",
+     "acc"
+    ]
+   ],
+   "foot": "2 at Rs 18K, 3 at Rs 25K",
+   "vo": "Five staff, two at eighteen thousand, three at twenty five. Nine hundred a month."
+  },
+  {
+   "type": "stamp",
+   "small": "Pay it and file Form V",
+   "big": "BY 10TH",
+   "stamp": "MONTHLY",
+   "line": [
+    [
+     "of the",
+     "ital"
+    ],
+    [
+     "next month",
+     "acc"
+    ]
+   ],
+   "hero": {
+    "kind": "svg",
+    "w": 600,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'>\n<rect x='60' y='230' width='360' height='300' fill='#d4d5d9'/>\n<path d='M40 170 h400 l-20 80 h-360 z' fill='#5a5a60'/>\n<path d='M60 250 q30 40 60 0 q30 40 60 0 q30 40 60 0 q30 40 60 0 q30 40 60 0 q30 40 60 0' fill='#8cd63c'/>\n<rect x='95' y='310' width='140' height='220' rx='8' fill='#7a7a80'/><circle cx='215' cy='420' r='8' fill='#d4d5d9'/>\n<rect x='270' y='310' width='120' height='110' rx='8' fill='#f4f4f6' stroke='#7a7a80' stroke-width='6'/>\n<line x1='330' y1='310' x2='330' y2='420' stroke='#7a7a80' stroke-width='6'/>\n<rect x='40' y='520' width='400' height='20' fill='#5a5a60'/>\n<rect x='370' y='150' width='190' height='220' rx='22' fill='#ffffff' stroke='#5a5a60' stroke-width='8'/>\n<rect x='370' y='150' width='190' height='62' rx='22' fill='#8cd63c'/><rect x='370' y='190' width='190' height='22' fill='#8cd63c'/>\n<circle cx='415' cy='150' r='12' fill='#5a5a60'/><circle cx='515' cy='150' r='12' fill='#5a5a60'/>\n<text x='465' y='325' font-family='Arial' font-weight='bold' font-size='104' fill='#4e4e52' text-anchor='middle'>10</text>\n</svg>"
+   },
+   "vo": "Deduct it, pay it, file Form V by the tenth of next month."
+  },
+  {
+   "type": "warn",
+   "small": "Unpaid after a demand?",
+   "big": "25-50%",
+   "line": [
+    [
+     "penalty on",
+     "ital"
+    ],
+    [
+     "the tax",
+     "acc"
+    ]
+   ],
+   "foot": "Plus interest",
+   "hero": {
+    "kind": "none"
+   },
+   "vo": "Skip it after a demand notice, and penalty can reach fifty percent."
+  },
+  {
+   "type": "cta",
+   "small": "Hiring your first staff?",
+   "big": "REGISTER",
+   "big2": "PT FIRST",
+   "hero": {
+    "kind": "svg",
+    "w": 560,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'>\n<path d='M150 40 L230 220 M450 40 L370 220 M300 30 L300 200' stroke='#8c8c92' stroke-width='10' fill='none'/>\n<g transform='rotate(-14 180 330)'><rect x='90' y='200' width='180' height='250' rx='22' fill='#e9eaec' stroke='#5a5a60' stroke-width='6'/><circle cx='180' cy='285' r='40' fill='#b9babf'/><rect x='125' y='345' width='110' height='16' rx='8' fill='#8c8c92'/><rect x='140' y='375' width='80' height='14' rx='7' fill='#b9babf'/></g>\n<g transform='rotate(14 420 330)'><rect x='330' y='200' width='180' height='250' rx='22' fill='#e9eaec' stroke='#5a5a60' stroke-width='6'/><circle cx='420' cy='285' r='40' fill='#b9babf'/><rect x='365' y='345' width='110' height='16' rx='8' fill='#8c8c92'/><rect x='380' y='375' width='80' height='14' rx='7' fill='#b9babf'/></g>\n<rect x='205' y='180' width='190' height='270' rx='24' fill='#ffffff' stroke='#4e4e52' stroke-width='7'/>\n<rect x='265' y='195' width='70' height='16' rx='8' fill='#8c8c92'/>\n<circle cx='300' cy='280' r='46' fill='#8c8c92'/><rect x='240' y='345' width='120' height='18' rx='9' fill='#5a5a60'/><rect x='255' y='378' width='90' height='14' rx='7' fill='#b9babf'/>\n<circle cx='410' cy='470' r='62' fill='#8cd63c'/><path d='M380 470 l22 22 l40 -44' stroke='#ffffff' stroke-width='14' fill='none' stroke-linecap='round' stroke-linejoin='round'/>\n</svg>"
+   },
+   "vo": "Hiring staff? WhatsApp us to set up PT the right way."
+  }
+ ]
+}
