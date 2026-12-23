@@ -34,16 +34,6 @@
      true
     ]
    ],
-   "line": [
-    [
-     "per employee",
-     "ital"
-    ],
-    [
-     "a month",
-     "acc"
-    ]
-   ],
    "hero": {
     "kind": "svg",
     "w": 560,
@@ -53,21 +43,20 @@
   },
   {
    "type": "counter",
-   "small": "Shop with 5 staff",
+   "small": "2 at 18K, 3 at 25K",
    "prefix": "Rs ",
    "value": 900,
    "suffix": "",
    "line": [
     [
-     "every",
+     "5 staff,",
      "ital"
     ],
     [
-     "month",
+     "every month",
      "acc"
     ]
    ],
-   "foot": "2 at Rs 18K, 3 at Rs 25K",
    "vo": "Five staff, two at eighteen thousand, three at twenty five. Nine hundred a month."
   },
   {

@@ -524,5 +524,29 @@
   "fingerprints": [
    "title|paper|svg:factory-chart-folder-bank|ctop poster|BANK-READY every month not every March, manufacturers"
   ]
+ },
+ "2026-12-24": {
+  "style": "orbit",
+  "scenes": [
+   "split",
+   "ring",
+   "counter",
+   "stamp",
+   "warn",
+   "cta"
+  ],
+  "heroes": [
+   "svg:payslip-with-lime-pt-row-and-rupee-coin",
+   "svg:shop-front-lime-awning-with-calendar-10",
+   "svg:three-employee-id-badges-on-lanyards-lime-tick"
+  ],
+  "fingerprints": [
+   "split|orbit|none|myth struck top / fact two-line panel|PT is staff's problem vs employer deducts and pays",
+   "ring|orbit|svg:payslip-with-lime-pt-row-and-rupee-coin|3 numbered slab nodes around payslip TELANGANA|PT slabs nil/150/200",
+   "counter|orbit|none|ring arc on, count-up Rs 900 no drawing|5 staff PT a month",
+   "stamp|orbit|svg:shop-front-lime-awning-with-calendar-10|MONTHLY stamp over shop and calendar|pay PT and file Form V by 10th",
+   "warn|orbit|none|dark field lime 25-50%|PT penalty after demand plus interest",
+   "cta|orbit|svg:three-employee-id-badges-on-lanyards-lime-tick|REGISTER PT FIRST|hiring first staff"
+  ]
  }
 }
