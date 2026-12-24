@@ -548,5 +548,41 @@
    "warn|orbit|none|dark field lime 25-50%|PT penalty after demand plus interest",
    "cta|orbit|svg:three-employee-id-badges-on-lanyards-lime-tick|REGISTER PT FIRST|hiring first staff"
   ]
+ },
+ "2026-12-25": {
+  "style": "blue",
+  "scenes": [
+   "title",
+   "versus",
+   "type",
+   "list",
+   "cta"
+  ],
+  "heroes": [
+   "svg:shared-desk-two-laptops-deed-scroll-tick",
+   "none",
+   "none",
+   "none",
+   "svg:balance-scale-document-vs-shield-with-pen"
+  ],
+  "fingerprints": [
+   "title|blue|svg:shared-desk-two-laptops-deed-scroll-tick|FIRM/LLP? headline above desk|two partners choosing structure",
+   "versus|blue|none|two columns Firm vs LLP, 4 labelled rows with highlight pills|liability, tax, registration, MCA filings",
+   "type|blue|none|4 lines small/big/acc/ital TAX FREE|partner profit share exempt in both",
+   "list|blue|none|5 checkboxes COMPLIANCE|LLP yearly to-do: Form 11, Form 8, ITR, audit thresholds",
+   "cta|blue|svg:balance-scale-document-vs-shield-with-pen|DEED FIRST big2|choose structure before signing"
+  ]
+ },
+ "2026-12-25-firm": {
+  "style": "spot",
+  "scenes": [
+   "title"
+  ],
+  "heroes": [
+   "svg:globe-dashed-arrow-to-report-pack-over-4-step-progress-bar"
+  ],
+  "fingerprints": [
+   "title|spot|svg:globe-dashed-arrow-to-report-pack-over-4-step-progress-bar|typographic slide month one|firm descriptive: month-one walkthrough for Indian subsidiaries"
+  ]
  }
 }

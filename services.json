@@ -254,6 +254,16 @@
    "service": "Professional Tax",
    "audience": "Proprietorships",
    "angle": "myth vs fact: Telangana PT is the employer's job; slabs nil up to 15K, Rs 150 for 15,001-20K, Rs 200 above 20K a month; shop with 5 staff (2 at 18K, 3 at 25K) = Rs 900/month; pay + Form V by 10th of next month; 25-50% penalty after demand plus interest; register before first payroll"
+  },
+  "2026-12-25": {
+   "area": "Business Setup & Registration",
+   "service": "LLP Registration",
+   "audience": "Consultants",
+   "angle": "number/side-by-side comparison + question hook: partnership firm vs LLP for two consultants; liability unlimited vs limited to contribution; both 30% + cess (12% surcharge above Rs 1 crore), partner profit share exempt (Schedule III, old 10(2A)); firm registration optional vs LLP with MCA; LLP Form 11 + Form 8 yearly, audit only if turnover > Rs 40 lakh or contribution > Rs 25 lakh (Rule 24(8)); write a deed first"
+  },
+  "2026-12-25-firm": {
+   "angle": "firm: month-one walkthrough of taking over the finance function (week 1 access and compliance calendar, week 2 clean-up and reconciliations, week 3 close calendar and parent reporting pack, week 4 first MIS pack and review) / Indian subsidiaries of overseas parents",
+   "format": "descriptive"
   }
  }
 }

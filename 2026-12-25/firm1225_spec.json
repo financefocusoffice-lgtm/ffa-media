@@ -1,0 +1,29 @@
+{
+ "name": "firm1225",
+ "style": "spot",
+ "seed": 6225,
+ "no_video": true,
+ "scenes": [
+  {
+   "type": "title",
+   "small": "Indian subsidiary of a global group?",
+   "big": "MONTH ONE",
+   "line": [
+    [
+     "what working",
+     "ital"
+    ],
+    [
+     "with us looks like",
+     "acc"
+    ]
+   ],
+   "foot": "Open for New Corporate Assignments | WhatsApp 72070 75832",
+   "hero": {
+    "kind": "svg",
+    "w": 660,
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 520'>\n<defs><radialGradient id='gl' cx='.4' cy='.35' r='.7'><stop offset='0' stop-color='#f2f2f2'/><stop offset='1' stop-color='#9a9a9a'/></radialGradient></defs>\n<ellipse cx='350' cy='490' rx='320' ry='20' fill='#000' opacity='.10'/>\n<circle cx='150' cy='190' r='110' fill='url(#gl)' stroke='#2a2a2a' stroke-width='6'/>\n<ellipse cx='150' cy='190' rx='48' ry='110' fill='none' stroke='#2a2a2a' stroke-width='5'/>\n<path d='M40 190 H260 M58 135 H242 M58 245 H242' stroke='#2a2a2a' stroke-width='5'/>\n<path d='M262 170 C330 110 400 110 450 150' fill='none' stroke='#2a2a2a' stroke-width='6' stroke-dasharray='14 12' stroke-linecap='round'/>\n<path d='M436 132 l24 22 l-30 8 z' fill='#2a2a2a'/>\n<g transform='translate(470 70)'>\n<rect x='24' y='0' width='170' height='220' rx='12' fill='#cfcfcf' stroke='#2a2a2a' stroke-width='5'/>\n<rect x='12' y='12' width='170' height='220' rx='12' fill='#e6e6e6' stroke='#2a2a2a' stroke-width='5'/>\n<rect x='0' y='24' width='170' height='220' rx='12' fill='#ffffff' stroke='#2a2a2a' stroke-width='6'/>\n<rect x='22' y='50' width='100' height='12' rx='6' fill='#2a2a2a'/>\n<rect x='22' y='160' width='22' height='60' fill='#8a8a8a'/><rect x='56' y='130' width='22' height='90' fill='#8a8a8a'/><rect x='90' y='100' width='22' height='120' fill='#2a2a2a'/><rect x='124' y='120' width='22' height='100' fill='#8a8a8a'/>\n<rect x='22' y='80' width='126' height='8' rx='4' fill='#bdbdbd'/></g>\n<g transform='translate(60 360)'>\n<rect x='0' y='0' width='580' height='70' rx='35' fill='#e6e6e6' stroke='#2a2a2a' stroke-width='5'/>\n<rect x='8' y='8' width='134' height='54' rx='27' fill='#2a2a2a'/><rect x='150' y='8' width='134' height='54' rx='27' fill='#555'/><rect x='292' y='8' width='134' height='54' rx='27' fill='#808080'/><rect x='434' y='8' width='138' height='54' rx='27' fill='#ffffff' stroke='#2a2a2a' stroke-width='4'/>\n<path d='M486 36 l14 14 l26 -28' stroke='#2a2a2a' stroke-width='8' fill='none' stroke-linecap='round' stroke-linejoin='round'/>\n<circle cx='75' cy='35' r='9' fill='#fff'/><circle cx='217' cy='35' r='9' fill='#fff'/><circle cx='359' cy='35' r='9' fill='#fff'/></g>\n</svg>"
+   }
+  }
+ ]
+}
