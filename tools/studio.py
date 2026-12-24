@@ -20,7 +20,7 @@ Scene types (mix them; 3-8 scenes; last is always cta):
   title{small,big,line,hero,note,foot}  ring{small,big,labels[[top,bottom,hot]],line,hero}  warn{small,big,line,foot,hero}
   cta{small,big,big2,hero}  split{myth,fact}  list{small,big,items[3-5]}  counter{small,prefix,value,suffix,line,foot,hero(optional drawing below),ring(false hides the arc)}
   timeline{small,big,events[[date,label,hot]]}  chat{small,messages[["them"|"me",text]],big(optional punch line under the chat)}  stamp{small,big,stamp,line,hero}
-  map{small,big,heads[old,new],rows[[old,new]x2-6]}  type{lines[[text,"small"|"big"|"acc"|"ital"]]}  compare{small,big,a[label,value,display],b[label,value,display]}
+  map{small,big,heads[old,new],rows[[old,new]x2-6]}  versus{small,big,heads[a,b],rows[[label,a,b,hot('a'|'b'|'both')]x2-5]}  type{lines[[text,"small"|"big"|"acc"|"ital"]]}  compare{small,big,a[label,value,display],b[label,value,display]}
 NEW DRAWINGS: any hero can be {"kind":"svg","svg":"<svg viewBox='0 0 600 600' ...>...</svg>"} - draw a fresh, topic-specific
   flat illustration every day (shop, invoice, scooter, laptop, piggy bank, family, building...). Use simple shapes, gradients,
   2-4 colours that suit the style; no logos, no real people, no brand marks, no text other than short labels.
@@ -398,11 +398,11 @@ def render(spec, i, t):
                 for j, s_ in enumerate(sc['note'][:3]):
                     line(cv, P, [(s_, 'reg', 25, 'grey')], Y(1750) + j * Z(36), t, 1.8 + j * .05, 'fade', 'l' if L['al'] != 'r' else 'r', dur=.5)
         if sc.get('foot'): line(cv, P, [(sc['foot'], 'med', 36, 'grey')], Y(1820 if L['al'] in ('l', 'r') and L['ys'][0] > 1000 else 1730), t, 2.0, 'fade', 'c', dur=.5)
-    elif typ in ('split', 'list', 'counter', 'timeline', 'chat', 'type', 'compare', 'map'):
+    elif typ in ('split', 'list', 'counter', 'timeline', 'chat', 'type', 'compare', 'map', 'versus'):
         if style == 'spot': pass
         elif style == 'blue' and mode == 'L' and typ in ('type', 'counter'): decor_pre(cv, d, style, mode, P, t, i, L, 540, Y(1250))
         elif style == 'neon': decor_pre(cv, d, style, mode, P, t, i, L, 540, Y(1250))
-        {'split': r_split, 'list': r_list, 'counter': r_counter, 'timeline': r_timeline, 'chat': r_chat, 'type': r_type, 'compare': r_compare, 'map': r_map}[typ](cv, d, P, style, sc, t)
+        {'split': r_split, 'list': r_list, 'counter': r_counter, 'timeline': r_timeline, 'chat': r_chat, 'type': r_type, 'compare': r_compare, 'map': r_map, 'versus': r_versus}[typ](cv, d, P, style, sc, t)
         if style == 'neon' and typ == 'counter': burst(cv, t, 1.9, M.W / 2, Y(1000), 10, 5)
         if typ == 'counter' and spr is not None:  # optional drawing under the number (added 13 Dec 2026)
             K.place(cv, spr, M.W / 2, Y(1560) + math.sin(t * 1.6) * 6, .78 * eob(cl((t - 1.2) / .6)))
@@ -643,7 +643,35 @@ def r_compare(cv, d, P, style, sc, t):
         line(cv, P, [(lab, s['strong'], 48, 'ink')], base + Z(70), t, .8 + .5 * j, 'fade', 'c', x + w / 2, maxw=360)
         if p > .3: line(cv, P, [(disp or str(val), s['big'] if not ('₹' in (disp or '') and s['big'] == 'archivo') else 'black', 80, 'acc' if j else 'ink')], base - h - Z(30), t, 1.2 + .5 * j, 'fade', 'c', x + w / 2, maxw=360)
 
-DEF2 = dict(K.DEF, split=4.2, list=4.6, counter=3.8, timeline=4.6, chat=4.8, stamp=3.8, type=3.6, compare=4.2, map=4.8)
+def r_versus(cv, d, P, style, sc, t):
+    """side-by-side comparison (added 24 Dec 2026): two column heads, a centre divider, rows of
+    [label, left value, right value, hot] where hot = 'a' | 'b' | 'both' highlights that side with a pill"""
+    hdr2(cv, P, style, sc, t, 330, 560)
+    s = ST[style]; heads = sc.get('heads', ['A', 'B']); rows = sc.get('rows', [])[:5]
+    y0 = 800; step = 220 if len(rows) <= 4 else 185; xa, xb = 290, 790
+    a0 = eoc((t - .4) / .5)
+    if a0 > 0:
+        d.line([(540, Y(y0 - 40)), (540, Y(y0 - 40) + (Y(y0 + step * len(rows)) - Y(y0 - 40)) * a0)], fill=lerpc(P['bg'], P['ink'], .35), width=4)
+        hf = s['big']
+        line(cv, P, [(heads[0] if style != 'spot' else heads[0].lower(), hf, 92, 'grey')], Y(y0 - 60), t, .45, 'fade', 'c', xa, maxw=420)
+        line(cv, P, [(heads[1] if style != 'spot' else heads[1].lower(), hf, 92, 'acc' if style != 'spot' else 'ink')], Y(y0 - 60), t, .55, 'fade', 'c', xb, maxw=420)
+    for j, r in enumerate(rows):
+        lab, va, vb = r[0], r[1], r[2]; hot = r[3] if len(r) > 3 else ''
+        ti = t - (.9 + .5 * j); a = cl(ti / .35)
+        if a <= 0: continue
+        y = Y(y0 + 80 + j * step)
+        pw, ph = Z(170) * eob(a), Z(52)
+        d.rounded_rectangle([540 - pw, y - Z(118), 540 + pw, y - Z(118) + ph], int(ph / 2), fill=lerpc(P["bg"], P["ink"], .08))
+        line(cv, P, [(lab, s['small'], 38, 'grey')], y - Z(80), ti, 0, 'fade', 'c', 540, dur=.3, maxw=330)
+        for side, (x, v) in enumerate([(xa, va), (xb, vb)]):
+            on = hot == 'both' or hot == 'ab'[side]
+            p = eoc((ti - .15 - .12 * side) / .35)
+            if on and p > 0:
+                w = min(Z(430), font(s['strong'], Z(66)).getlength(v) + Z(60)) * p
+                d.rounded_rectangle([x - w / 2, y - Z(8), x + w / 2, y + Z(14)], int(Z(11)), fill=lerpc(P['bg'], P['acc'], .35))
+            line(cv, P, [(v, s['strong'], 66, ('acc' if on else 'ink'))], y, ti, .12 + .12 * side, 'fade', 'c', x, dur=.35, maxw=430)
+
+DEF2 = dict(K.DEF, versus=5.0, split=4.2, list=4.6, counter=3.8, timeline=4.6, chat=4.8, stamp=3.8, type=3.6, compare=4.2, map=4.8)
 def durs_of(spec): return [float(s.get('dur', DEF2[s.get('type', 'title')])) for s in spec['scenes']]
 
 def scene_img(spec, i, t, push=True):
