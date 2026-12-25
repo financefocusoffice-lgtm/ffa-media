@@ -584,5 +584,29 @@
   "fingerprints": [
    "title|spot|svg:globe-dashed-arrow-to-report-pack-over-4-step-progress-bar|typographic slide month one|firm descriptive: month-one walkthrough for Indian subsidiaries"
   ]
+ },
+ "2026-12-26": {
+  "style": "neon",
+  "scenes": [
+   "chat",
+   "counter",
+   "timeline",
+   "stamp",
+   "cta"
+  ],
+  "heroes": [
+   "none",
+   "svg:neon-warehouse-cartons-overdue-invoice-clock",
+   "none",
+   "svg:dark-strongbox-cash-bundles-flying-back-arrows",
+   "svg:ledger-ageing-bars-with-phone-chat"
+  ],
+  "fingerprints": [
+   "chat|neon|none|2 them + 1 me msgs + CASH STUCK? punch|distributor sales up but bank empty",
+   "counter|neon|svg:neon-warehouse-cartons-overdue-invoice-clock|no ring, 73 with formula foot, warehouse below|debtor days formula",
+   "timeline|neon|none|4 day-steps vertical ladder, last two hot|collection ladder day 30/45/60/90",
+   "stamp|neon|svg:dark-strongbox-cash-bundles-flying-back-arrows|FREED stamp on strongbox, Rs 15 L big|cash released by cutting debtor days",
+   "cta|neon|svg:ledger-ageing-bars-with-phone-chat|COLLECT FASTER big2|ageing ledger and phone"
+  ]
  }
 }

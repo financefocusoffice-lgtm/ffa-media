@@ -264,6 +264,12 @@
   "2026-12-25-firm": {
    "angle": "firm: month-one walkthrough of taking over the finance function (week 1 access and compliance calendar, week 2 clean-up and reconciliations, week 3 close calendar and parent reporting pack, week 4 first MIS pack and review) / Indian subsidiaries of overseas parents",
    "format": "descriptive"
+  },
+  "2026-12-26": {
+   "area": "Accounting & Finance",
+   "service": "Receivables & Payables",
+   "audience": "Traders",
+   "angle": "story/chat hook + practical how-to: distributor sales up, cash stuck; debtor days = debtors / sales x 365 (Rs 40L on Rs 2Cr = 73 days); collection ladder day 30 reminder, 45 call, 60 hold supply, 90 written demand; cut to 45 days frees about Rs 15L (illustrative)"
   }
  }
 }
