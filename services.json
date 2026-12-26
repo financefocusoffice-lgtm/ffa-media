@@ -270,6 +270,12 @@
    "service": "Receivables & Payables",
    "audience": "Traders",
    "angle": "story/chat hook + practical how-to: distributor sales up, cash stuck; debtor days = debtors / sales x 365 (Rs 40L on Rs 2Cr = 73 days); collection ladder day 30 reminder, 45 call, 60 hold supply, 90 written demand; cut to 45 days frees about Rs 15L (illustrative)"
+  },
+  "2026-12-27": {
+   "area": "Audit & Certifications",
+   "service": "UDIN-related Certifications",
+   "audience": "Real Estate & Construction",
+   "angle": "myth vs fact + number hook: contractors submitting CA certificates (turnover) for tenders; seal and signature not proof, UDIN mandatory on certificates since 1 Feb 2019; 18 chars = YY + 6-digit membership no + 10 random; verify on ICAI UDIN portal (name, mobile, email, mobile+email OTPs); CA generates within 60 days of signing, revoke only within 48 hours"
   }
  }
 }

@@ -608,5 +608,32 @@
    "stamp|neon|svg:dark-strongbox-cash-bundles-flying-back-arrows|FREED stamp on strongbox, Rs 15 L big|cash released by cutting debtor days",
    "cta|neon|svg:ledger-ageing-bars-with-phone-chat|COLLECT FASTER big2|ageing ledger and phone"
   ]
+ },
+ "2026-12-27": {
+  "style": "paper",
+  "scenes": [
+   "title",
+   "split",
+   "counter",
+   "list",
+   "warn",
+   "cta"
+  ],
+  "heroes": [
+   "svg:tender-folder-certificate-qr-hard-hat-crane",
+   "none",
+   "svg:18-tile-code-rows-2-6-10-with-magnifier",
+   "none",
+   "svg:red-calendar-60-day-cell-pen-signing",
+   "svg:building-scaffold-crane-certificate-green-tick"
+  ],
+  "fingerprints": [
+   "title|paper|svg:tender-folder-certificate-qr-hard-hat-crane|18 CHARS headline, ital/acc line|CA certificate for tenders, UDIN proves genuine",
+   "split|paper|none|myth struck top / fact panel UDIN since Feb 2019|seal and signature not proof vs UDIN mandatory",
+   "counter|paper|svg:18-tile-code-rows-2-6-10-with-magnifier|no ring, 18 with 2+6+10 foot, tile rows below|UDIN structure decoded",
+   "list|paper|none|5 checkboxes VERIFY|third-party UDIN verification steps on ICAI portal with OTPs",
+   "warn|paper|svg:red-calendar-60-day-cell-pen-signing|dark field red 60 DAYS, 48 hours foot|UDIN within 60 days of signing, revoke 48 hours",
+   "cta|paper|svg:building-scaffold-crane-certificate-green-tick|SUBMIT / VALID UDIN|contractor certificate with valid UDIN"
+  ]
  }
 }
