@@ -13,7 +13,16 @@
    "type": "title",
    "small": "Submitting a CA certificate?",
    "big": "18 CHARS",
-   "line": "prove it is genuine",
+   "line": [
+    [
+     "prove it is",
+     "ital"
+    ],
+    [
+     "genuine",
+     "acc"
+    ]
+   ],
    "hero": {
     "kind": "svg",
     "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><defs><linearGradient id='f' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d9a441'/><stop offset='1' stop-color='#b07d22'/></linearGradient><linearGradient id='h' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#f08a3c'/><stop offset='1' stop-color='#c85d1e'/></linearGradient></defs><g stroke='#2f3e55' stroke-width='6' fill='none' opacity='.35'><path d='M470 560V120M470 130H260M470 130L560 200M300 130v90'/><path d='M470 180l40 40M470 240l40 40M470 300l40 40M470 360l40 40'/></g><path d='M70 210h150l30 30h250v300H70Z' fill='url(#f)'/><rect x='120' y='150' width='300' height='380' rx='10' fill='#fffaf0' stroke='#2f3e55' stroke-width='5' transform='rotate(-4 270 340)'/><g transform='rotate(-4 270 340)'><rect x='150' y='185' width='150' height='16' rx='8' fill='#2f3e55'/><rect x='150' y='225' width='230' height='10' rx='5' fill='#b9b2a0'/><rect x='150' y='250' width='230' height='10' rx='5' fill='#b9b2a0'/><rect x='150' y='275' width='170' height='10' rx='5' fill='#b9b2a0'/><g fill='#2f3e55'><rect x='300' y='400' width='80' height='80' fill='none' stroke='#2f3e55' stroke-width='5'/><rect x='310' y='410' width='22' height='22'/><rect x='348' y='410' width='22' height='22'/><rect x='310' y='448' width='22' height='22'/><rect x='346' y='446' width='10' height='10'/><rect x='360' y='460' width='10' height='10'/></g><path d='M150 440c20-20 40 10 60-10s30 10 50-5' stroke='#2f3e55' stroke-width='4' fill='none'/></g><path d='M60 560h500' stroke='#2f3e55' stroke-width='6'/><path d='M380 520a70 60 0 0 1 140 0Z' fill='url(#h)'/><rect x='362' y='515' width='176' height='18' rx='9' fill='#c85d1e'/><rect x='440' y='462' width='20' height='55' rx='8' fill='#f6b07a'/></svg>"
@@ -64,7 +73,16 @@
    "type": "warn",
    "small": "Your CA must generate it",
    "big": "60 DAYS",
-   "line": "from the date of signing",
+   "line": [
+    [
+     "from the date of",
+     "ital"
+    ],
+    [
+     "signing",
+     "acc"
+    ]
+   ],
    "foot": "Revoke allowed only within 48 hours",
    "hero": {
     "kind": "svg",
