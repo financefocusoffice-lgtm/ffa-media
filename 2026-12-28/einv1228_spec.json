@@ -39,8 +39,8 @@
    ],
    "rows": [
     [
-     "Not a valid invoice",
-     "Valid tax invoice"
+     "Plain ERP invoice",
+     "Invoice with IRN, QR"
     ],
     [
      "Buyer ITC at risk",
@@ -93,7 +93,7 @@
    ],
    "hero": {
     "kind": "svg",
-    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><circle cx='250' cy='290' r='190' fill='#f4f2ee' stroke='#222' stroke-width='12'/><g stroke='#222' stroke-width='8' stroke-linecap='round'><path d='M250 120v24M250 436v24M80 290h24M396 290h24'/></g><path d='M250 290V170M250 290l80 50' stroke='#222' stroke-width='14' stroke-linecap='round'/><path d='M250 100A190 190 0 0 1 440 290' stroke='#d62828' stroke-width='22' fill='none' stroke-linecap='round'/><circle cx='250' cy='290' r='14' fill='#d62828'/><g transform='rotate(-10 470 420)'><path d='M380 330h150v95l-20 12l-20-12l-20 12l-20-12l-20 12l-20-12l-20 12l-10-6Z' fill='#fff' stroke='#222' stroke-width='7' stroke-linejoin='round'/><rect x='400' y='355' width='80' height='12' rx='6' fill='#222'/><rect x='400' y='382' width='110' height='8' rx='4' fill='#bbb'/></g><g transform='rotate(14 470 520)'><path d='M380 470h150v60H380Z' fill='#fff' stroke='#222' stroke-width='7'/><rect x='400' y='490' width='100' height='8' rx='4' fill='#bbb'/></g></svg>"
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><circle cx='250' cy='290' r='190' fill='#2a2a2a' stroke='#111' stroke-width='12'/><g stroke='#fff' stroke-width='8' stroke-linecap='round'><path d='M250 120v24M250 436v24M80 290h24M396 290h24'/></g><path d='M250 290V170M250 290l80 50' stroke='#fff' stroke-width='14' stroke-linecap='round'/><path d='M250 100A190 190 0 0 1 440 290' stroke='#d62828' stroke-width='22' fill='none' stroke-linecap='round'/><circle cx='250' cy='290' r='14' fill='#d62828'/><path d='M60 520l40-30l40 30l40-30l40 30' stroke='#fff' stroke-width='8' fill='none' stroke-linejoin='round'/></svg>"
    },
    "vo": "Wrong IRN? Cancel it within twenty four hours. After that, only a credit note fixes it."
   },

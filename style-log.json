@@ -635,5 +635,56 @@
    "warn|paper|svg:red-calendar-60-day-cell-pen-signing|dark field red 60 DAYS, 48 hours foot|UDIN within 60 days of signing, revoke 48 hours",
    "cta|paper|svg:building-scaffold-crane-certificate-green-tick|SUBMIT / VALID UDIN|contractor certificate with valid UDIN"
   ]
+ },
+ "2026-12-28": {
+  "style": "red",
+  "scenes": [
+   "title",
+   "map",
+   "timeline",
+   "stamp",
+   "cta"
+  ],
+  "heroes": [
+   "svg:bw-factory-with-blank-qr-invoice-red-cross",
+   "none",
+   "none",
+   "svg:dark-clock-red-24h-arc-zigzag",
+   "svg:factory-gate-truck-red-cab-qr-invoice-green-tick"
+  ],
+  "fingerprints": [
+   "title|red|svg:bw-factory-with-blank-qr-invoice-red-cross|drawing top, NO IRN big below on paper|invoice without IRN not valid above Rs 5 crore",
+   "map|red|none|3 rows without IRN vs with IRN on red|plain ERP invoice vs IRN+QR, buyer ITC, GSTR-1",
+   "timeline|red|none|3 vertical steps invoice date to 30 days, last hot, on paper|e-invoice 30-day IRP reporting for AATO 10 crore",
+   "stamp|red|svg:dark-clock-red-24h-arc-zigzag|24 HOURS stamp on dark clock|IRN cancellation 24 hours then credit note",
+   "cta|red|svg:factory-gate-truck-red-cab-qr-invoice-green-tick|IRN FIRST / THEN TRUCK|generate IRN before dispatch"
+  ]
+ },
+ "2026-12-28-firm": {
+  "style": "orbit",
+  "scenes": [
+   "title",
+   "list",
+   "map",
+   "ring",
+   "list",
+   "stamp",
+   "cta"
+  ],
+  "heroes": [
+   "svg:desk-file-stack-arrow-to-tray-lime-orbit",
+   "svg:monitor-dashboard-bars-donut",
+   "svg:filing-cabinet-open-drawer-lime-tick",
+   "svg:clipboard-four-ticked-rows-lime-orbit"
+  ],
+  "fingerprints": [
+   "title|orbit|svg:desk-file-stack-arrow-to-tray-lime-orbit|HANDED OFF headline over desk|firm monday: what leaves your desk",
+   "list|orbit|none|4 checkboxes SET-UP|firm monday registrations you stop chasing: entity, PAN TAN DSC DIN, GST Udyam PF ESI, ROC MCA",
+   "map|orbit|none|3 rows off your desk vs with us MONTHLY|firm monday monthly work: books, GST TDS, payroll",
+   "ring|orbit|svg:monitor-dashboard-bars-donut|4 nodes CLARITY around monitor|firm monday reports: MIS, budgets, CMA, cash flow",
+   "list|orbit|none|4 checkboxes OPERATIONS|firm monday corporate finance: manufacturing finance, P2P O2P treasury, ERP, FEMA SOFTEX",
+   "stamp|orbit|svg:filing-cabinet-open-drawer-lime-tick|ON RECORD stamp HANDLED|firm monday notices and audits",
+   "cta|orbit|svg:clipboard-four-ticked-rows-lime-orbit|HAND IT + number|firm monday: WhatsApp your to-do list"
+  ]
  }
 }

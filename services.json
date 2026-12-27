@@ -276,6 +276,16 @@
    "service": "UDIN-related Certifications",
    "audience": "Real Estate & Construction",
    "angle": "myth vs fact + number hook: contractors submitting CA certificates (turnover) for tenders; seal and signature not proof, UDIN mandatory on certificates since 1 Feb 2019; 18 chars = YY + 6-digit membership no + 10 random; verify on ICAI UDIN portal (name, mobile, email, mobile+email OTPs); CA generates within 60 days of signing, revoke only within 48 hours"
+  },
+  "2026-12-28": {
+   "area": "Corporate Finance Services",
+   "service": "Order-to-Pay (O2P) / E-invoicing processes",
+   "audience": "Manufacturers",
+   "angle": "practical how-to + mistake hook: GST e-invoicing; mandatory if AATO crossed Rs 5 crore in any FY since 2017-18 (B2B, exports); no IRN = not a valid invoice, buyer ITC at risk; AATO Rs 10 crore+ must report invoices and credit/debit notes on IRP within 30 days (GSTN advisory 5 Nov 2024, from 1 Apr 2025), else rejected; IRN cancel only within 24 hours, then credit note; IRN before dispatch"
+  },
+  "2026-12-28-firm": {
+   "angle": "firm: monday-services / all businesses by what we take off your plate (registrations, monthly work, reports, corporate finance operations, notices and audits)",
+   "format": "monday services carousel (IG) + service profile PDF document (LinkedIn)"
   }
  }
 }
