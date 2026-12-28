@@ -686,5 +686,29 @@
    "stamp|orbit|svg:filing-cabinet-open-drawer-lime-tick|ON RECORD stamp HANDLED|firm monday notices and audits",
    "cta|orbit|svg:clipboard-four-ticked-rows-lime-orbit|HAND IT + number|firm monday: WhatsApp your to-do list"
   ]
+ },
+ "2026-12-29": {
+  "style": "spot",
+  "scenes": [
+   "counter",
+   "chat",
+   "timeline",
+   "warn",
+   "list",
+   "cta"
+  ],
+  "heroes": [
+   "svg:laptop-rocket-screen-cheque-hourglass",
+   "svg:calendar-dark-cell-percent-coin-refund-arrow",
+   "svg:share-certificate-seal-open-padlock"
+  ],
+  "fingerprints": [
+   "counter|spot|svg:laptop-rocket-screen-cheque-hourglass|no ring, 60 DAYS with ital/acc line and drawing below on halftone|startup angel money 60 days to allot shares",
+   "chat|spot|none|2 them + 1 me msgs + WAIT punch on dark|founder wants to pay salaries from investor money",
+   "timeline|spot|none|4 vertical steps Day 0 to After PAS-3, last hot, 60 + 15 big on halftone|private placement order: separate account, allot, PAS-3, spend",
+   "warn|spot|svg:calendar-dark-cell-percent-coin-refund-arrow|dark field 12% with spotlight beam, refund 15 days line|missed 60 days refund or 12% interest",
+   "list|spot|none|5 checkboxes CHECKLIST on halftone|private placement before-you-spend checks",
+   "cta|spot|svg:share-certificate-seal-open-padlock|ALLOT / THEN SPEND on dark spotlight disc|allot, file, then spend"
+  ]
  }
 }
