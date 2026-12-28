@@ -40,6 +40,8 @@ K.F.update({'archivo': G + 'ofl/archivoblack/ArchivoBlack-Regular.ttf', 'popB': 
             'popM': G + 'Poppins-Medium.ttf', 'firaB': G + 'ofl/firasans/FiraSans-Bold.ttf', 'firaBl': G + 'ofl/firasans/FiraSans-Black.ttf',
             'firaXL': G + 'ofl/firasans/FiraSans-ExtraLight.ttf', 'firaM': G + 'ofl/firasans/FiraSans-Medium.ttf',
             'cardoI': G + 'ofl/cardo/Cardo-Italic.ttf', 'firaLI': G + 'ofl/firasans/FiraSans-LightItalic.ttf'})
+FD = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fonts')
+K.F.update({'teK': FD + '/NotoSansTelugu-Black.ttf', 'teB': FD + '/NotoSansTelugu-Bold.ttf', 'teM': FD + '/NotoSansTelugu-Medium.ttf'})
 font = K.font; cl, eoc, eio, eob, lerp, lerpc = K.cl, K.eoc, K.eio, K.eob, K.lerp, K.lerpc
 Y, Z, M = K.Y, K.Z, K.M
 FPS, OV = 30, .45
@@ -221,12 +223,44 @@ def note_sprite():
         _note = im.resize((180, 86), Image.LANCZOS)
     return _note
 
+
+# ---------------- Telugu / mixed-script text ----------------
+def is_te(ch): return '\u0c00' <= ch <= '\u0c7f'
+def has_te(tx): return any(is_te(c) for c in tx)
+TE_MAP = {'anton': ('teK', .56), 'archivo': ('teK', .70), 'popB': ('teK', .74), 'firaBl': ('teK', .78), 'black': ('teK', .80),
+          'firaB': ('teB', .80), 'bold': ('teB', .82), 'semi': ('teB', .84)}
+def te_font(fk): return TE_MAP.get(fk, ('teM', .86))
+def runs(tx):
+    out = []
+    for ch in tx:
+        t = is_te(ch) if ch != ' ' else (out[-1][0] if out else False)
+        if out and out[-1][0] == t: out[-1][1] += ch
+        else: out.append([t, ch])
+    return out
+def tlen(tx, fk, sz):
+    if not has_te(tx): return font(fk, sz).getlength(tx)
+    tk, f = te_font(fk)
+    return sum(font(tk, sz * f).getlength(r) if t else font(fk, sz).getlength(r) for t, r in runs(tx))
+_tm = {}
+def tmask(tx, fk, sz):
+    if not has_te(tx): return K.mask(tx, fk, sz)
+    key = (tx, fk, int(sz))
+    if key in _tm: return _tm[key]
+    tk, f = te_font(fk); parts = []; x = 0; top = 0; bot = 0
+    for t, r in runs(tx):
+        fo = font(tk, sz * f) if t else font(fk, sz)
+        l, tp, rr, b = fo.getbbox(r, anchor='ls'); parts.append((fo, r, x)); top = min(top, tp); bot = max(bot, b); x += fo.getlength(r)
+    p = 10; m = Image.new('L', (int(x) + 2 * p, int(bot - top) + 2 * p), 0); d = ImageDraw.Draw(m)
+    for fo, r, xx in parts: d.text((p + xx, p - top), r, font=fo, fill=255, anchor='ls')
+    _tm[key] = (m, -p, top - p)
+    return _tm[key]
+
 # ---------------- text ----------------
 _gm = {}
 def line(cv, P, items, base, t, t0, keyfx='pop', align='c', ax=None, stagger=.10, dur=.38, maxw=950):
     ax = (M.W / 2 if align == 'c' else 80 if align == 'l' else M.W - 80) if ax is None else ax
     items = [(it[0], ('black' if ('₹' in it[0] and it[1] == 'archivo') else it[1]), Z(it[2]), it[3], (it[4] if len(it) > 4 else {})) for it in items]
-    ws = [font(fk, sz).getlength(tx) for tx, fk, sz, ck, o in items]
+    ws = [tlen(tx, fk, sz) for tx, fk, sz, ck, o in items]
     gaps = [0] + [it[2] * .28 for it in items[1:]]
     tot = sum(ws) + sum(gaps)
     if tot > maxw:
@@ -235,7 +269,7 @@ def line(cv, P, items, base, t, t0, keyfx='pop', align='c', ax=None, stagger=.10
     for i, (tx, fk, sz, ck, o) in enumerate(items):
         x += gaps[i]; ti = t - (t0 + i * stagger); a = cl(ti / dur)
         if a > 0:
-            e = eoc(a); m, ox, oy = K.mask(tx, fk, sz)
+            e = eoc(a); m, ox, oy = tmask(tx, fk, sz)
             col = P[ck] if isinstance(ck, str) else tuple(ck); s = 1.; dx = dy = 0
             if o.get('key'):
                 if keyfx in ('pop', 'glow'): col = lerpc(P['grey'], col, eio((ti - .35) / .5)); s = lerp(1.35, 1., eob(a))
@@ -264,7 +298,7 @@ def styled(style, items, size):
     return out
 
 def fit(tx, fk, sz, maxw):
-    w = font(fk, Z(sz)).getlength(tx); return sz if w <= maxw else sz * maxw / w
+    w = tlen(tx, fk, Z(sz)); return sz if w <= maxw else sz * maxw / w
 
 # layouts: text anchor/align + ys, hero position/scale
 LAY = {
@@ -505,7 +539,7 @@ def r_split(cv, d, P, style, sc, t):
     line(cv, P, [(sc.get('myth', ''), s['ital'], 78, 'ink')], Y(560), t, .3, 'fade', maxw=940)
     p = eio((t - 1.1) / .5)
     if p > 0:
-        w2 = font(s['ital'], Z(78)).getlength(sc.get('myth', '')); w2 = min(w2, 940)
+        w2 = tlen(sc.get('myth', ''), s['ital'], Z(78)); w2 = min(w2, 940)
         x0 = W / 2 - w2 / 2; d.line([(x0, Y(535)), (x0 + w2 * p, Y(535))], fill=ST[style]['D']['acc'] if style != 'neon' else (255, 70, 70), width=int(Z(10)))
     line(cv, P, [('FACT', s['strong'] if style != 'red' else 'anton', 60, 'acc')], Y(1150), t, 1.5, 'fade')
     ft = sc.get('fact', ''); words = ft.split(); half = (len(words) + 1) // 2
@@ -627,7 +661,7 @@ def r_map(cv, d, P, style, sc, t):
         line(cv, P, [(old, s['big'], 84, 'grey')], y, ti, 0, 'fade', 'c', 270, dur=.3, maxw=380)
         p = eio((ti - .25) / .3)
         if p > 0:
-            w = min(380, font(s['big'], Z(84)).getlength(old)); d.line([(270 - w / 2, y - Z(30)), (270 - w / 2 + w * p, y - Z(30))], fill=P['acc'] if style not in ('spot',) else P['ink'], width=int(Z(6)))
+            w = min(380, tlen(old, s['big'], Z(84))); d.line([(270 - w / 2, y - Z(30)), (270 - w / 2 + w * p, y - Z(30))], fill=P['acc'] if style not in ('spot',) else P['ink'], width=int(Z(6)))
             ax = 470; d.line([(ax, y - Z(30)), (ax + 120 * p, y - Z(30))], fill=P['ink'], width=int(Z(5)))
             if p > .9: d.polygon([(ax + 120, y - Z(30) - Z(14)), (ax + 140, y - Z(30)), (ax + 120, y - Z(30) + Z(14))], fill=P['ink'])
         line(cv, P, [(new, s['big'], 96, 'acc' if style not in ('spot',) else 'ink', {'key': 1})], y, ti - .35, 0, s['key'], 'c', 790, dur=.35, maxw=380)
@@ -742,6 +776,28 @@ def music(total, bpm, minor, cuts, pops, vo, style):
         o = o * duck * .75 + v
     return o / (np.abs(o).max() + 1e-9) * .95
 
+def chunks_of(text, maxc=18, maxw=3):
+    words = text.split(); out = []; cur = []
+    for w_ in words:
+        if cur and (len(' '.join(cur + [w_])) > maxc or len(cur) >= maxw): out.append(' '.join(cur)); cur = []
+        cur.append(w_)
+    if cur: out.append(' '.join(cur))
+    return out
+
+_cap = {}
+def caption(fr, text, age, style):
+    if text not in _cap:
+        sz = 74; fk = 'black'
+        while tlen(text, fk, sz) > 880 and sz > 30: sz -= 3
+        m, ox, oy = tmask(text, fk, sz); _cap[text] = m
+    m = _cap[text]; s = 1 + .18 * max(0, 1 - age / .12)
+    mm = m if s == 1 else m.resize((int(m.width * s), int(m.height * s)), Image.BILINEAR)
+    cx, cy = 540, 1590; pw, ph = mm.width + 60, mm.height + 26
+    pill = Image.new('L', (pw, ph), 0); ImageDraw.Draw(pill).rounded_rectangle([0, 0, pw - 1, ph - 1], 26, fill=175)
+    fr.paste(Image.new('RGB', (pw, ph), (10, 10, 12)), (int(cx - pw / 2), int(cy - ph / 2)), pill)
+    col = (255, 214, 0) if style != 'neon' else (110, 255, 140)
+    fr.paste(Image.new('RGB', mm.size, col), (int(cx - mm.width / 2), int(cy - mm.height / 2)), mm)
+
 def reel(spec, out, vo=None):
     K.setmode(1920); sc = spec['scenes']; style = spec.get('style', 'paper'); S = ST[style]
     durs = durs_of(spec)
@@ -756,16 +812,27 @@ def reel(spec, out, vo=None):
     ff = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '1080x1920', '-r', str(FPS), '-i', '-',
                            '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '27', '-pix_fmt', 'yuv420p', tmpv], stdin=subprocess.PIPE)
     cover = scene_img(spec, 0, max(durs[0], 3.6) - .05, push=False); cover.save(out[:-4] + '_reelcover.jpg', quality=92)
-    HOLD = 4
+    HOLD = 2 if spec.get('lang') == 'te' else 4
     for _ in range(HOLD): ff.stdin.write(cover.tobytes())
+    VST = [(.05 if (i == 0 and spec.get('lang') == 'te') else .3) for i in range(len(sc))]
+    caps = []  # (t0, t1, text) in pre-hold timeline
+    if vo and spec.get('lang') == 'te':
+        for i, a in enumerate(vo):
+            if a is None: continue
+            ch = chunks_of(sc[i].get('vo', '')); tot = sum(len(c) for c in ch) or 1; dur_ = len(a) / 44100; t0 = starts[i] + VST[i]
+            for c in ch:
+                d_ = dur_ * len(c) / tot; caps.append((t0, t0 + d_, c)); t0 += d_
     tr = S['trans']; acc_c = S['L']['acc'] if style != 'red' else (255, 255, 255)
     for fi in range(n):
         T = fi / FPS; i = max(k for k in range(len(sc)) if starts[k] <= T)
-        img = scene_img(spec, i, T - starts[i])
+        boost = .55 if (i == 0 and spec.get('lang') == 'te') else 0
+        img = scene_img(spec, i, T - starts[i] + boost)
         if i > 0 and T - starts[i] < OV:
-            img = trans(tr[(i - 1) % len(tr)], scene_img(spec, i - 1, T - starts[i - 1]), img, (T - starts[i]) / OV, style)
+            img = trans(tr[(i - 1) % len(tr)], scene_img(spec, i - 1, T - starts[i - 1] + (.55 if (i == 1 and spec.get('lang') == 'te') else 0)), img, (T - starts[i]) / OV, style)
         arr = np.asarray(img, np.float32) + grain[fi % 4]
         fr = Image.fromarray(arr.clip(0, 255).astype(np.uint8))
+        for c0, c1, ctext in caps:
+            if c0 <= T < c1: caption(fr, ctext, T - c0, style); break
         ImageDraw.Draw(fr).rectangle([0, 1912, int(1080 * T / total), 1920], fill=acc_c)
         ff.stdin.write(fr.tobytes())
     ff.stdin.close(); ff.wait()
@@ -775,7 +842,7 @@ def reel(spec, out, vo=None):
     pops = [st + .8 for st in starts]
     for st, s in zip(starts, sc):
         if s.get('type') == 'ring': pops += [st + 1.25 + .42 * j for j in range(len(s.get('labels', [])))]
-    vos = [(starts[i] + .3, a) for i, a in enumerate(vo or []) if a is not None]
+    vos = [(starts[i] + VST[i], a) for i, a in enumerate(vo or []) if a is not None]
     o = music(total, S['music'][0], S['music'][1], cuts, pops, vos, style)
     with wave.open(wavp, 'w') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(44100); w.writeframes((o * 32767).astype(np.int16).tobytes())
@@ -801,7 +868,7 @@ if __name__ == '__main__':
             import voice
             v = spec.get('voice', {}); repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
             if sum(len(l.strip()) for l in lines) > 650: sys.exit('voice text too long: keep all vo lines under 650 characters in total')
-            try: vo = voice.sarvam_batch(lines, nm, repo, lang=v.get('lang', 'en-IN'), speaker=v.get('speaker', 'shubh'), pace=v.get('pace', 1.1))
+            try: vo = voice.sarvam_batch(lines, nm, repo, lang=v.get('lang', 'te-IN' if spec.get('lang') == 'te' else 'en-IN'), speaker=v.get('speaker', 'shubh'), pace=v.get('pace', 1.1))
             except Exception as e: print('SARVAM FAILED, rendering with music + SFX only:', e); vo = None
         print('video seconds:', reel(spec, f'{od}/{nm}.mp4', vo))
         print('THUMBNAIL: Instagram reel metadata thumbnailOffset =', spec['thumbnail_offset_ms'], 'ms (end of scene 1 = same as carousel cover)')
