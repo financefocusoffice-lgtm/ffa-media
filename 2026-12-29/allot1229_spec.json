@@ -15,7 +15,16 @@
    "prefix": "",
    "value": 60,
    "suffix": " DAYS",
-   "line": "to allot the shares",
+   "line": [
+    [
+     "to allot",
+     "ital"
+    ],
+    [
+     "the shares",
+     "acc"
+    ]
+   ],
    "foot": "Companies Act, section 42",
    "ring": false,
    "hero": {
@@ -76,7 +85,16 @@
    "type": "warn",
    "small": "Missed 60 days?",
    "big": "12%",
-   "line": "refund within 15 days",
+   "line": [
+    [
+     "refund within",
+     "ital"
+    ],
+    [
+     "15 days",
+     "acc"
+    ]
+   ],
    "foot": "or pay interest from day 60",
    "hero": {
     "kind": "svg",
