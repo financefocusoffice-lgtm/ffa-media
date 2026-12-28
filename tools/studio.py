@@ -601,9 +601,9 @@ def r_chat(cv, d, P, style, sc, t):
         if a <= 0: break
         me = who == 'me'; f = font('med', Z(50)); words = tx.split(); lines_ = []; cur = ''
         for w_ in words:
-            if f.getlength(cur + ' ' + w_) > Z(700): lines_.append(cur); cur = w_
+            if tlen(cur + ' ' + w_, 'med', Z(50)) > Z(700): lines_.append(cur); cur = w_
             else: cur = (cur + ' ' + w_).strip()
-        lines_.append(cur); lh = Z(64); bh = len(lines_) * lh + Z(40); bw = max(f.getlength(l_) for l_ in lines_) + Z(56)
+        lines_.append(cur); lh = Z(72 if has_te(tx) else 64); bh = len(lines_) * lh + Z(40); bw = max(tlen(l_, 'med', Z(50)) for l_ in lines_) + Z(56)
         typing = ti < .35 and not me
         if typing: bw, bh = Z(150), Z(80)
         x0 = M.W - 70 - bw if me else 70; yy = y + (1 - eoc(a)) * 40
@@ -616,7 +616,11 @@ def r_chat(cv, d, P, style, sc, t):
                 ph = (ti * 6 + k2) % 3; r2 = Z(9) + (Z(4) if ph < 1 else 0)
                 d.ellipse([x0 + Z(40) + k2 * Z(35) - r2, yy + bh / 2 - r2, x0 + Z(40) + k2 * Z(35) + r2, yy + bh / 2 + r2], fill=(150, 150, 150))
         else:
-            for k2, l_ in enumerate(lines_): d.text((x0 + Z(28), yy + Z(20) + k2 * lh), l_, font=f, fill=tc)
+            for k2, l_ in enumerate(lines_):
+                if has_te(l_):
+                    m_, ox_, oy_ = tmask(l_, 'med', Z(50)); fy = font('med', Z(50)).getbbox('Ag', anchor='ls')[1]
+                    cv.paste(Image.new('RGB', m_.size, tc), (int(x0 + Z(28) + ox_), int(yy + Z(20) + k2 * lh - fy + oy_)), m_)
+                else: d.text((x0 + Z(28), yy + Z(20) + k2 * lh), l_, font=f, fill=tc)
         y += bh + Z(40)
 
 def r_stamp(cv, d, P, style, sc, t, spr):
