@@ -1,0 +1,112 @@
+{
+ "name": "allot1229",
+ "style": "spot",
+ "seed": 1229,
+ "voice": {
+  "provider": "sarvam",
+  "lang": "en-IN",
+  "speaker": "shubh",
+  "pace": 1.1
+ },
+ "scenes": [
+  {
+   "type": "counter",
+   "small": "Raised angel money?",
+   "prefix": "",
+   "value": 60,
+   "suffix": " DAYS",
+   "line": "to allot the shares",
+   "foot": "Companies Act, section 42",
+   "ring": false,
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><defs><linearGradient id='s' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#5a5a5a'/><stop offset='1' stop-color='#2a2a2a'/></linearGradient><linearGradient id='c' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#ffffff'/><stop offset='1' stop-color='#d9d7d2'/></linearGradient></defs><rect x='70' y='200' width='330' height='210' rx='16' fill='url(#s)'/><rect x='92' y='222' width='286' height='166' rx='6' fill='#e9e7e2'/><path d='M40 410h390l-24 34H64Z' fill='#3a3a3a'/><g transform='translate(235 305)'><path d='M0-60c22 18 30 48 22 80H-22c-8-32 0-62 22-80Z' fill='#2a2a2a'/><circle cx='0' cy='-18' r='9' fill='#e9e7e2'/><path d='M-22 20l-16 22h16M22 20l16 22H22' fill='#555'/><path d='M-8 24h16l-8 22Z' fill='#9a9a9a'/></g><g transform='rotate(-10 300 150)'><rect x='170' y='90' width='260' height='110' rx='10' fill='url(#c)' stroke='#222' stroke-width='6'/><rect x='192' y='112' width='90' height='14' rx='7' fill='#222'/><rect x='192' y='140' width='170' height='9' rx='4' fill='#9a9a9a'/><rect x='192' y='160' width='120' height='9' rx='4' fill='#9a9a9a'/><path d='M330 176c14-14 26 8 40-6s22 4 38-4' stroke='#222' stroke-width='5' fill='none' stroke-linecap='round'/></g><g transform='translate(480 360)'><path d='M-55-110h110M-55 110h110' stroke='#222' stroke-width='14' stroke-linecap='round'/><path d='M-45-104c0 60 40 70 40 104S-45 44-45 104h90c0-60-40-70-40-104s40-44 40-104Z' fill='#f4f3ef' stroke='#222' stroke-width='8' stroke-linejoin='round'/><path d='M-28 90c10-28 46-28 56 0Z' fill='#555'/><path d='M-22-70h44c-6 22-22 30-22 30s-16-8-22-30Z' fill='#555'/></g></svg>"
+   },
+   "vo": "Raised angel money? You have just sixty days to allot the shares."
+  },
+  {
+   "type": "chat",
+   "small": "Startup founder, day 2",
+   "messages": [
+    [
+     "them",
+     "Investor sent Rs 50 lakh today"
+    ],
+    [
+     "them",
+     "Can we pay salaries from it?"
+    ],
+    [
+     "me",
+     "Not before allotment and PAS-3"
+    ]
+   ],
+   "big": "WAIT",
+   "vo": "Many founders spend it the same week. That is a mistake."
+  },
+  {
+   "type": "timeline",
+   "small": "The right order",
+   "big": "60 + 15",
+   "events": [
+    [
+     "Day 0",
+     "Separate bank account",
+     false
+    ],
+    [
+     "By day 60",
+     "Allot the shares",
+     false
+    ],
+    [
+     "15 days later",
+     "File PAS-3",
+     false
+    ],
+    [
+     "After PAS-3",
+     "Use the money",
+     true
+    ]
+   ],
+   "vo": "Separate account, allot within sixty days, file PAS-3 within fifteen."
+  },
+  {
+   "type": "warn",
+   "small": "Missed 60 days?",
+   "big": "12%",
+   "line": "refund within 15 days",
+   "foot": "or pay interest from day 60",
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><defs><radialGradient id='g' cx='.4' cy='.35' r='.7'><stop offset='0' stop-color='#ffffff'/><stop offset='1' stop-color='#b9b7b2'/></radialGradient></defs><rect x='90' y='170' width='300' height='300' rx='18' fill='#efeeea'/><rect x='90' y='170' width='300' height='70' rx='18' fill='#8a8a8a'/><rect x='90' y='215' width='300' height='25' fill='#8a8a8a'/><circle cx='150' cy='170' r='12' fill='#2a2a2a'/><circle cx='330' cy='170' r='12' fill='#2a2a2a'/><g fill='#c9c7c2'><rect x='120' y='265' width='50' height='40' rx='6'/><rect x='185' y='265' width='50' height='40' rx='6'/><rect x='250' y='265' width='50' height='40' rx='6'/><rect x='315' y='265' width='50' height='40' rx='6'/><rect x='120' y='320' width='50' height='40' rx='6'/><rect x='185' y='320' width='50' height='40' rx='6'/><rect x='250' y='320' width='50' height='40' rx='6'/></g><rect x='315' y='320' width='50' height='40' rx='6' fill='#2a2a2a'/><path d='M120 400h240' stroke='#c9c7c2' stroke-width='14' stroke-linecap='round'/><circle cx='440' cy='400' r='110' fill='url(#g)' stroke='#1e1e1e' stroke-width='8'/><circle cx='405' cy='365' r='20' fill='none' stroke='#1e1e1e' stroke-width='12'/><circle cx='475' cy='435' r='20' fill='none' stroke='#1e1e1e' stroke-width='12'/><path d='M480 350l-80 100' stroke='#1e1e1e' stroke-width='14' stroke-linecap='round'/><path d='M200 520c80 40 200 30 250-30' stroke='#efeeea' stroke-width='10' fill='none' stroke-dasharray='18 14' stroke-linecap='round'/><path d='M190 500l-6 40 38-12' fill='none' stroke='#efeeea' stroke-width='10' stroke-linejoin='round' stroke-linecap='round'/></svg>"
+   },
+   "vo": "Missed sixty days? Refund in fifteen days, or pay twelve percent interest."
+  },
+  {
+   "type": "list",
+   "small": "Before you spend",
+   "big": "CHECKLIST",
+   "items": [
+    "Separate bank account",
+    "Banking channels, no cash",
+    "Allot within 60 days",
+    "PAS-3 within 15 days",
+    "Spend only after PAS-3"
+   ],
+   "vo": "Banking channels only, and spend only after allotment and PAS-3."
+  },
+  {
+   "type": "cta",
+   "small": "Save this before your round",
+   "big": "ALLOT",
+   "big2": "THEN SPEND",
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><defs><linearGradient id='p' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#ffffff'/><stop offset='1' stop-color='#dddad4'/></linearGradient></defs><rect x='60' y='130' width='380' height='300' rx='8' fill='url(#p)' stroke='#2a2a2a' stroke-width='8'/><rect x='80' y='150' width='340' height='260' rx='4' fill='none' stroke='#8a8a8a' stroke-width='4' stroke-dasharray='10 8'/><rect x='170' y='180' width='160' height='18' rx='9' fill='#2a2a2a'/><rect x='130' y='225' width='240' height='10' rx='5' fill='#9a9a9a'/><rect x='150' y='250' width='200' height='10' rx='5' fill='#9a9a9a'/><rect x='130' y='275' width='240' height='10' rx='5' fill='#9a9a9a'/><path d='M120 370h110' stroke='#2a2a2a' stroke-width='5'/><g transform='translate(340 360)'><path d='M-30 30l-14 70 44-22 44 22-14-70' fill='#555'/><circle r='52' fill='#3a3a3a'/><circle r='36' fill='none' stroke='#cfcdc8' stroke-width='5'/><path d='M-15 0l10 12 22-24' stroke='#fff' stroke-width='8' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(480 300)'><path d='M-40-20v-50a40 40 0 0 1 80 0' fill='none' stroke='#2a2a2a' stroke-width='16' stroke-linecap='round' transform='rotate(-25 40 -20)'/><rect x='-55' y='-20' width='110' height='100' rx='14' fill='#efeeea' stroke='#2a2a2a' stroke-width='8'/><circle cx='0' cy='22' r='12' fill='#2a2a2a'/><rect x='-5' y='26' width='10' height='28' rx='4' fill='#2a2a2a'/></g></svg>"
+   },
+   "vo": "Allot, file, then spend. Save this before your next round."
+  }
+ ]
+}
