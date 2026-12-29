@@ -1,0 +1,121 @@
+{
+ "name": "itc1230",
+ "style": "blue",
+ "seed": 1230,
+ "voice": {
+  "provider": "sarvam",
+  "lang": "en-IN",
+  "speaker": "shubh",
+  "pace": 1.1
+ },
+ "scenes": [
+  {
+   "type": "compare",
+   "small": "Your books vs GSTR-2B",
+   "big": "GAP?",
+   "a": [
+    "In your books",
+    100000,
+    "Rs 1 lakh"
+   ],
+   "b": [
+    "In GSTR-2B",
+    82000,
+    "Rs 82K"
+   ],
+   "vo": "Your books show one lakh of GST credit. GSTR-2B shows eighty-two thousand."
+  },
+  {
+   "type": "type",
+   "lines": [
+    [
+     "Since 1 Jan 2022",
+     "small"
+    ],
+    [
+     "ITC only",
+     "big"
+    ],
+    [
+     "if it shows in",
+     "ital"
+    ],
+    [
+     "GSTR-2B",
+     "acc"
+    ],
+    [
+     "CGST section 16(2)(aa)",
+     "small"
+    ]
+   ],
+   "vo": "Since January 2022, ITC is allowed only if the invoice appears in your GSTR-2B."
+  },
+  {
+   "type": "list",
+   "small": "Every month, before GSTR-3B",
+   "big": "MATCH",
+   "items": [
+    "Purchase register ready",
+    "Open GSTR-2B on 14th",
+    "Act on each IMS invoice",
+    "Chase missing suppliers",
+    "Claim only what matches"
+   ],
+   "vo": "So every month, match your purchase register with GSTR-2B before you file GSTR-3B."
+  },
+  {
+   "type": "stamp",
+   "small": "Ignored an invoice in IMS?",
+   "big": "IMS",
+   "stamp": "DEEMED ACCEPTED",
+   "line": [
+    [
+     "no action means",
+     "ital"
+    ],
+    [
+     "accepted",
+     "acc"
+    ]
+   ],
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><defs><linearGradient id='t' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#2f4fb5'/><stop offset='1' stop-color='#14225e'/></linearGradient><linearGradient id='s' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffffff'/><stop offset='1' stop-color='#dfe8ff'/></linearGradient></defs><rect x='110' y='70' width='380' height='470' rx='36' fill='url(#t)'/><rect x='134' y='100' width='332' height='410' rx='18' fill='url(#s)'/><g><rect x='158' y='130' width='284' height='96' rx='14' fill='#ffffff' stroke='#bcd0ff' stroke-width='4'/><rect x='178' y='152' width='130' height='14' rx='7' fill='#14225e'/><rect x='178' y='182' width='90' height='10' rx='5' fill='#9db6f5'/><circle cx='400' cy='178' r='24' fill='#2f6bff'/><path d='M388 178l9 10 17-19' stroke='#fff' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g><rect x='158' y='246' width='284' height='96' rx='14' fill='#ffffff' stroke='#bcd0ff' stroke-width='4'/><rect x='178' y='268' width='150' height='14' rx='7' fill='#14225e'/><rect x='178' y='298' width='70' height='10' rx='5' fill='#9db6f5'/><circle cx='400' cy='294' r='24' fill='#2f6bff'/><path d='M388 294l9 10 17-19' stroke='#fff' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g><rect x='158' y='362' width='284' height='96' rx='14' fill='#ffffff' stroke='#2f6bff' stroke-width='5' stroke-dasharray='14 10'/><rect x='178' y='384' width='110' height='14' rx='7' fill='#14225e'/><rect x='178' y='414' width='100' height='10' rx='5' fill='#9db6f5'/><circle cx='400' cy='410' r='24' fill='none' stroke='#2f6bff' stroke-width='6'/></g><circle cx='300' cy='524' r='8' fill='#9db6f5'/></svg>"
+   },
+   "vo": "In IMS, an invoice you ignore is deemed accepted. Check before filing."
+  },
+  {
+   "type": "warn",
+   "small": "Supplier unpaid for 180 days?",
+   "big": "REVERSE",
+   "line": [
+    [
+     "the ITC",
+     "ital"
+    ],
+    [
+     "with interest",
+     "acc"
+    ]
+   ],
+   "foot": "claim it back once you pay",
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><defs><linearGradient id='b' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffffff'/><stop offset='1' stop-color='#d6e2ff'/></linearGradient><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#5d8dff'/><stop offset='1' stop-color='#1b3aa8'/></linearGradient></defs><path d='M90 90h260v380l-26-18-26 18-26-18-26 18-26-18-26 18-26-18-26 18-26-18-26 18Z' fill='url(#b)' stroke='#14225e' stroke-width='8' stroke-linejoin='round'/><rect x='120' y='130' width='140' height='18' rx='9' fill='#14225e'/><rect x='120' y='180' width='200' height='10' rx='5' fill='#9db6f5'/><rect x='120' y='210' width='170' height='10' rx='5' fill='#9db6f5'/><rect x='120' y='240' width='200' height='10' rx='5' fill='#9db6f5'/><rect x='120' y='300' width='200' height='40' rx='10' fill='#e7eeff' stroke='#2f6bff' stroke-width='4'/><rect x='136' y='314' width='90' height='12' rx='6' fill='#2f6bff'/><g transform='translate(430 260)'><rect x='-70' y='-150' width='140' height='22' rx='11' fill='#14225e'/><rect x='-70' y='128' width='140' height='22' rx='11' fill='#14225e'/><path d='M-55-128c0 70 45 85 45 128s-45 58-45 128h110c0-70-45-85-45-128s45-58 45-128Z' fill='#ffffff' stroke='#14225e' stroke-width='8' stroke-linejoin='round'/><path d='M-38 118c14-36 62-36 76 0Z' fill='url(#g)'/><path d='M-30-100h60c-8 26-30 40-30 40s-22-14-30-40Z' fill='url(#g)' opacity='.55'/></g><g transform='translate(430 500)'><circle r='54' fill='url(#g)'/><path d='M0-26v44M-18 2l18 20 18-20' stroke='#fff' stroke-width='10' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g></svg>"
+   },
+   "vo": "Supplier unpaid for one hundred and eighty days? Reverse that ITC with interest."
+  },
+  {
+   "type": "cta",
+   "small": "Save this for the 14th",
+   "big": "MATCH",
+   "big2": "THEN CLAIM",
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><defs><linearGradient id='c' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#3a63d8'/><stop offset='1' stop-color='#14225e'/></linearGradient><linearGradient id='w' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffffff'/><stop offset='1' stop-color='#dfe8ff'/></linearGradient></defs><rect x='40' y='380' width='520' height='170' rx='14' fill='url(#c)'/><rect x='40' y='370' width='520' height='26' rx='10' fill='#9db6f5'/><g transform='rotate(-8 300 250)'><rect x='170' y='120' width='260' height='220' rx='20' fill='#14225e'/><rect x='188' y='138' width='224' height='184' rx='10' fill='url(#w)'/><g fill='#9db6f5'><rect x='206' y='160' width='76' height='16' rx='8'/><rect x='206' y='196' width='76' height='16' rx='8'/><rect x='206' y='232' width='76' height='16' rx='8'/></g><g fill='#2f6bff'><rect x='318' y='160' width='76' height='16' rx='8'/><rect x='318' y='196' width='76' height='16' rx='8'/><rect x='318' y='232' width='76' height='16' rx='8'/></g><path d='M286 168h28M286 204h28M286 240h28' stroke='#14225e' stroke-width='5' stroke-dasharray='6 5'/><circle cx='300' cy='290' r='22' fill='#2f6bff'/><path d='M289 290l8 9 15-17' stroke='#fff' stroke-width='6' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g><g transform='translate(460 250)'><path d='M-50 0h100l-10 120h-80Z' fill='#ffffff' stroke='#14225e' stroke-width='7' stroke-linejoin='round'/><path d='M-24 0v-24a24 24 0 0 1 48 0v24' fill='none' stroke='#14225e' stroke-width='7'/><rect x='-30' y='40' width='60' height='10' rx='5' fill='#9db6f5'/></g><g transform='translate(110 300)'><rect x='-46' y='-20' width='92' height='90' rx='8' fill='#5d8dff'/><rect x='-46' y='-20' width='92' height='22' rx='8' fill='#14225e'/><rect x='-30' y='22' width='60' height='8' rx='4' fill='#dfe8ff'/></g></svg>"
+   },
+   "vo": "Match first, then claim. Save this before your next GSTR-3B."
+  }
+ ]
+}

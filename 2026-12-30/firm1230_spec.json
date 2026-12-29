@@ -1,0 +1,132 @@
+{
+ "name": "firm1230",
+ "style": "neon",
+ "seed": 6230,
+ "no_video": true,
+ "scenes": [
+  {
+   "type": "title",
+   "small": "Your team has doubled",
+   "big": "SAME DESK",
+   "line": [
+    [
+     "finance still runs",
+     "ital"
+    ],
+    [
+     "on one desk",
+     "acc"
+    ]
+   ],
+   "foot": "Growing service businesses",
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><defs><radialGradient id='h' cx='.5' cy='.5' r='.5'><stop offset='0' stop-color='#39ff88' stop-opacity='.55'/><stop offset='1' stop-color='#39ff88' stop-opacity='0'/></radialGradient></defs><rect x='30' y='60' width='540' height='480' rx='26' fill='#151917' stroke='#2f3a34' stroke-width='6'/><g fill='#2c3530' stroke='#4a5a51' stroke-width='3'><rect x='70' y='100' width='90' height='56' rx='8'/><rect x='180' y='100' width='90' height='56' rx='8'/><rect x='290' y='100' width='90' height='56' rx='8'/><rect x='400' y='100' width='90' height='56' rx='8'/><rect x='70' y='200' width='90' height='56' rx='8'/><rect x='180' y='200' width='90' height='56' rx='8'/><rect x='290' y='200' width='90' height='56' rx='8'/><rect x='400' y='200' width='90' height='56' rx='8'/><rect x='70' y='300' width='90' height='56' rx='8'/><rect x='180' y='300' width='90' height='56' rx='8'/><rect x='290' y='300' width='90' height='56' rx='8'/><rect x='400' y='300' width='90' height='56' rx='8'/></g><g fill='#6f8579'><circle cx='115' cy='176' r='12'/><circle cx='225' cy='176' r='12'/><circle cx='335' cy='176' r='12'/><circle cx='445' cy='176' r='12'/><circle cx='115' cy='276' r='12'/><circle cx='225' cy='276' r='12'/><circle cx='335' cy='276' r='12'/><circle cx='445' cy='276' r='12'/><circle cx='115' cy='376' r='12'/><circle cx='225' cy='376' r='12'/><circle cx='335' cy='376' r='12'/><circle cx='445' cy='376' r='12'/></g><circle cx='300' cy='470' r='90' fill='url(#h)'/><rect x='250' y='430' width='100' height='60' rx='8' fill='#0f1311' stroke='#39ff88' stroke-width='5'/><g fill='#e8fff0'><rect x='262' y='392' width='76' height='12' rx='3' transform='rotate(-6 300 398)'/><rect x='258' y='406' width='84' height='12' rx='3' transform='rotate(4 300 412)'/><rect x='264' y='419' width='72' height='12' rx='3' transform='rotate(-3 300 425)'/></g><circle cx='300' cy='512' r='13' fill='#39ff88'/></svg>"
+   }
+  },
+  {
+   "type": "versus",
+   "small": "What waiting costs you",
+   "big": "TODAY",
+   "heads": [
+    "Now",
+    "With us"
+   ],
+   "rows": [
+    [
+     "Books",
+     "20th next month",
+     "By a set day",
+     "b"
+    ],
+    [
+     "Payroll",
+     "Last minute",
+     "Run monthly",
+     "b"
+    ],
+    [
+     "PF, ESI, TDS",
+     "From memory",
+     "On a calendar",
+     "b"
+    ],
+    [
+     "Owner's time",
+     "Evenings",
+     "Back to growth",
+     "b"
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "small": "What we take over",
+   "big": "MONTHLY",
+   "items": [
+    "Books closed by set day",
+    "Payroll, PF, ESI, PT",
+    "TDS and GST returns",
+    "MIS pack every month",
+    "Quarterly review meeting"
+   ]
+  },
+  {
+   "type": "timeline",
+   "small": "How engaging works",
+   "big": "3 STEPS",
+   "events": [
+    [
+     "Share requirement",
+     "step 1: tell us what you need",
+     false
+    ],
+    [
+     "Scope in writing",
+     "step 2: documents, timelines",
+     false
+    ],
+    [
+     "Delivered, reviewed",
+     "step 3: every cycle",
+     true
+    ]
+   ]
+  },
+  {
+   "type": "type",
+   "lines": [
+    [
+     "Engagement models",
+     "small"
+    ],
+    [
+     "RETAINER",
+     "big"
+    ],
+    [
+     "outsourced finance function",
+     "ital"
+    ],
+    [
+     "PART-TIME",
+     "acc"
+    ],
+    [
+     "or project-based",
+     "small"
+    ]
+   ]
+  },
+  {
+   "type": "cta",
+   "small": "WhatsApp FINANCE to 72070 75832",
+   "big": "LET'S TALK",
+   "big2": "15-MIN CALL",
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><defs><linearGradient id='p' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2c3530'/><stop offset='1' stop-color='#151917'/></linearGradient></defs><rect x='110' y='60' width='230' height='460' rx='36' fill='url(#p)' stroke='#39ff88' stroke-width='6'/><rect x='132' y='100' width='186' height='370' rx='14' fill='#0f1311'/><rect x='150' y='126' width='130' height='44' rx='16' fill='#2c3530'/><rect x='170' y='190' width='130' height='44' rx='16' fill='#39ff88'/><rect x='150' y='254' width='110' height='44' rx='16' fill='#2c3530'/><rect x='190' y='318' width='110' height='44' rx='16' fill='#39ff88' opacity='.8'/><rect x='195' y='488' width='60' height='10' rx='5' fill='#4a5a51'/><g transform='translate(430 330)'><circle r='110' fill='#151917' stroke='#4a5a51' stroke-width='8'/><path d='M0 0V-110A110 110 0 0 1 110 0Z' fill='#39ff88' opacity='.85'/><circle r='12' fill='#e8fff0'/><path d='M0 0V-72M0 0H58' stroke='#e8fff0' stroke-width='10' stroke-linecap='round'/></g><g transform='translate(450 130)'><rect x='-60' y='-40' width='120' height='90' rx='10' fill='#e8fff0'/><path d='M-60-40h50l10 14h60' fill='none' stroke='#151917' stroke-width='0'/><rect x='-60' y='-56' width='54' height='22' rx='6' fill='#e8fff0'/><rect x='-40' y='-8' width='80' height='10' rx='5' fill='#6f8579'/><rect x='-40' y='14' width='56' height='10' rx='5' fill='#6f8579'/></g></svg>"
+   }
+  }
+ ]
+}
