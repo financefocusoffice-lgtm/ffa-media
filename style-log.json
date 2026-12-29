@@ -710,5 +710,59 @@
    "list|spot|none|5 checkboxes CHECKLIST on halftone|private placement before-you-spend checks",
    "cta|spot|svg:share-certificate-seal-open-padlock|ALLOT / THEN SPEND on dark spotlight disc|allot, file, then spend"
   ]
+ },
+ "2026-12-30": {
+  "style": "blue",
+  "scenes": [
+   "compare",
+   "type",
+   "list",
+   "stamp",
+   "warn",
+   "cta"
+  ],
+  "heroes": [
+   "none",
+   "none",
+   "none",
+   "svg:tablet-three-invoice-cards-two-ticked-one-dashed-pending",
+   "svg:torn-supplier-bill-with-hourglass-and-down-arrow-coin",
+   "svg:retail-counter-tablet-two-matched-columns-shopping-bag"
+  ],
+  "fingerprints": [
+   "compare|blue|none|two bars books vs GSTR-2B with GAP? headline|Rs 1 lakh vs Rs 82K ITC gap",
+   "type|blue|none|5 lines small/big/ital/acc/small ITC ONLY GSTR-2B|s.16(2)(aa) since 1 Jan 2022",
+   "list|blue|none|5 checkboxes MATCH|monthly purchase register vs GSTR-2B before 3B",
+   "stamp|blue|svg:tablet-three-invoice-cards-two-ticked-one-dashed-pending|DEEMED ACCEPTED stamp over IMS tablet|no action in IMS = deemed accepted",
+   "warn|blue|svg:torn-supplier-bill-with-hourglass-and-down-arrow-coin|dark blue field REVERSE|180-day unpaid supplier ITC reversal",
+   "cta|blue|svg:retail-counter-tablet-two-matched-columns-shopping-bag|MATCH THEN CLAIM big2|retail counter billing tablet matched"
+  ]
+ },
+ "2026-12-30-firm": {
+  "style": "neon",
+  "scenes": [
+   "title",
+   "versus",
+   "list",
+   "timeline",
+   "type",
+   "cta"
+  ],
+  "heroes": [
+   "svg:office-floor-plan-12-desks-one-glowing-overloaded-accounts-desk",
+   "none",
+   "none",
+   "none",
+   "none",
+   "svg:neon-phone-chat-bubbles-quarter-hour-clock-folder"
+  ],
+  "fingerprints": [
+   "title|neon|svg:office-floor-plan-12-desks-one-glowing-overloaded-accounts-desk|drawing on top, SAME DESK below|firm: team doubled, finance on one desk",
+   "versus|neon|none|Now vs With us, 4 rows right side hot|firm: books, payroll, PF/ESI/TDS, owner's time before/after",
+   "list|neon|none|5 checkboxes MONTHLY|firm: books by set day, payroll PF ESI PT, TDS GST, MIS, quarterly review",
+   "timeline|neon|none|3 steps vertical bold step names|firm: share requirement, scope in writing, delivered reviewed",
+   "type|neon|none|5 lines RETAINER / PART-TIME|firm: engagement models",
+   "cta|neon|svg:neon-phone-chat-bubbles-quarter-hour-clock-folder|LET'S TALK / 15-MIN CALL|firm: WhatsApp FINANCE, open for corporate assignments"
+  ]
  }
 }

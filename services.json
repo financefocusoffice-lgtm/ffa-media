@@ -292,6 +292,16 @@
    "service": "Event-Based Filings",
    "audience": "Startups",
    "angle": "anonymised story + number hook: startup raising angel money by private placement (s.42 Companies Act 2013); application money in separate bank account, banking channels only, no cash; allot within 60 days or refund within next 15 days, else 12% p.a. interest from day 60; return of allotment PAS-3 within 15 days of allotment; money usable only after allotment and PAS-3"
+  },
+  "2026-12-30": {
+   "area": "GST Registration & Compliance",
+   "service": "GST Reconciliation",
+   "audience": "Retailers",
+   "angle": "practical how-to + number hook: books ITC Rs 1 lakh vs GSTR-2B Rs 82K (illustrative); ITC only if invoice in GSTR-2B since 1 Jan 2022 (s.16(2)(aa), rule 36(4)); monthly match purchase register vs GSTR-2B (draft on 14th) before GSTR-3B; IMS accept/reject/pending, no action = deemed accepted; supplier unpaid 180 days = reverse ITC with interest, re-claim on payment"
+  },
+  "2026-12-30-firm": {
+   "angle": "firm: team doubled but finance on one desk; before/after (books by set day, payroll, PF/ESI/TDS calendar, owner's time), what we take over, 3 steps, engagement models / growing service-sector businesses",
+   "format": "carousel (before/after versus)"
   }
  }
 }
