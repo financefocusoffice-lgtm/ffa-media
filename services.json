@@ -302,6 +302,12 @@
   "2026-12-30-firm": {
    "angle": "firm: team doubled but finance on one desk; before/after (books by set day, payroll, PF/ESI/TDS calendar, owner's time), what we take over, 3 steps, engagement models / growing service-sector businesses",
    "format": "carousel (before/after versus)"
+  },
+  "2026-12-31": {
+   "area": "Taxation & TDS",
+   "service": "TDS Certificates",
+   "audience": "Healthcare",
+   "angle": "what changed + hook: doctors' TDS certificate from hospitals, Form 16A now Form 131 (s.395(4)(a) ITA 2025, rule 215(1), from 1 Apr 2026); one per deductor per quarter, due 15 Aug/15 Nov/15 Feb/15 Jun; valid only if downloaded from TRACES and signed; match with Form 168 (old 26AS) before ITR, mismatch = deductor revises statement and reissues"
   }
  }
 }

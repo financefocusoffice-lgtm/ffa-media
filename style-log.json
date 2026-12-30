@@ -764,5 +764,29 @@
    "type|neon|none|5 lines RETAINER / PART-TIME|firm: engagement models",
    "cta|neon|svg:neon-phone-chat-bubbles-quarter-hour-clock-folder|LET'S TALK / 15-MIN CALL|firm: WhatsApp FINANCE, open for corporate assignments"
   ]
+ },
+ "2026-12-31": {
+  "style": "paper",
+  "scenes": [
+   "title",
+   "timeline",
+   "warn",
+   "list",
+   "cta"
+  ],
+  "heroes": [
+   "svg:form-131-certificate-sheet-with-green-tick-and-stethoscope-curled",
+   "none",
+   "svg:laptop-download-arrow-vs-red-crossed-spreadsheet-sheet",
+   "none",
+   "svg:clinic-desk-four-stacked-certificates-tick-prescription-pad-pen-coins"
+  ],
+  "fingerprints": [
+   "title|paper|svg:form-131-certificate-sheet-with-green-tick-and-stethoscope-curled|FORM 131 headline left, ital/acc line, hero below|doctors: Form 16A renamed Form 131",
+   "timeline|paper|none|4 quarter due dates vertical, 15 Feb hot|Form 131 quarterly issue dates 15 Aug/Nov/Feb/Jun",
+   "warn|paper|svg:laptop-download-arrow-vs-red-crossed-spreadsheet-sheet|dark field red TRACES|only TRACES-downloaded certificate valid, typed Excel not",
+   "list|paper|none|5 checkboxes MATCH|match each Form 131 with Form 168 (old 26AS) before ITR",
+   "cta|paper|svg:clinic-desk-four-stacked-certificates-tick-prescription-pad-pen-coins|COLLECT / ALL FOUR big2|doctor collects four quarterly certificates"
+  ]
  }
 }
