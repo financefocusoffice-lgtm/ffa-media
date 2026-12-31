@@ -308,6 +308,16 @@
    "service": "TDS Certificates",
    "audience": "Healthcare",
    "angle": "what changed + hook: doctors' TDS certificate from hospitals, Form 16A now Form 131 (s.395(4)(a) ITA 2025, rule 215(1), from 1 Apr 2026); one per deductor per quarter, due 15 Aug/15 Nov/15 Feb/15 Jun; valid only if downloaded from TRACES and signed; match with Form 168 (old 26AS) before ITR, mismatch = deductor revises statement and reissues"
+  },
+  "2027-01-01": {
+   "area": "Financial Reporting & Advisory",
+   "service": "Budgeting & Forecasting",
+   "audience": "Education",
+   "angle": "practical how-to + question hook: coaching centre 'June rich, broke by December'; illustrative Rs 60L fees, Rs 45L in Jun-Jul, Rs 15L other 10 months, Rs 4L/month fixed costs (Rs 48L/yr); month-wise cash budget 5 steps; park Rs 25L reserve from Jun-Jul fees, real surplus Rs 12L"
+  },
+  "2027-01-01-firm": {
+   "angle": "firm: new year, scattered vendors (GST, TDS, payroll, books with different people) to one extended finance department; books by set day, MIS monthly, compliance calendar, quarterly review, scope in writing / LLPs and partnership firms",
+   "format": "video"
   }
  }
 }

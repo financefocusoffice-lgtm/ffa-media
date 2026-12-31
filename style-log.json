@@ -788,5 +788,50 @@
    "list|paper|none|5 checkboxes MATCH|match each Form 131 with Form 168 (old 26AS) before ITR",
    "cta|paper|svg:clinic-desk-four-stacked-certificates-tick-prescription-pad-pen-coins|COLLECT / ALL FOUR big2|doctor collects four quarterly certificates"
   ]
+ },
+ "2027-01-01": {
+  "style": "orbit",
+  "scenes": [
+   "title",
+   "compare",
+   "counter",
+   "list",
+   "stamp",
+   "cta"
+  ],
+  "heroes": [
+   "svg:classroom-blackboard-seasonal-fee-bars-desks",
+   "svg:12-month-wall-planner-lime-ticks-rupee-coin"
+  ],
+  "fingerprints": [
+   "title|orbit|svg:classroom-blackboard-with-seasonal-fee-bars-and-desks|JUNE RICH headline below drawing|coaching fees once a year, costs monthly",
+   "compare|orbit|none|two bars grey Jun-Jul vs lime other 10 months|Rs 45L vs Rs 15L fee seasonality",
+   "counter|orbit|none|ring arc on, Rs 4 LAKH count-up, no drawing|monthly fixed cost of coaching centre",
+   "list|orbit|none|5 checkboxes 5 STEPS|month-wise cash budget steps",
+   "stamp|orbit|none|RESERVE stamp under Rs 25 LAKH|park reserve from fee season, real surplus 12L",
+   "cta|orbit|svg:12-month-wall-planner-lime-ticks-rupee-coin|MONTH-WISE / NOT YEARLY|budget by month"
+  ]
+ },
+ "2027-01-01-firm": {
+  "style": "red",
+  "scenes": [
+   "warn",
+   "versus",
+   "ring",
+   "stamp",
+   "cta"
+  ],
+  "heroes": [
+   "svg:desk-tangled-red-dashed-lines-to-five-vendor-boxes",
+   "svg:single-desk-stacked-trays-monitor-bars-red-tick",
+   "svg:office-key-ring-with-red-tag"
+  ],
+  "fingerprints": [
+   "warn|red|svg:desk-with-tangled-dashed-lines-to-five-vendor-boxes|5 VENDORS big on red|firm: scattered vendors, no full picture",
+   "versus|red|none|4 rows scattered vs with us on red|firm: books/GST TDS/payroll/MIS one team",
+   "ring|red|svg:single-desk-stacked-trays-monitor-bars-red-tick|4 nodes ON TIME on light paper|firm: set day books, MIS monthly, compliance calendar, quarterly review",
+   "stamp|red|none|CONFIRMED stamp under IN WRITING|firm: scope documents timelines in writing then delivered reviewed",
+   "cta|red|svg:office-key-ring-with-red-tag|ONE DESK / 15-MIN CALL|firm: hand over the keys, WhatsApp FINANCE"
+  ]
  }
 }
