@@ -1,0 +1,113 @@
+{
+ "name": "feebud0101",
+ "style": "orbit",
+ "seed": 101,
+ "voice": {
+  "provider": "sarvam",
+  "lang": "en-IN",
+  "speaker": "shubh",
+  "pace": 1.1
+ },
+ "scenes": [
+  {
+   "type": "title",
+   "small": "Coaching centre owners:",
+   "big": "JUNE RICH",
+   "line": [
+    [
+     "broke by",
+     "ital"
+    ],
+    [
+     "December?",
+     "acc"
+    ]
+   ],
+   "foot": "Fees come once, costs every month",
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><defs><linearGradient id='b' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#3d4a45'/><stop offset='1' stop-color='#26302c'/></linearGradient><linearGradient id='l' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#d4f25c'/><stop offset='1' stop-color='#a6cf2a'/></linearGradient></defs><ellipse cx='300' cy='548' rx='240' ry='20' fill='#000' opacity='.10'/><rect x='70' y='70' width='460' height='280' rx='16' fill='#8a8f94'/><rect x='86' y='86' width='428' height='248' rx='10' fill='url(#b)'/><rect x='110' y='112' width='170' height='12' rx='6' fill='#e9ece6' opacity='.85'/><rect x='110' y='140' width='120' height='10' rx='5' fill='#e9ece6' opacity='.5'/><rect x='120' y='290' width='30' height='24' rx='3' fill='url(#l)'/><rect x='160' y='300' width='30' height='14' rx='3' fill='#7d8782'/><rect x='200' y='304' width='30' height='10' rx='3' fill='#7d8782'/><rect x='240' y='306' width='30' height='8' rx='3' fill='#7d8782'/><rect x='280' y='306' width='30' height='8' rx='3' fill='#7d8782'/><rect x='320' y='240' width='30' height='74' rx='3' fill='url(#l)'/><rect x='360' y='212' width='30' height='102' rx='3' fill='url(#l)'/><rect x='400' y='300' width='30' height='14' rx='3' fill='#7d8782'/><rect x='440' y='304' width='30' height='10' rx='3' fill='#7d8782'/><rect x='240' y='350' width='120' height='14' fill='#8a8f94'/><rect x='110' y='400' width='120' height='70' rx='10' fill='#e2e4e6'/><rect x='240' y='400' width='120' height='70' rx='10' fill='#e2e4e6'/><rect x='370' y='400' width='120' height='70' rx='10' fill='#e2e4e6'/><rect x='120' y='470' width='10' height='60' fill='#9da2a7'/><rect x='210' y='470' width='10' height='60' fill='#9da2a7'/><rect x='250' y='470' width='10' height='60' fill='#9da2a7'/><rect x='340' y='470' width='10' height='60' fill='#9da2a7'/><rect x='380' y='470' width='10' height='60' fill='#9da2a7'/><rect x='470' y='470' width='10' height='60' fill='#9da2a7'/><rect x='140' y='378' width='58' height='26' rx='4' fill='#ffffff' stroke='#6b7176' stroke-width='3'/><rect x='272' y='378' width='58' height='26' rx='4' fill='#ffffff' stroke='#6b7176' stroke-width='3'/><rect x='402' y='378' width='58' height='26' rx='4' fill='#ffffff' stroke='#6b7176' stroke-width='3'/></svg>"
+   },
+   "vo": "Coaching centre owners, fees come in June. Rent and salaries go out every month."
+  },
+  {
+   "type": "compare",
+   "small": "Rs 60 lakh fees a year",
+   "big": "WHEN?",
+   "a": [
+    "June and July",
+    45,
+    "Rs 45L"
+   ],
+   "b": [
+    "Other 10 months",
+    15,
+    "Rs 15L"
+   ],
+   "vo": "Say sixty lakh fees a year, forty-five lakh of it in June and July."
+  },
+  {
+   "type": "counter",
+   "small": "Rent, salaries, bills",
+   "prefix": "Rs ",
+   "value": 4,
+   "suffix": " LAKH",
+   "line": [
+    [
+     "going out",
+     "ital"
+    ],
+    [
+     "every month",
+     "acc"
+    ]
+   ],
+   "foot": "Rs 48 lakh a year",
+   "vo": "But rent, salaries and bills take four lakh every month."
+  },
+  {
+   "type": "list",
+   "small": "Month-wise cash budget",
+   "big": "5 STEPS",
+   "items": [
+    "List fixed monthly costs",
+    "Map when fees arrive",
+    "Spot the lean months",
+    "Park reserve on fee day",
+    "Review actual vs budget"
+   ],
+   "vo": "So make a month-wise cash budget: costs, fee dates, lean months, monthly review."
+  },
+  {
+   "type": "stamp",
+   "small": "From June-July fees, park",
+   "big": "Rs 25 LAKH",
+   "stamp": "RESERVE",
+   "line": [
+    [
+     "real surplus is",
+     "ital"
+    ],
+    [
+     "only Rs 12 lakh",
+     "acc"
+    ]
+   ],
+   "hero": {
+    "kind": "none"
+   },
+   "vo": "From June fees, park twenty-five lakh. Only twelve lakh is real surplus."
+  },
+  {
+   "type": "cta",
+   "small": "Plan cash month by month",
+   "big": "MONTH-WISE",
+   "big2": "NOT YEARLY",
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#d4f25c'/><stop offset='1' stop-color='#9cc91f'/></linearGradient></defs><ellipse cx='300' cy='552' rx='220' ry='18' fill='#000' opacity='.10'/><rect x='95' y='80' width='410' height='440' rx='20' fill='#ffffff' stroke='#4a4f54' stroke-width='6'/><rect x='95' y='80' width='410' height='70' rx='20' fill='#4a4f54'/><rect x='95' y='120' width='410' height='30' fill='#4a4f54'/><circle cx='190' cy='80' r='14' fill='#e4e6e8' stroke='#4a4f54' stroke-width='6'/><circle cx='410' cy='80' r='14' fill='#e4e6e8' stroke='#4a4f54' stroke-width='6'/><g fill='#eef0f1' stroke='#c5c9cc' stroke-width='3'><rect x='125' y='175' width='100' height='96' rx='10'/><rect x='250' y='175' width='100' height='96' rx='10'/><rect x='375' y='175' width='100' height='96' rx='10'/><rect x='125' y='290' width='100' height='96' rx='10'/><rect x='250' y='290' width='100' height='96' rx='10'/><rect x='375' y='290' width='100' height='96' rx='10'/><rect x='125' y='405' width='100' height='96' rx='10'/><rect x='250' y='405' width='100' height='96' rx='10'/><rect x='375' y='405' width='100' height='96' rx='10'/></g><g fill='none' stroke='url(#g)' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'><path d='M150 225 l18 18 l34 -38'/><path d='M275 225 l18 18 l34 -38'/><path d='M400 225 l18 18 l34 -38'/><path d='M150 340 l18 18 l34 -38'/><path d='M275 340 l18 18 l34 -38'/></g><rect x='395' y='328' width='60' height='16' rx='8' fill='#c5c9cc'/><rect x='145' y='443' width='60' height='16' rx='8' fill='#c5c9cc'/><rect x='270' y='443' width='60' height='16' rx='8' fill='#c5c9cc'/><rect x='395' y='443' width='60' height='16' rx='8' fill='#c5c9cc'/><circle cx='505' cy='505' r='52' fill='url(#g)' stroke='#4a4f54' stroke-width='6'/><text x='505' y='522' text-anchor='middle' font-family='Arial' font-weight='bold' font-size='44' fill='#2e3236'>Rs</text></svg>"
+   },
+   "vo": "Budget by month, not by year. WhatsApp us to set it up."
+  }
+ ]
+}
