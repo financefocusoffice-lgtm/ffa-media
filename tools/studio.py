@@ -662,13 +662,13 @@ def r_map(cv, d, P, style, sc, t):
         ti = t - (.7 + .42 * j); a = cl(ti / .35)
         if a <= 0: continue
         y = Y(y0 + j * step)
-        line(cv, P, [(old, s['big'], 84, 'grey')], y, ti, 0, 'fade', 'c', 270, dur=.3, maxw=380)
+        line(cv, P, [(old, s['big'], 84, 'grey')], y, ti, 0, 'fade', 'c', 270, dur=.3, maxw=340)
         p = eio((ti - .25) / .3)
         if p > 0:
-            w = min(380, tlen(old, s['big'], Z(84))); d.line([(270 - w / 2, y - Z(30)), (270 - w / 2 + w * p, y - Z(30))], fill=P['acc'] if style not in ('spot',) else P['ink'], width=int(Z(6)))
-            ax = 470; d.line([(ax, y - Z(30)), (ax + 120 * p, y - Z(30))], fill=P['ink'], width=int(Z(5)))
-            if p > .9: d.polygon([(ax + 120, y - Z(30) - Z(14)), (ax + 140, y - Z(30)), (ax + 120, y - Z(30) + Z(14))], fill=P['ink'])
-        line(cv, P, [(new, s['big'], 96, 'acc' if style not in ('spot',) else 'ink', {'key': 1})], y, ti - .35, 0, s['key'], 'c', 790, dur=.35, maxw=380)
+            w = min(340, tlen(old, s['big'], Z(84))); d.line([(270 - w / 2, y - Z(30)), (270 - w / 2 + w * p, y - Z(30))], fill=P['acc'] if style not in ('spot',) else P['ink'], width=int(Z(6)))
+            ax = 462; d.line([(ax, y - Z(30)), (ax + 80 * p, y - Z(30))], fill=P['ink'], width=int(Z(5)))  # shorter arrow, gap both sides (2 Jan 2027)
+            if p > .9: d.polygon([(ax + 80, y - Z(30) - Z(14)), (ax + 100, y - Z(30)), (ax + 80, y - Z(30) + Z(14))], fill=P['ink'])
+        line(cv, P, [(new, s['big'], 96, 'acc' if style not in ('spot',) else 'ink', {'key': 1})], y, ti - .35, 0, s['key'], 'c', 790, dur=.35, maxw=320)
 
 def r_compare(cv, d, P, style, sc, t):
     hdr2(cv, P, style, sc, t)

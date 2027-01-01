@@ -833,5 +833,28 @@
    "stamp|red|none|CONFIRMED stamp under IN WRITING|firm: scope documents timelines in writing then delivered reviewed",
    "cta|red|svg:office-key-ring-with-red-tag|ONE DESK / 15-MIN CALL|firm: hand over the keys, WhatsApp FINANCE"
   ]
+ },
+ "2027-01-02": {
+  "style": "spot",
+  "scenes": [
+   "warn",
+   "map",
+   "split",
+   "counter",
+   "list",
+   "cta"
+  ],
+  "heroes": [
+   "svg:hotel-reception-counter-service-bell-TDS-envelope-alert",
+   "svg:ledger-sheet-struck-row-pencil-correction-tick"
+  ],
+  "fingerprints": [
+   "warn|spot|svg:hotel-reception-counter-with-service-bell-and-TDS-envelope-alert|dark field DON'T PAY in spotlight|TDS demand for hotel owners, read the default first",
+   "map|spot|none|3 rows notice says struck -> check the (short arrow)|short pay to challan, short deduct to PAN, late filing to dates",
+   "split|spot|none|myth struck on grey, fact below|TDS demand means pay vs data errors fixed by correction",
+   "counter|spot|none|ring off, Rs 200 A DAY count-up, italic cap line|late TDS statement fee capped at TDS amount",
+   "list|spot|none|4 checkboxes 4 FIXES|justification report, PAN, challans, genuine interest",
+   "cta|spot|svg:ledger-sheet-with-struck-row-pencil-and-tick-badge|CORRECT IT / THEN PAY|send TDS notice on WhatsApp"
+  ]
  }
 }

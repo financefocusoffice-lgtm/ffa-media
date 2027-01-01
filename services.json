@@ -318,6 +318,12 @@
   "2027-01-01-firm": {
    "angle": "firm: new year, scattered vendors (GST, TDS, payroll, books with different people) to one extended finance department; books by set day, MIS monthly, compliance calendar, quarterly review, scope in writing / LLPs and partnership firms",
    "format": "video"
+  },
+  "2027-01-02": {
+   "area": "Notices & Representation",
+   "service": "TDS Notices",
+   "audience": "Hospitality",
+   "angle": "mistake hook + myth vs fact: hotel owner gets TRACES TDS default demand; don't pay blindly; short payment often = challan error, short deduction often = PAN error; many fixed by correction statement; late statement fee Rs 200/day capped at TDS amount; late deposit interest 1.5% a month (s.398 ITA 2025); 4 fixes: justification report, match PANs, tag challans, pay genuine interest only"
   }
  }
 }
