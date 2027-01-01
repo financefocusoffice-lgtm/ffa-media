@@ -1,7 +1,7 @@
 {
  "months": {
   "2026-12": 14192,
-  "2027-01": 705
+  "2027-01": 956
  },
  "jobs": [
   "fastds_v2",
@@ -40,6 +40,7 @@
   "tdsdem0102",
   "ep1seenu",
   "ep1calcu",
-  "ep2seenu"
+  "ep2seenu",
+  "ep2calcu"
  ]
 }
