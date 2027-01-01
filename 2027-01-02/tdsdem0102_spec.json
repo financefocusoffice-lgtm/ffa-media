@@ -1,0 +1,97 @@
+{
+ "name": "tdsdem0102",
+ "style": "spot",
+ "seed": 102,
+ "voice": {
+  "provider": "sarvam",
+  "lang": "en-IN",
+  "speaker": "shubh",
+  "pace": 1.1
+ },
+ "scenes": [
+  {
+   "type": "warn",
+   "small": "Hotel owners: TDS demand?",
+   "big": "DON'T PAY",
+   "foot": "Not yet. Read the default first",
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><defs><linearGradient id='c' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d9d9d9'/><stop offset='1' stop-color='#9e9e9e'/></linearGradient><linearGradient id='b' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#ffffff'/><stop offset='1' stop-color='#b8b8b8'/></linearGradient></defs><ellipse cx='300' cy='560' rx='250' ry='16' fill='#000' opacity='.25'/><rect x='50' y='380' width='500' height='40' rx='8' fill='#f0f0f0'/><rect x='70' y='420' width='460' height='130' fill='url(#c)'/><rect x='90' y='440' width='200' height='90' rx='6' fill='#8a8a8a' opacity='.5'/><rect x='310' y='440' width='200' height='90' rx='6' fill='#8a8a8a' opacity='.5'/><path d='M120 378 a70 70 0 0 1 140 0 z' fill='url(#b)'/><rect x='105' y='372' width='170' height='12' rx='6' fill='#cfcfcf'/><rect x='182' y='290' width='16' height='22' rx='4' fill='#e6e6e6'/><circle cx='190' cy='286' r='10' fill='#ffffff'/><g transform='rotate(-8 420 250)'><rect x='300' y='160' width='240' height='160' rx='10' fill='#ffffff' stroke='#3a3a3a' stroke-width='5'/><path d='M300 170 L420 250 L540 170' fill='none' stroke='#3a3a3a' stroke-width='5'/><rect x='345' y='262' width='150' height='40' rx='6' fill='#2a2a2a'/><text x='420' y='292' text-anchor='middle' font-family='Arial' font-weight='bold' font-size='30' fill='#ffffff'>TDS</text></g><circle cx='520' cy='150' r='30' fill='#ffffff' stroke='#2a2a2a' stroke-width='5'/><rect x='515' y='130' width='10' height='26' rx='4' fill='#2a2a2a'/><circle cx='520' cy='167' r='5' fill='#2a2a2a'/></svg>"
+   },
+   "vo": "Hotel owners, got a TDS demand from TRACES? Don't pay it blindly."
+  },
+  {
+   "type": "map",
+   "small": "TRACES default",
+   "big": "CHECK FIRST",
+   "heads": [
+    "notice says",
+    "check the"
+   ],
+   "rows": [
+    [
+     "Short pay",
+     "Challan"
+    ],
+    [
+     "Short deduct",
+     "PAN"
+    ],
+    [
+     "Late filing",
+     "Dates"
+    ]
+   ],
+   "vo": "Short payment often means a wrong challan. Short deduction often means a PAN error."
+  },
+  {
+   "type": "split",
+   "myth": "A TDS demand means pay it",
+   "fact": "Many are data errors, fixed by correction",
+   "vo": "Many demands are data mistakes, fixed by a correction statement, not by paying."
+  },
+  {
+   "type": "counter",
+   "small": "Late TDS statement fee",
+   "prefix": "Rs ",
+   "value": 200,
+   "suffix": " A DAY",
+   "line": [
+    [
+     "up to the",
+     "ital"
+    ],
+    [
+     "TDS amount",
+     "acc"
+    ]
+   ],
+   "foot": "Late deposit: 1.5% a month",
+   "ring": false,
+   "vo": "But a late statement fee is real: two hundred rupees a day, up to the TDS amount."
+  },
+  {
+   "type": "list",
+   "small": "Before you pay anything",
+   "big": "4 FIXES",
+   "items": [
+    "Open the justification report",
+    "Match every PAN",
+    "Tag challans correctly",
+    "Pay genuine interest only"
+   ],
+   "vo": "Check the justification report, fix PAN and challans, then pay only genuine interest."
+  },
+  {
+   "type": "cta",
+   "small": "Send us the TDS notice",
+   "big": "CORRECT IT",
+   "big2": "THEN PAY",
+   "hero": {
+    "kind": "svg",
+    "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'><defs><linearGradient id='p' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#4a4a4a'/><stop offset='1' stop-color='#1e1e1e'/></linearGradient></defs><ellipse cx='300' cy='560' rx='220' ry='16' fill='#000' opacity='.18'/><rect x='110' y='70' width='360' height='470' rx='14' fill='#ffffff' stroke='#2a2a2a' stroke-width='6'/><rect x='110' y='70' width='360' height='60' rx='14' fill='#2a2a2a'/><rect x='110' y='110' width='360' height='20' fill='#2a2a2a'/><g fill='#c4c4c4'><rect x='145' y='165' width='150' height='16' rx='8'/><rect x='320' y='165' width='110' height='16' rx='8'/><rect x='145' y='225' width='150' height='16' rx='8'/><rect x='320' y='225' width='110' height='16' rx='8'/><rect x='145' y='345' width='150' height='16' rx='8'/><rect x='320' y='345' width='110' height='16' rx='8'/><rect x='145' y='405' width='150' height='16' rx='8'/><rect x='320' y='405' width='110' height='16' rx='8'/></g><rect x='135' y='270' width='310' height='50' rx='8' fill='#e9e9e9'/><rect x='145' y='287' width='150' height='16' rx='8' fill='#8a8a8a'/><line x1='140' y1='295' x2='300' y2='295' stroke='#1e1e1e' stroke-width='6'/><rect x='320' y='287' width='110' height='16' rx='8' fill='#1e1e1e'/><circle cx='430' cy='470' r='48' fill='#1e1e1e'/><path d='M408 470 l16 16 l30 -34' fill='none' stroke='#ffffff' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/><g transform='rotate(38 480 250)'><rect x='455' y='140' width='40' height='210' rx='6' fill='url(#p)'/><rect x='455' y='140' width='40' height='30' rx='6' fill='#9a9a9a'/><path d='M455 350 L475 395 L495 350 z' fill='#e0c9a6'/><path d='M468 380 L475 395 L482 380 z' fill='#1e1e1e'/></g></svg>"
+   },
+   "vo": "Send us your TDS notice on WhatsApp before you pay."
+  }
+ ]
+}
